@@ -165,16 +165,6 @@
     "image": "https://images.morele.net/i256/600147680_5_i256.jpg"
    },
    {
-    "shop": "amazon.es",
-    "price": 9744.15,
-    "currency": "EUR",
-    "url": "https://www.amazon.es/dp/B0DTHV8THW?tag=fraym08-21",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:39:25Z",
-    "product": "Tarjeta gráfica gaming ASUS ROG Astral GeForce RTX 5090 32GB GDDR7 OC Ed. | Nvidia DLSS 4, 4 ventiladores Axial-tech, diseño de 3,8 ranuras, PCIe 5.0, 2x HDMI 2.1b, 3x DisplayPort 2.1a, cámara de vapor",
-    "image": null
-   },
-   {
     "shop": "ldlc.com",
     "price": 9299.95,
     "currency": "EUR",
@@ -265,104 +255,34 @@
     "image": null
    },
    {
+    "shop": "amazon.es",
+    "price": 9744.15,
+    "currency": "EUR",
+    "url": "https://www.amazon.es/dp/B0DTHV8THW?tag=fraym08-21",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:49:20Z",
+    "product": "Tarjeta gráfica gaming ASUS ROG Astral GeForce RTX 5090 32GB GDDR7 OC Ed. | Nvidia DLSS 4, 4 ventiladores Axial-tech, diseño de 3,8 ranuras, PCIe 5.0, 2x HDMI 2.1b, 3x DisplayPort 2.1a, cámara de vapor",
+    "image": null
+   },
+   {
     "shop": "amazon.com",
     "price": 7479.0,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0DTHV8THW?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:37:26Z",
+    "lastSeen": "2026-11-28T23:58:10Z",
     "product": "ASUS ROG Astral GeForce RTX 5090 32GB GDDR7 OC Edition Gaming Graphics Card (Nvidia GeForce RTX5090, Four Fans, 3.8 Slot Design, PCIe 5.0, 2X HDMI 2.1b, 3X DisplayPort 2.1a) : Electronics",
     "image": null
    }
   ],
   "image": "images/gpus-rtx5090.jpg",
-  "lastUpdated": "2026-11-28T15:37:26Z"
+  "lastUpdated": "2026-11-28T23:58:10Z"
  },
  {
   "id": "rtx5080",
   "name": "GeForce RTX 5080",
   "priceMin": 1976.51,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 2229.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202609150197.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gigabyte GeForce RTX 5080 WINDFORCE OC V2 SFF 16G",
-    "image": "https://media.materiel.net/r250/products/MN0006378439.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 2249.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202501220053.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gainward GeForce RTX 5080 Phoenix",
-    "image": "https://media.materiel.net/r250/products/MN0006206641.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 2249.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202607230041.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gainward GeForce RTX 5080 Python III",
-    "image": "https://media.materiel.net/r250/products/MN0006366116.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 2249.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202610150006.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "MSI GeForce RTX 5080 16G VENTUS 3X OC",
-    "image": "https://media.materiel.net/r250/products/MN0006401657.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 2269.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202501060115.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gigabyte GeForce RTX 5080 GAMING OC 16G",
-    "image": "https://media.materiel.net/r250/products/MN0006205585.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 2299.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202501140079.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "MSI GeForce RTX 5080 16G VENTUS 3X OC",
-    "image": "https://media.materiel.net/r250/products/MN0006205680.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 2299.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202606300019.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gainward GeForce RTX 5080 Phoenix GS V1",
-    "image": "https://media.materiel.net/r250/products/MN0006357594.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 2349.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202412130028.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Asus PRIME GeForce RTX 5080 16GB GDDR7 OC Edition (Exclusivité web)",
-    "image": "https://media.materiel.net/r250/products/MN0006202151.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 2229.95,
@@ -522,96 +442,96 @@
     "lastSeen": "2026-11-28T01:02:59Z",
     "product": "Karta graficzna Palit GeForce RTX 5080 GamingPro OC 16GB GDDR7 DLSS4 (NE75080S19T2-GB2031A)",
     "image": "https://images.morele.net/i256/14485132_0_i256.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 2229.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202609150197.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gigabyte GeForce RTX 5080 WINDFORCE OC V2 SFF 16G",
+    "image": "https://media.materiel.net/r250/products/MN0006378439.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 2249.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202501220053.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gainward GeForce RTX 5080 Phoenix",
+    "image": "https://media.materiel.net/r250/products/MN0006206641.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 2249.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202607230041.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gainward GeForce RTX 5080 Python III",
+    "image": "https://media.materiel.net/r250/products/MN0006366116.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 2249.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202610150006.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "MSI GeForce RTX 5080 16G VENTUS 3X OC",
+    "image": "https://media.materiel.net/r250/products/MN0006401657.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 2269.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202501060115.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gigabyte GeForce RTX 5080 GAMING OC 16G",
+    "image": "https://media.materiel.net/r250/products/MN0006205585.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 2299.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202501140079.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "MSI GeForce RTX 5080 16G VENTUS 3X OC",
+    "image": "https://media.materiel.net/r250/products/MN0006205680.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 2299.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202606300019.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gainward GeForce RTX 5080 Phoenix GS V1",
+    "image": "https://media.materiel.net/r250/products/MN0006357594.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 2349.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202412130028.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Asus PRIME GeForce RTX 5080 16GB GDDR7 OC Edition (Exclusivité web)",
+    "image": "https://media.materiel.net/r250/products/MN0006202151.jpg"
    }
   ],
   "image": "images/gpus-rtx5080.jpg",
-  "lastUpdated": "2026-11-28T01:02:59Z"
+  "lastUpdated": "2026-11-28T23:19:46Z"
  },
  {
   "id": "rtx5070ti",
   "name": "GeForce RTX 5070 Ti",
   "priceMin": 1464.88,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 1679.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202505270008.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gainward GeForce RTX 5070 Ti Phoenix-S",
-    "image": "https://media.materiel.net/r250/products/MN0006258546.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 1739.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202502100015.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gigabyte GeForce RTX 5070 Ti EAGLE OC ICE SFF 16G",
-    "image": "https://media.materiel.net/r250/products/MN0006211926.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 1749.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202501220082.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC",
-    "image": "https://media.materiel.net/r250/products/MN0006211702.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 1749.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202505220065.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gainward GeForce RTX 5070 Ti Phoenix-S GS",
-    "image": "https://media.materiel.net/r250/products/MN0006248309.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 1779.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202502100014.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gigabyte GeForce RTX 5070 Ti GAMING OC 16G",
-    "image": "https://media.materiel.net/r250/products/MN0006211966.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 1799.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202502100013.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gigabyte GeForce RTX 5070 Ti AERO OC 16G",
-    "image": "https://media.materiel.net/r250/products/MN0006211998.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 1829.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202504080108.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "MSI GeForce RTX 5070 Ti 16G GAMING TRIO OC",
-    "image": "https://media.materiel.net/r250/products/MN0006235191.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 1879.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202502100012.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gigabyte AORUS GeForce RTX 5070 Ti MASTER 16G",
-    "image": "https://media.materiel.net/r250/products/MN0006212031.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 1679.95,
@@ -783,104 +703,104 @@
     "image": null
    },
    {
+    "shop": "materiel.net",
+    "price": 1679.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202505270008.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gainward GeForce RTX 5070 Ti Phoenix-S",
+    "image": "https://media.materiel.net/r250/products/MN0006258546.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 1739.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202502100015.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gigabyte GeForce RTX 5070 Ti EAGLE OC ICE SFF 16G",
+    "image": "https://media.materiel.net/r250/products/MN0006211926.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 1749.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202501220082.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC",
+    "image": "https://media.materiel.net/r250/products/MN0006211702.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 1749.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202505220065.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gainward GeForce RTX 5070 Ti Phoenix-S GS",
+    "image": "https://media.materiel.net/r250/products/MN0006248309.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 1779.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202502100014.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gigabyte GeForce RTX 5070 Ti GAMING OC 16G",
+    "image": "https://media.materiel.net/r250/products/MN0006211966.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 1799.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202502100013.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gigabyte GeForce RTX 5070 Ti AERO OC 16G",
+    "image": "https://media.materiel.net/r250/products/MN0006211998.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 1829.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202504080108.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "MSI GeForce RTX 5070 Ti 16G GAMING TRIO OC",
+    "image": "https://media.materiel.net/r250/products/MN0006235191.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 1879.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202502100012.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gigabyte AORUS GeForce RTX 5070 Ti MASTER 16G",
+    "image": "https://media.materiel.net/r250/products/MN0006212031.jpg"
+   },
+   {
     "shop": "amazon.com",
     "price": 1749.95,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0DZD6QV9L?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:40:22Z",
+    "lastSeen": "2026-11-29T00:01:59Z",
     "product": "MSI GeForce RTX 5070 Ti 16G Shadow 3X OC Gaming Graphics Card | 16GB GDDR7 (28Gbps/256-bit), PCIe 5, Boost: 2482 MHz, HDMI 2.1b, DisplayPort 2.1b DLSS 4.5 : Electronics",
     "image": null
    }
   ],
   "image": "images/gpus-rtx5070ti.jpg",
-  "lastUpdated": "2026-11-28T15:40:22Z"
+  "lastUpdated": "2026-11-29T00:01:59Z"
  },
  {
   "id": "rtx5070",
   "name": "GeForce RTX 5070",
   "priceMin": 956.13,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 1079.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202502190018.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gainward GeForce RTX 5070 Python III",
-    "image": "https://media.materiel.net/r250/products/MN0006219319.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 1099.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202503060090.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gigabyte GeForce RTX 5070 EAGLE OC ICE SFF 12G",
-    "image": "https://media.materiel.net/r250/products/MN0006225606.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 1119.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202502190016.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gainward GeForce RTX 5070 Python III OC",
-    "image": "https://media.materiel.net/r250/products/MN0006219327.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 1119.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202503030098.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gigabyte GeForce RTX 5070 WINDFORCE OC SFF 12G",
-    "image": "https://media.materiel.net/r250/products/MN0006220134.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 1149.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202502180051.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "MSI GeForce RTX 5070 12G VENTUS 2X OC",
-    "image": "https://media.materiel.net/r250/products/MN0006215196.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 1159.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202503030096.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gigabyte GeForce RTX 5070 EAGLE OC SFF 12G",
-    "image": "https://media.materiel.net/r250/products/MN0006220160.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 1169.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202506100043.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Asus DUAL GeForce RTX 5070 12GB GDDR7 OC",
-    "image": "https://media.materiel.net/r250/products/MN0006251076.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 1179.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202502180049.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "MSI GeForce RTX 5070 12G GAMING TRIO OC",
-    "image": "https://media.materiel.net/r250/products/MN0006215140.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 1079.95,
@@ -1040,66 +960,106 @@
     "lastSeen": "2026-11-28T01:02:59Z",
     "product": "Karta graficzna Inno3D GeForce RTX 5070 Twin X2 12GB GDDR7 DLSS4 (N50702-12D7-195064N)",
     "image": "https://images.morele.net/i256/14774505_2_i256.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 1079.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202502190018.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gainward GeForce RTX 5070 Python III",
+    "image": "https://media.materiel.net/r250/products/MN0006219319.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 1099.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202503060090.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gigabyte GeForce RTX 5070 EAGLE OC ICE SFF 12G",
+    "image": "https://media.materiel.net/r250/products/MN0006225606.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 1119.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202502190016.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gainward GeForce RTX 5070 Python III OC",
+    "image": "https://media.materiel.net/r250/products/MN0006219327.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 1119.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202503030098.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gigabyte GeForce RTX 5070 WINDFORCE OC SFF 12G",
+    "image": "https://media.materiel.net/r250/products/MN0006220134.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 1149.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202502180051.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "MSI GeForce RTX 5070 12G VENTUS 2X OC",
+    "image": "https://media.materiel.net/r250/products/MN0006215196.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 1159.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202503030096.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gigabyte GeForce RTX 5070 EAGLE OC SFF 12G",
+    "image": "https://media.materiel.net/r250/products/MN0006220160.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 1169.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202506100043.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Asus DUAL GeForce RTX 5070 12GB GDDR7 OC",
+    "image": "https://media.materiel.net/r250/products/MN0006251076.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 1179.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202502180049.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "MSI GeForce RTX 5070 12G GAMING TRIO OC",
+    "image": "https://media.materiel.net/r250/products/MN0006215140.jpg"
+   },
+   {
+    "shop": "amazon.com",
+    "price": 1345.51,
+    "currency": "USD",
+    "url": "https://www.amazon.com/dp/B0DYPFY7JG?tag=fraym-20",
+    "inStock": true,
+    "lastSeen": "2026-11-29T00:01:31Z",
+    "product": "ASUS Prime GeForce RTX 5070 12GB GDDR7 OC Edition Gaming Graphics Card | SFF-Ready, PCIe 5.0, HDMI/DP 2.1, 2.5-slot, Axis technology Fans, Dual BIOS : Electronics",
+    "image": null
    }
   ],
   "image": "images/gpus-rtx5070.jpg",
-  "lastUpdated": "2026-11-28T01:02:59Z"
+  "lastUpdated": "2026-11-29T00:01:31Z"
  },
  {
   "id": "rtx5060ti",
   "name": "GeForce RTX 5060 Ti 16G",
   "priceMin": 707.35,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 1044.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202610230035.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Asus PRIME GeForce RTX 5060 Ti 16GB GDDR7 OC Edition",
-    "image": "https://media.materiel.net/r250/products/MN0006236207.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 1049.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202504010049.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "MSI GeForce RTX 5060 Ti 16G VENTUS 2X OC PLUS",
-    "image": "https://media.materiel.net/r250/products/MN0006237437.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 1079.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202503200022.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Asus DUAL GeForce RTX 5060 Ti 16GB GDDR7 OC Edition",
-    "image": "https://media.materiel.net/r250/products/MN0006236184.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 1099.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202503200019.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Asus PRIME GeForce RTX 5060 Ti 16GB GDDR7 OC Edition",
-    "image": "https://media.materiel.net/r250/products/MN0006236207.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 1129.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202503200018.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Asus TUF GeForce RTX 5060 Ti 16GB GDDR7 OC Edition",
-    "image": "https://media.materiel.net/r250/products/MN0006236313.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 1029.95,
@@ -1191,16 +1151,6 @@
     "image": "https://images.morele.net/i256/14848090_10_i256.jpg"
    },
    {
-    "shop": "amazon.fr",
-    "price": 1214.68,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B0F8BR2H6Z?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:35:43Z",
-    "product": "MSI NVIDIA GeForce RTX 5060 Ti 16G SHADOW 2X OC PLUS Carte graphique | 16 Go GDDR7 (28 GB/s, 192-bit), PCIe 5.0, double ventilateur (2 ventilateurs STORMFORCE), HDMI 2.1b, DisplayPort 2.1b",
-    "image": null
-   },
-   {
     "shop": "amazon.co.uk",
     "price": 608.32,
     "currency": "GBP",
@@ -1211,104 +1161,84 @@
     "image": null
    },
    {
+    "shop": "materiel.net",
+    "price": 1044.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202610230035.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Asus PRIME GeForce RTX 5060 Ti 16GB GDDR7 OC Edition",
+    "image": "https://media.materiel.net/r250/products/MN0006236207.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 1049.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202504010049.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "MSI GeForce RTX 5060 Ti 16G VENTUS 2X OC PLUS",
+    "image": "https://media.materiel.net/r250/products/MN0006237437.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 1079.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202503200022.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Asus DUAL GeForce RTX 5060 Ti 16GB GDDR7 OC Edition",
+    "image": "https://media.materiel.net/r250/products/MN0006236184.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 1099.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202503200019.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Asus PRIME GeForce RTX 5060 Ti 16GB GDDR7 OC Edition",
+    "image": "https://media.materiel.net/r250/products/MN0006236207.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 1129.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202503200018.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Asus TUF GeForce RTX 5060 Ti 16GB GDDR7 OC Edition",
+    "image": "https://media.materiel.net/r250/products/MN0006236313.jpg"
+   },
+   {
+    "shop": "amazon.fr",
+    "price": 1214.68,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B0F8BR2H6Z?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:50:26Z",
+    "product": "MSI NVIDIA GeForce RTX 5060 Ti 16G SHADOW 2X OC PLUS Carte graphique | 16 Go GDDR7 (28 GB/s, 192-bit), PCIe 5.0, double ventilateur (2 ventilateurs STORMFORCE), HDMI 2.1b, DisplayPort 2.1b",
+    "image": null
+   },
+   {
     "shop": "amazon.es",
     "price": 1214.68,
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0F8BR2H6Z?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:29:24Z",
+    "lastSeen": "2026-11-28T23:52:31Z",
     "product": "MSI GeForce RTX 5060 Ti 16G Shadow 2X OC Plus - Tarjeta gráfica RTX 5060 Ti, 16GB GDDR7, 28 Gbps/128-bit, PCIe 5.0, Diseño de Doble Ventilador Stormforce Fan, HDMI 2.1b",
     "image": null
    }
   ],
   "image": "images/gpus-rtx5060ti.jpg",
-  "lastUpdated": "2026-11-28T15:29:24Z"
+  "lastUpdated": "2026-11-28T23:52:31Z"
  },
  {
   "id": "rtx5060",
   "name": "GeForce RTX 5060",
   "priceMin": 426.35,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 669.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202505060040.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gainward GeForce RTX 5060 Ghost",
-    "image": "https://media.materiel.net/r250/products/MN0006242313.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 699.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202601080091.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gainward GeForce RTX 5060 Ghost OC 8 Go",
-    "image": "https://media.materiel.net/r250/products/MN0006317453.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 699.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202505140082.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gigabyte GeForce RTX 5060 OC Low Profile 8G",
-    "image": "https://media.materiel.net/r250/products/MN0006244241.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 699.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202601260079.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gainward GeForce RTX 5060 Python III 8 Go",
-    "image": "https://media.materiel.net/r250/products/MN0006317399.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 699.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202610200091.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gigabyte GeForce RTX 5060 WINDFORCE MAX OC 8G V2",
-    "image": "https://media.materiel.net/r250/products/MN0006393539.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 719.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202504280063.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "MSI GeForce RTX 5060 8G VENTUS 2X OC",
-    "image": "https://media.materiel.net/r250/products/MN0006242256.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 719.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202505140081.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gigabyte GeForce RTX 5060 GAMING OC 8G",
-    "image": "https://media.materiel.net/r250/products/MN0006244202.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 739.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202504280065.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "MSI GeForce RTX 5060 8G GAMING OC",
-    "image": "https://media.materiel.net/r250/products/MN0006242249.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 669.95,
@@ -1470,16 +1400,6 @@
     "image": "https://images.morele.net/i256/15273051_1_i256.jpg"
    },
    {
-    "shop": "amazon.fr",
-    "price": 505.41,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B0F6NLT7M4?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:26:46Z",
-    "product": "GIGABYTE GeForce RTX 5060 WINDFORCE OC 8G Carte Graphique - 8GB GDDR7, 128bit, PCI-E 5.0, 2512 MHz Fréquence du cœur, 3 x DisplayPort, 1 x HDMI, GV-N5060WF2OC-8GD",
-    "image": null
-   },
-   {
     "shop": "amazon.co.uk",
     "price": 366.66,
     "currency": "GBP",
@@ -1490,18 +1410,108 @@
     "image": null
    },
    {
+    "shop": "materiel.net",
+    "price": 669.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202505060040.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gainward GeForce RTX 5060 Ghost",
+    "image": "https://media.materiel.net/r250/products/MN0006242313.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 683.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202611250029.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gigabyte GeForce RTX 5060 GAMING OC 8G",
+    "image": "https://media.materiel.net/r250/products/MN0006244202.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 699.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202601080091.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gainward GeForce RTX 5060 Ghost OC 8 Go",
+    "image": "https://media.materiel.net/r250/products/MN0006317453.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 699.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202601260079.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gainward GeForce RTX 5060 Python III 8 Go",
+    "image": "https://media.materiel.net/r250/products/MN0006317399.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 699.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202610200091.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gigabyte GeForce RTX 5060 WINDFORCE MAX OC 8G V2",
+    "image": "https://media.materiel.net/r250/products/MN0006393539.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 719.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202504280063.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "MSI GeForce RTX 5060 8G VENTUS 2X OC",
+    "image": "https://media.materiel.net/r250/products/MN0006242256.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 719.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202505140081.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gigabyte GeForce RTX 5060 GAMING OC 8G",
+    "image": "https://media.materiel.net/r250/products/MN0006244202.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 739.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202504280065.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "MSI GeForce RTX 5060 8G GAMING OC",
+    "image": "https://media.materiel.net/r250/products/MN0006242249.jpg"
+   },
+   {
+    "shop": "amazon.fr",
+    "price": 494.99,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B0F6NLT7M4?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:46:54Z",
+    "product": "GIGABYTE GeForce RTX 5060 WINDFORCE OC 8G Carte Graphique - 8GB GDDR7, 128bit, PCI-E 5.0, 2512 MHz Fréquence du cœur, 3 x DisplayPort, 1 x HDMI, GV-N5060WF2OC-8GD",
+    "image": null
+   },
+   {
     "shop": "amazon.es",
     "price": 578.5,
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0F6NLT7M4?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:38:45Z",
+    "lastSeen": "2026-11-28T23:56:58Z",
     "product": "GIGABYTE GeForce RTX 5060 WINDFORCE OC 8G Tarjeta Gráfica - 8GB GDDR7, 128bit, PCI-E 5.0, 2512 MHz Frecuencia del núcleo, 3 x DisplayPort, 1 x HDMI, GV-N5060WF2OC-8GD",
     "image": null
    }
   ],
   "image": "images/gpus-rtx5060.jpg",
-  "lastUpdated": "2026-11-28T15:38:45Z"
+  "lastUpdated": "2026-11-28T23:56:58Z"
  },
  {
   "id": "rtx4080",
@@ -1540,7 +1550,7 @@
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:35:44Z"
+  "lastUpdated": "2026-11-28T23:55:56Z"
  },
  {
   "id": "rtx4070ti",
@@ -1553,13 +1563,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0BZZML1LG?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:34:37Z",
+    "lastSeen": "2026-11-28T23:55:02Z",
     "product": "GIGABYTE GeForce RTX 4070 TI WINDFORCE OC 12GB Graphics Card - 12GB DDRX6 21Gbps, PCI-E 4.0, 3 x DP 1.4a, HDMI 2.1a, NVIDIA DLSS 3, Ada Lovelace Arch, GV-N407TWF3OC-12GD : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:34:37Z"
+  "lastUpdated": "2026-11-28T23:55:02Z"
  },
  {
   "id": "rtx4060ti",
@@ -1592,7 +1602,7 @@
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0CVPHDLTD?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:31:33Z",
+    "lastSeen": "2026-11-28T23:53:27Z",
     "product": "ASUS Dual GeForce RTX™ 4060 Ti EVO OC Edition 8GB GDDR6 (PCIe 4.0, 8GB GDDR6, DLSS 3, HDMI 2.1a, DisplayPort 1.4a, diseño de ventilador Axial-Tech, tecnología 0dB, placa trasera protectora, tecnología",
     "image": null
    },
@@ -1602,7 +1612,7 @@
     "currency": "EUR",
     "url": "https://www.amazon.it/dp/B0CVPHDLTD?tag=fraym06-21",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:32:12Z",
+    "lastSeen": "2026-11-28T23:53:52Z",
     "product": "ASUS Dual GeForce RTX™ 4060 Ti EVO OC Edition 8GB GDDR6 (PCIe 4.0, 8GB GDDR6, DLSS 3, HDMI 2.1a, DisplayPort 1.4a, design ventola Axial-tech, tecnologia 0dB, piastra posteriore protettiva, tecnologia",
     "image": null
    },
@@ -1612,13 +1622,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0CVPHDLTD?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:38:26Z",
+    "lastSeen": "2026-11-28T23:59:30Z",
     "product": "ASUS Dual GeForce RTX 4060 Ti EVO OC Edition 8GB GDDR6 (PCIe 4.0, 8GB GDDR6, DLSS 3, HDMI 2.1a, DisplayPort 1.4a, Axial-tech Fan Design, Auto-Extreme Technology), 3 Year Warranty : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:38:26Z"
+  "lastUpdated": "2026-11-28T23:59:30Z"
  },
  {
   "id": "rtx4060",
@@ -1636,36 +1646,6 @@
     "image": "https://images.morele.net/i256/12971656_0_i256.jpg"
    },
    {
-    "shop": "amazon.fr",
-    "price": 923.64,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B0C7W8GZMJ?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:26:35Z",
-    "product": "MSI GeForce RTX 4060 Ventus 2X Black 8G Carte Graphique, 8GB GDDR6 (17 GB/s, 128-bit), PCIe 4.0-2 x Ventilateurs TORX Fan 4.0 - HDMI 2.1a, DisplayPort 1.4a",
-    "image": null
-   },
-   {
-    "shop": "amazon.es",
-    "price": 889.15,
-    "currency": "EUR",
-    "url": "https://www.amazon.es/dp/B0C7W8GZMJ?tag=fraym08-21",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:38:36Z",
-    "product": "MSI GeForce RTX 4060 Ventus 2X Black 8G OC",
-    "image": null
-   },
-   {
-    "shop": "amazon.it",
-    "price": 905.39,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B0C7W8GZMJ?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-11-28T15:27:11Z",
-    "product": "MSI GeForce RTX 4060 VENTUS 2X BLACK 8G OC Scheda Video Gaming, 8GB GDDR6 (17 Gbps / 128-bit), PCI Express Gen4, 8-pin x1, DisplayPort x3 (v1.4a), HDMI 2.1 - Ventole TORX 4.0, Tecnologia ZERO FROZR",
-    "image": null
-   },
-   {
     "shop": "amazon.co.uk",
     "price": 790.51,
     "currency": "GBP",
@@ -1676,18 +1656,48 @@
     "image": null
    },
    {
+    "shop": "amazon.fr",
+    "price": 923.64,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B0C7W8GZMJ?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:46:46Z",
+    "product": "MSI GeForce RTX 4060 Ventus 2X Black 8G Carte Graphique, 8GB GDDR6 (17 GB/s, 128-bit), PCIe 4.0-2 x Ventilateurs TORX Fan 4.0 - HDMI 2.1a, DisplayPort 1.4a",
+    "image": null
+   },
+   {
+    "shop": "amazon.es",
+    "price": 889.15,
+    "currency": "EUR",
+    "url": "https://www.amazon.es/dp/B0C7W8GZMJ?tag=fraym08-21",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:48:57Z",
+    "product": "MSI GeForce RTX 4060 Ventus 2X Black 8G OC",
+    "image": null
+   },
+   {
+    "shop": "amazon.it",
+    "price": 905.39,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B0C7W8GZMJ?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:50:55Z",
+    "product": "MSI GeForce RTX 4060 VENTUS 2X BLACK 8G OC Scheda Video Gaming, 8GB GDDR6 (17 Gbps / 128-bit), PCI Express Gen4, 8-pin x1, DisplayPort x3 (v1.4a), HDMI 2.1 - Ventole TORX 4.0, Tecnologia ZERO FROZR",
+    "image": null
+   },
+   {
     "shop": "amazon.com",
     "price": 527.22,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0C7W8GZMJ?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:40:34Z",
+    "lastSeen": "2026-11-29T00:02:15Z",
     "product": "MSI GeForce RTX 4060 Ventus 2X Black 8G OC Gaming Graphics Card - 8GB GDDR6X, PCI Express Gen 4, 128-bit, 3X DP v 1.4a, HDMI 2.1a (Supports 4K & 8K HDR) : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:40:34Z"
+  "lastUpdated": "2026-11-29T00:02:15Z"
  },
  {
   "id": "rtx3090",
@@ -1726,7 +1736,7 @@
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:37:03Z"
+  "lastUpdated": "2026-11-28T23:57:38Z"
  },
  {
   "id": "rtx3080ti",
@@ -1739,7 +1749,7 @@
     "currency": "EUR",
     "url": "https://www.amazon.fr/dp/B0957TV4YR?tag=fraym-21",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:35:37Z",
+    "lastSeen": "2026-11-28T23:55:32Z",
     "product": "MSI GeForce RTX 3080 Ti Gaming X Trio 12G NVIDIA 12 Go GDDR6X Carte Graphique Noir",
     "image": null
    },
@@ -1749,18 +1759,18 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0957TV4YR?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:37:19Z",
+    "lastSeen": "2026-11-28T23:58:00Z",
     "product": "MSI GeForce RTX 3080 Ti Gaming X Trio 12G Gaming Graphics Card - 12GB GDDR6X, 1770 MHz, PCI Express Gen 4, 384-bit, 3X DP v 1.4a, HDMI 2.1 (Supports 4K) : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:37:19Z"
+  "lastUpdated": "2026-11-28T23:58:00Z"
  },
  {
   "id": "rtx3080",
   "name": "GeForce RTX 3080",
-  "priceMin": 555.55,
+  "priceMin": 620.36,
   "prices": [
    {
     "shop": "morele.net",
@@ -1788,23 +1798,23 @@
     "currency": "EUR",
     "url": "https://www.amazon.fr/dp/B099ZC8H3G?tag=fraym-21",
     "inStock": true,
-    "lastSeen": "2026-11-28T01:36:28Z",
+    "lastSeen": "2026-11-28T23:50:37Z",
     "product": "ASUS TUF Gaming NVIDIA GeForce RTX 3080 V2 OC Edition Carte graphique (PCIe 4.0, GDDR6X, LHR, HDMI 2.1, DisplayPort 1.4a, double roulement à billes, certification militaire GPU Tweak II)",
     "image": null
    },
    {
     "shop": "amazon.com",
-    "price": 599.99,
+    "price": 669.99,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B099ZC8H3G?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:37:31Z",
+    "lastSeen": "2026-11-28T23:58:16Z",
     "product": "ASUS TUF Gaming NVIDIA GeForce RTX 3080 V2 OC Edition Graphics Card (PCIe 4.0, 10GB GDDR6X, LHR, HDMI 2.1, DisplayPort 1.4a, Dual Ball Fan Bearings, Military-Grade Certification, GPU Tweak II) : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:37:31Z"
+  "lastUpdated": "2026-11-28T23:58:16Z"
  },
  {
   "id": "rtx3070ti",
@@ -1842,26 +1852,6 @@
     "image": null
    },
    {
-    "shop": "amazon.es",
-    "price": 1000.0,
-    "currency": "EUR",
-    "url": "https://www.amazon.es/dp/B0957VHM86?tag=fraym08-21",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:35:27Z",
-    "product": "MSI GeForce RTX 3070 Ti Ventus 3X 8G OC Tarjeta gráfica - 8GB GDDR6X OC, 19 Gbps/256-Bit, PCIe 4.0, HDMI 2.1a, DisplayPort 1.4aTi Ventus 3X 8G OC",
-    "image": null
-   },
-   {
-    "shop": "amazon.it",
-    "price": 1083.01,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B0957VHM86?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-11-28T15:26:22Z",
-    "product": "MSI GeForce RTX 3070 Ti VENTUS 3X 8G OC Scheda video gaming - 8GB GDDR6X, 1800 MHz, PCI Express Gen 4, 256-bit, 3x DP v 1.4a, HDMI 2.1 (Supporta 4K)",
-    "image": null
-   },
-   {
     "shop": "amazon.fr",
     "price": 1122.27,
     "currency": "EUR",
@@ -1872,18 +1862,38 @@
     "image": null
    },
    {
+    "shop": "amazon.es",
+    "price": 1000.0,
+    "currency": "EUR",
+    "url": "https://www.amazon.es/dp/B0957VHM86?tag=fraym08-21",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:48:12Z",
+    "product": "MSI GeForce RTX 3070 Ti Ventus 3X 8G OC Tarjeta gráfica - 8GB GDDR6X OC, 19 Gbps/256-Bit, PCIe 4.0, HDMI 2.1a, DisplayPort 1.4aTi Ventus 3X 8G OC",
+    "image": null
+   },
+   {
+    "shop": "amazon.it",
+    "price": 1000.0,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B0957VHM86?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:50:18Z",
+    "product": "MSI GeForce RTX 3070 Ti VENTUS 3X 8G OC Scheda video gaming - 8GB GDDR6X, 1800 MHz, PCI Express Gen 4, 256-bit, 3x DP v 1.4a, HDMI 2.1 (Supporta 4K)",
+    "image": null
+   },
+   {
     "shop": "amazon.com",
     "price": 880.0,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0957VHM86?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:40:32Z",
+    "lastSeen": "2026-11-29T00:02:13Z",
     "product": "MSI GeForce RTX 3070 Ti Ventus 3X 8G OC Gaming Graphics Card - 8GB GDDR6X, 1800 MHz, PCI Express Gen 4, 256 bit, 3X DP v 1.4a, HDMI 2.1 (Supports 4K) : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:40:32Z"
+  "lastUpdated": "2026-11-29T00:02:13Z"
  },
  {
   "id": "rtx3070",
@@ -1945,59 +1955,19 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B08PW559LL?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:36:08Z",
+    "lastSeen": "2026-11-28T23:56:27Z",
     "product": "Geforce Nvidia RTX 3060ti Founders Edition 8GB : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:36:08Z"
+  "lastUpdated": "2026-11-28T23:56:27Z"
  },
  {
   "id": "rtx3060",
   "name": "GeForce RTX 3060",
   "priceMin": 464.88,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 519.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202607310013.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gigabyte GeForce RTX 3060 GAMING OC 8G",
-    "image": "https://media.materiel.net/r250/products/MN0006364749.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 579.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202209070050.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gigabyte GeForce RTX 3060 WINDFORCE OC (LHR)",
-    "image": "https://media.materiel.net/r250/products/MN0005977018.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 579.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202607230042.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gainward GeForce RTX 3060 Python II OC",
-    "image": "https://media.materiel.net/r250/products/MN0006366166.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 599.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202102010012.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gigabyte GeForce RTX 3060 GAMING OC",
-    "image": "https://media.materiel.net/r250/products/MN0005789102_1.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 519.95,
@@ -2119,12 +2089,52 @@
     "image": "https://images.morele.net/i256/9289659_0_i256.jpg"
    },
    {
+    "shop": "materiel.net",
+    "price": 519.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202607310013.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gigabyte GeForce RTX 3060 GAMING OC 8G",
+    "image": "https://media.materiel.net/r250/products/MN0006364749.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 579.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202209070050.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gigabyte GeForce RTX 3060 WINDFORCE OC (LHR)",
+    "image": "https://media.materiel.net/r250/products/MN0005977018.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 579.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202607230042.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gainward GeForce RTX 3060 Python II OC",
+    "image": "https://media.materiel.net/r250/products/MN0006366166.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 599.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202102010012.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gigabyte GeForce RTX 3060 GAMING OC",
+    "image": "https://media.materiel.net/r250/products/MN0005789102_1.jpg"
+   },
+   {
     "shop": "amazon.it",
     "price": 862.3,
     "currency": "EUR",
     "url": "https://www.amazon.it/dp/B08WHML7GL?tag=fraym06-21",
     "inStock": true,
-    "lastSeen": "2026-11-28T01:30:42Z",
+    "lastSeen": "2026-11-28T23:47:23Z",
     "product": "MSI GeForce RTX 3060 GAMING X 12G Scheda video gaming - 12GB GDDR6, 1837MHz, PCI Express Gen 4, 192-bit, 3x DP v1.4a, HDMI 2.1 (Supporta 4K)",
     "image": null
    },
@@ -2134,69 +2144,19 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B08WHML7GL?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:36:49Z",
+    "lastSeen": "2026-11-28T23:57:21Z",
     "product": "MSI Geforce RTX 3060 Gaming X, 12gb, Gddr6, 192-bit, 912-v397-019 Video Card, Model: V397-019R : Electronics",
     "image": null
    }
   ],
   "image": "images/gpus-rtx3060.jpg",
-  "lastUpdated": "2026-11-28T15:36:49Z"
+  "lastUpdated": "2026-11-28T23:57:21Z"
  },
  {
   "id": "rx7600",
   "name": "Radeon RX 7600",
   "priceMin": 358.93,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 529.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202304270003.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Asus Radeon RX 7600 DUAL OC",
-    "image": "https://media.materiel.net/r250/products/MN0006039468.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 550.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202610230034.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gigabyte Radeon RX 7600 GAMING OC",
-    "image": "https://media.materiel.net/r250/products/MN0006039051.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 579.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202305150069.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gigabyte Radeon RX 7600 GAMING OC",
-    "image": "https://media.materiel.net/r250/products/MN0006039051.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 599.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202305100030.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Sapphire Radeon RX 7600 Pulse",
-    "image": "https://media.materiel.net/r250/products/MN0006039046.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 499.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202305120046.html",
-    "inStock": false,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "ASRock Radeon RX 7600 Challenger 8GB OC",
-    "image": "https://media.materiel.net/r250/products/MN0006039730.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 529.95,
@@ -2288,16 +2248,6 @@
     "image": null
    },
    {
-    "shop": "amazon.it",
-    "price": 465.6,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B0DR25XD68?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-11-28T15:26:36Z",
-    "product": "XFX Speedster SWFT210 - Scheda grafica Radeon RX 7600 con 8 GB GDDR6 HDMI 3xDP, AMD RDNA 3 RX-76PSWFTFA",
-    "image": null
-   },
-   {
     "shop": "amazon.co.uk",
     "price": 376.62,
     "currency": "GBP",
@@ -2308,104 +2258,84 @@
     "image": null
    },
    {
+    "shop": "materiel.net",
+    "price": 529.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202304270003.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Asus Radeon RX 7600 DUAL OC",
+    "image": "https://media.materiel.net/r250/products/MN0006039468.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 550.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202610230034.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gigabyte Radeon RX 7600 GAMING OC",
+    "image": "https://media.materiel.net/r250/products/MN0006039051.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 579.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202305150069.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gigabyte Radeon RX 7600 GAMING OC",
+    "image": "https://media.materiel.net/r250/products/MN0006039051.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 599.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202305100030.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Sapphire Radeon RX 7600 Pulse",
+    "image": "https://media.materiel.net/r250/products/MN0006039046.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 499.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202305120046.html",
+    "inStock": false,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "ASRock Radeon RX 7600 Challenger 8GB OC",
+    "image": "https://media.materiel.net/r250/products/MN0006039730.jpg"
+   },
+   {
+    "shop": "amazon.it",
+    "price": 463.09,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B0DR25XD68?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:50:29Z",
+    "product": "XFX Speedster SWFT210 - Scheda grafica Radeon RX 7600 con 8 GB GDDR6 HDMI 3xDP, AMD RDNA 3 RX-76PSWFTFA",
+    "image": null
+   },
+   {
     "shop": "amazon.com",
     "price": 387.64,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0DR25XD68?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:40:40Z",
+    "lastSeen": "2026-11-29T00:02:23Z",
     "product": "XFX Speedster SWFT210 Radeon RX 7600 Graphics Card with 8GB GDDR6 HDMI 3xDP, AMD RDNA 3 RX-76PSWFTFA : Electronics",
     "image": null
    }
   ],
   "image": "images/gpus-rx7600.jpg",
-  "lastUpdated": "2026-11-28T15:40:40Z"
+  "lastUpdated": "2026-11-29T00:02:23Z"
  },
  {
   "id": "rx9070xt",
   "name": "Radeon RX 9070 XT",
   "priceMin": 826.44,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 1349.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202511190089.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "ASRock AMD Radeon RX 9070 XT Challenger 16GB",
-    "image": "https://media.materiel.net/r250/products/MN0006299087.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 1379.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202501090007.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "ASRock AMD Radeon RX 9070 XT Steel Legend 16GB",
-    "image": "https://media.materiel.net/r250/products/MN0006221115.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 1389.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202501070006.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "PowerColor Reaper AMD Radeon RX 9070 XT 16GB GDDR6",
-    "image": "https://media.materiel.net/r250/products/MN0006219659.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 1419.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202501200050.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gigabyte Radeon RX 9070 XT GAMING OC 16G",
-    "image": "https://media.materiel.net/r250/products/MN0006221732.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 1419.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202501130052.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Sapphire PULSE AMD Radeon RX 9070 XT",
-    "image": "https://media.materiel.net/r250/products/MN0006220769.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 1449.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202511200024.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gigabyte Radeon RX 9070 XT GAMING OC ICE 16G",
-    "image": "https://media.materiel.net/r250/products/MN0006299044.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 1449.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202501130051.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Sapphire PURE AMD Radeon RX 9070 XT",
-    "image": "https://media.materiel.net/r250/products/MN0006220777.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 1449.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202501090006.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "ASRock AMD Radeon RX 9070 XT Taichi 16GB OC",
-    "image": "https://media.materiel.net/r250/products/MN0006221135.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 1349.95,
@@ -2497,12 +2427,92 @@
     "image": null
    },
    {
+    "shop": "materiel.net",
+    "price": 1349.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202511190089.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "ASRock AMD Radeon RX 9070 XT Challenger 16GB",
+    "image": "https://media.materiel.net/r250/products/MN0006299087.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 1379.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202501090007.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "ASRock AMD Radeon RX 9070 XT Steel Legend 16GB",
+    "image": "https://media.materiel.net/r250/products/MN0006221115.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 1389.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202501070006.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "PowerColor Reaper AMD Radeon RX 9070 XT 16GB GDDR6",
+    "image": "https://media.materiel.net/r250/products/MN0006219659.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 1419.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202501200050.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gigabyte Radeon RX 9070 XT GAMING OC 16G",
+    "image": "https://media.materiel.net/r250/products/MN0006221732.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 1419.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202501130052.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Sapphire PULSE AMD Radeon RX 9070 XT",
+    "image": "https://media.materiel.net/r250/products/MN0006220769.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 1449.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202511200024.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gigabyte Radeon RX 9070 XT GAMING OC ICE 16G",
+    "image": "https://media.materiel.net/r250/products/MN0006299044.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 1449.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202501130051.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Sapphire PURE AMD Radeon RX 9070 XT",
+    "image": "https://media.materiel.net/r250/products/MN0006220777.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 1449.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202501090006.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "ASRock AMD Radeon RX 9070 XT Taichi 16GB OC",
+    "image": "https://media.materiel.net/r250/products/MN0006221135.jpg"
+   },
+   {
     "shop": "amazon.it",
-    "price": 985.83,
+    "price": 986.52,
     "currency": "EUR",
     "url": "https://www.amazon.it/dp/B0DRPRZMK2?tag=fraym06-21",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:35:33Z",
+    "lastSeen": "2026-11-28T23:55:01Z",
     "product": "Sapphire PULSE Radeon RX 9070 XT AMD 16 GB GDDR6",
     "image": null
    },
@@ -2512,7 +2522,7 @@
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0DRPRZMK2?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:38:17Z",
+    "lastSeen": "2026-11-28T23:56:41Z",
     "product": "Sapphire Pulse Radeon Rx 9070 Xt Amd 16 Gb Gddr6 (rx 9070 Xt 16gb Sapphire Pulse Radeon Gddr6 3 Fan)",
     "image": null
    },
@@ -2522,59 +2532,19 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0DRPRZMK2?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:40:20Z",
+    "lastSeen": "2026-11-29T00:01:57Z",
     "product": "Sapphire Pulse AMD Radeon™ RX 9070 XT Gaming 16GB Dual HDMI/Dual DP : Electronics",
     "image": null
    }
   ],
   "image": "images/gpus-rx9070xt.jpg",
-  "lastUpdated": "2026-11-28T15:40:20Z"
+  "lastUpdated": "2026-11-29T00:01:57Z"
  },
  {
   "id": "rx9070",
   "name": "Radeon RX 9070",
   "priceMin": 1129.95,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 1129.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202501090009.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "ASRock AMD Radeon RX 9070 Challenger 16GB",
-    "image": "https://media.materiel.net/r250/products/MN0006221049.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 1149.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202502180106.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Sapphire NITRO+ AMD Radeon RX 9070",
-    "image": "https://media.materiel.net/r250/products/MN0006220760.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 1169.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202609300011.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gigabyte Radeon RX 9070 GAMING 16G",
-    "image": "https://media.materiel.net/r250/products/MN0006383937.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 1199.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202501200048.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gigabyte Radeon RX 9070 GAMING OC 16G",
-    "image": "https://media.materiel.net/r250/products/MN0006221841.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 1129.95,
@@ -2626,104 +2596,64 @@
     "image": null
    },
    {
+    "shop": "materiel.net",
+    "price": 1129.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202501090009.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "ASRock AMD Radeon RX 9070 Challenger 16GB",
+    "image": "https://media.materiel.net/r250/products/MN0006221049.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 1149.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202502180106.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Sapphire NITRO+ AMD Radeon RX 9070",
+    "image": "https://media.materiel.net/r250/products/MN0006220760.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 1169.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202609300011.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gigabyte Radeon RX 9070 GAMING 16G",
+    "image": "https://media.materiel.net/r250/products/MN0006383937.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 1199.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202501200048.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gigabyte Radeon RX 9070 GAMING OC 16G",
+    "image": "https://media.materiel.net/r250/products/MN0006221841.jpg"
+   },
+   {
     "shop": "amazon.com",
     "price": 1231.77,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0DRPRN49L?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:36:02Z",
+    "lastSeen": "2026-11-28T23:56:19Z",
     "product": "Sapphire Pure AMD Radeon™ RX 9070 Gaming OC 16GB Dual HDMI/Dual DP : Electronics",
     "image": null
    }
   ],
   "image": "images/gpus-rx9070.jpg",
-  "lastUpdated": "2026-11-28T15:36:02Z"
+  "lastUpdated": "2026-11-28T23:56:19Z"
  },
  {
   "id": "rtx5050",
   "name": "GeForce RTX 5050",
   "priceMin": 469.17,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 509.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202507080037.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gainward GeForce RTX 5050 Ghost",
-    "image": "https://media.materiel.net/r250/products/MN0006259086.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 519.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202507010118.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gigabyte GeForce RTX 5050 GAMING OC 8G",
-    "image": "https://media.materiel.net/r250/products/MN0006257274.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 519.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202509120025.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gigabyte GeForce RTX 5050 D6 8G",
-    "image": "https://media.materiel.net/r250/products/MN0006277818.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 539.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202507080035.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "MSI GeForce RTX 5050 8G GAMING OC",
-    "image": "https://media.materiel.net/r250/products/MN0006259064.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 539.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202507010119.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gigabyte GeForce RTX 5050 OC Low Profile 8G",
-    "image": "https://media.materiel.net/r250/products/MN0006257280.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 539.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202507010117.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gigabyte GeForce RTX 5050 WINDFORCE OC 8G",
-    "image": "https://media.materiel.net/r250/products/MN0006257268.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 549.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202507080036.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "MSI GeForce RTX 5050 8G VENTUS 2X OC",
-    "image": "https://media.materiel.net/r250/products/MN0006259050.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 559.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202511060129.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gigabyte GeForce RTX 5050 WINDFORCE OC V2 8G",
-    "image": "https://media.materiel.net/r250/products/MN0006296068.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 509.95,
@@ -2883,26 +2813,96 @@
     "lastSeen": "2026-11-28T01:02:59Z",
     "product": "Karta graficzna Gigabyte GeForce RTX 5050 Gaming OC 8GB GDDR6 DLSS4 (GV-N5050GAMING OC-8GD)",
     "image": "https://images.morele.net/i256/15376030_0_i256.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 509.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202507080037.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gainward GeForce RTX 5050 Ghost",
+    "image": "https://media.materiel.net/r250/products/MN0006259086.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 519.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202507010118.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gigabyte GeForce RTX 5050 GAMING OC 8G",
+    "image": "https://media.materiel.net/r250/products/MN0006257274.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 519.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202509120025.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gigabyte GeForce RTX 5050 D6 8G",
+    "image": "https://media.materiel.net/r250/products/MN0006277818.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 539.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202507080035.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "MSI GeForce RTX 5050 8G GAMING OC",
+    "image": "https://media.materiel.net/r250/products/MN0006259064.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 539.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202507010119.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gigabyte GeForce RTX 5050 OC Low Profile 8G",
+    "image": "https://media.materiel.net/r250/products/MN0006257280.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 549.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202507080036.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "MSI GeForce RTX 5050 8G VENTUS 2X OC",
+    "image": "https://media.materiel.net/r250/products/MN0006259050.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 559.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202511060129.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gigabyte GeForce RTX 5050 WINDFORCE OC V2 8G",
+    "image": "https://media.materiel.net/r250/products/MN0006296068.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 559.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202508040016.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gainward GeForce RTX 5050 Pegasus",
+    "image": "https://media.materiel.net/r250/products/MN0006266838.jpg"
    }
   ],
   "image": "images/gpus-rtx5050.jpg",
-  "lastUpdated": "2026-11-28T01:02:59Z"
+  "lastUpdated": "2026-11-28T23:19:46Z"
  },
  {
   "id": "rtx3050",
   "name": "GeForce RTX 3050",
   "priceMin": 392.19,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 419.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202312210013.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gigabyte GeForce RTX 3050 WINDFORCE OC V2 8G",
-    "image": "https://media.materiel.net/r250/products/MN0006094369.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 419.95,
@@ -2952,86 +2952,26 @@
     "lastSeen": "2026-11-28T01:02:59Z",
     "product": "Karta graficzna Asus Dual GeForce RTX 3050 V2 8GB GDDR6 (DUAL-RTX3050-8G-V2)",
     "image": "https://images.morele.net/i256/600517651_15_i256.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 419.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202312210013.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gigabyte GeForce RTX 3050 WINDFORCE OC V2 8G",
+    "image": "https://media.materiel.net/r250/products/MN0006094369.jpg"
    }
   ],
   "image": "images/gpus-rtx3050.jpg",
-  "lastUpdated": "2026-11-28T01:02:59Z"
+  "lastUpdated": "2026-11-28T23:19:46Z"
  },
  {
   "id": "rx9060xt",
   "name": "Radeon RX 9060 XT 16G",
   "priceMin": 949.95,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 949.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202505060042.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "PowerColor Reaper AMD Radeon RX 9060 XT 16GB GDDR6",
-    "image": "https://media.materiel.net/r250/products/MN0006248711.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 1016.45,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202609070019.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Asus Prime Radeon RX 9060 XT 16G GDDR6 OC Edition",
-    "image": "https://media.materiel.net/r250/products/MN0006248630.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 1019.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202505060009.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Sapphire PURE AMD Radeon RX 9060 XT 16GB",
-    "image": "https://media.materiel.net/r250/products/MN0006248664.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 1019.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202607270018.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "ASUS Dual Radeon RX 9060 XT 16GB GDDR6",
-    "image": "https://media.materiel.net/r250/products/MN0006364754.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 1039.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202505060008.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Sapphire NITRO+ AMD Radeon RX 9060 XT 16GB",
-    "image": "https://media.materiel.net/r250/products/MN0006248669.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 1049.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202609020053.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "ASUS Dual Radeon RX 9060 XT 16GB GDDR6 White Edition",
-    "image": "https://media.materiel.net/r250/products/MN0006372094.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 1069.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202504300002.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Asus Prime Radeon RX 9060 XT 16G GDDR6 OC Edition",
-    "image": "https://media.materiel.net/r250/products/MN0006248630.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 949.95,
@@ -3121,10 +3061,80 @@
     "lastSeen": "2026-11-28T01:02:59Z",
     "product": "Karta graficzna Asus Dual Radeon RX 9060 XT 16GB GDDR6 (DUAL-RX9060XT-16G)",
     "image": "https://images.morele.net/i256/15471896_10_i256.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 949.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202505060042.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "PowerColor Reaper AMD Radeon RX 9060 XT 16GB GDDR6",
+    "image": "https://media.materiel.net/r250/products/MN0006248711.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 1016.45,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202609070019.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Asus Prime Radeon RX 9060 XT 16G GDDR6 OC Edition",
+    "image": "https://media.materiel.net/r250/products/MN0006248630.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 1019.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202505060009.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Sapphire PURE AMD Radeon RX 9060 XT 16GB",
+    "image": "https://media.materiel.net/r250/products/MN0006248664.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 1019.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202607270018.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "ASUS Dual Radeon RX 9060 XT 16GB GDDR6",
+    "image": "https://media.materiel.net/r250/products/MN0006364754.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 1039.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202505060008.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Sapphire NITRO+ AMD Radeon RX 9060 XT 16GB",
+    "image": "https://media.materiel.net/r250/products/MN0006248669.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 1049.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202609020053.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "ASUS Dual Radeon RX 9060 XT 16GB GDDR6 White Edition",
+    "image": "https://media.materiel.net/r250/products/MN0006372094.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 1069.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202504300002.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Asus Prime Radeon RX 9060 XT 16G GDDR6 OC Edition",
+    "image": "https://media.materiel.net/r250/products/MN0006248630.jpg"
    }
   ],
   "image": "images/gpus-rx9060xt.jpg",
-  "lastUpdated": "2026-11-28T01:02:59Z"
+  "lastUpdated": "2026-11-28T23:19:46Z"
  },
  {
   "id": "rx6800",
@@ -3177,56 +3187,6 @@
   "name": "GeForce RTX 3050 6G",
   "priceMin": 293.51,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 319.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202412030087.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "MSI GeForce RTX 3050 VENTUS 2X E 6G OC",
-    "image": "https://media.materiel.net/r250/products/MN0006195168.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 329.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202512080027.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gigabyte GeForce RTX 3050 WINDFORCE OC V2 6G",
-    "image": "https://media.materiel.net/r250/products/MN0006303027.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 349.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202402010117.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Gainward GeForce RTX 3050 Pegasus 6G",
-    "image": "https://media.materiel.net/r250/products/MN0006104725.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 379.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202401290016.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Asus GeForce RTX 3050 DUAL OC 6G",
-    "image": "https://media.materiel.net/r250/products/MN0006104870.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 359.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202401240006.html",
-    "inStock": false,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "MSI GeForce RTX 3050 VENTUS 2X 6G OC",
-    "image": "https://media.materiel.net/r250/products/MN0006104398.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 319.95,
@@ -3318,44 +3278,74 @@
     "image": null
    },
    {
+    "shop": "materiel.net",
+    "price": 319.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202412030087.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "MSI GeForce RTX 3050 VENTUS 2X E 6G OC",
+    "image": "https://media.materiel.net/r250/products/MN0006195168.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 329.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202512080027.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gigabyte GeForce RTX 3050 WINDFORCE OC V2 6G",
+    "image": "https://media.materiel.net/r250/products/MN0006303027.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 349.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202402010117.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Gainward GeForce RTX 3050 Pegasus 6G",
+    "image": "https://media.materiel.net/r250/products/MN0006104725.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 379.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202401290016.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Asus GeForce RTX 3050 DUAL OC 6G",
+    "image": "https://media.materiel.net/r250/products/MN0006104870.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 359.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202401240006.html",
+    "inStock": false,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "MSI GeForce RTX 3050 VENTUS 2X 6G OC",
+    "image": "https://media.materiel.net/r250/products/MN0006104398.jpg"
+   },
+   {
     "shop": "amazon.com",
     "price": 316.99,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0CSPRNRZC?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:34:54Z",
+    "lastSeen": "2026-11-28T23:55:24Z",
     "product": "MSI GeForce RTX 3050 LP 6G OC Gaming Graphics Card - 6GB GDDR6, 1492 MHz, PCI Express Gen 4, 96-bit, 1x DP (v1.4a), 2X HDMI 2.1 (Supports 4K) : Electronics",
     "image": null
    }
   ],
   "image": "images/gpus-nvidia-rtx-3050-6g.jpg",
-  "lastUpdated": "2026-11-28T15:34:54Z"
+  "lastUpdated": "2026-11-28T23:55:24Z"
  },
  {
   "id": "nvidia-rtx-5060-ti-8g",
   "name": "GeForce RTX 5060 Ti 8G",
   "priceMin": 461.34,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 789.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202504010048.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "MSI GeForce RTX 5060 Ti 8G VENTUS 2X OC PLUS",
-    "image": "https://media.materiel.net/r250/products/MN0006237438.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 809.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202601130027.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "MSI GeForce RTX 5060 Ti 8G GAMING TRIO OC",
-    "image": "https://media.materiel.net/r250/products/MN0006311912.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 759.95,
@@ -3467,18 +3457,38 @@
     "image": null
    },
    {
+    "shop": "materiel.net",
+    "price": 789.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202504010048.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "MSI GeForce RTX 5060 Ti 8G VENTUS 2X OC PLUS",
+    "image": "https://media.materiel.net/r250/products/MN0006237438.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 809.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202601130027.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "MSI GeForce RTX 5060 Ti 8G GAMING TRIO OC",
+    "image": "https://media.materiel.net/r250/products/MN0006311912.jpg"
+   },
+   {
     "shop": "amazon.com",
     "price": 832.9,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B096Z886F8?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:41:25Z",
+    "lastSeen": "2026-11-29T00:03:22Z",
     "product": "MSI GeForce RTX 5060 Ti 8G Gaming Trio OC - Gaming Graphics Card | 8GB GDDR7 (28Gbps/128-bit), PCIe 5, Boost: 2647MHz, HDMI 2.1b, DisplayPort 2.1b : Electronics",
     "image": null
    }
   ],
   "image": "images/gpus-nvidia-rtx-5060-ti-8g.jpg",
-  "lastUpdated": "2026-11-28T15:41:25Z"
+  "lastUpdated": "2026-11-29T00:03:22Z"
  },
  {
   "id": "amd-rx-570",
@@ -3518,7 +3528,7 @@
     "currency": "EUR",
     "url": "https://www.materiel.net/produit/201908060061.html",
     "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
+    "lastSeen": "2026-11-28T23:19:46Z",
     "product": "MSI Radeon RX 5700 XT MECH OC",
     "image": "https://media.materiel.net/r900/products/MN0006401459.jpg"
    },
@@ -3528,13 +3538,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B07WNYZJ7Y?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:41:16Z",
+    "lastSeen": "2026-11-29T00:03:11Z",
     "product": "PowerColor Red Dragon AMD Radeon RX 5700 XT 8GB AXRX 5700XT 8GBD6-3DHR/OC : Electronics",
     "image": null
    }
   ],
   "image": "images/gpus-amd-rx-5700-xt.jpg",
-  "lastUpdated": "2026-11-28T15:41:16Z"
+  "lastUpdated": "2026-11-29T00:03:11Z"
  },
  {
   "id": "amd-rx-6400",
@@ -3557,13 +3567,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B09WF47XF4?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:37:28Z",
+    "lastSeen": "2026-11-28T23:58:12Z",
     "product": "MSI Gaming Radeon RX 6400 64-bit 4GB GDDR6 DP/HDMI PCIe 4 Torx Single Fan FreeSync DirectX 12 VR Ready ITX OC Graphics Card (RX 6400 AERO ITX 4G) : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:37:28Z"
+  "lastUpdated": "2026-11-28T23:58:12Z"
  },
  {
   "id": "amd-rx-6500-xt",
@@ -3600,26 +3610,6 @@
   "priceMin": 639.95,
   "prices": [
    {
-    "shop": "materiel.net",
-    "price": 639.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202505060045.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "PowerColor Reaper AMD Radeon RX 9060 XT 8GB GDDR6",
-    "image": "https://media.materiel.net/r250/products/MN0006248701.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 709.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202504300004.html",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "Asus Dual Radeon RX 9060 XT 8G GDDR6",
-    "image": "https://media.materiel.net/r250/products/MN0006248600.jpg"
-   },
-   {
     "shop": "ldlc.com",
     "price": 639.95,
     "currency": "EUR",
@@ -3648,10 +3638,30 @@
     "lastSeen": "2026-11-28T01:02:59Z",
     "product": "ASUS Dual Radeon RX 9060 XT 8GB GDDR6",
     "image": "https://media.ldlc.com/r150/ld/products/00/06/24/81/LD0006248116.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 639.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202505060045.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "PowerColor Reaper AMD Radeon RX 9060 XT 8GB GDDR6",
+    "image": "https://media.materiel.net/r250/products/MN0006248701.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 709.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202504300004.html",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "Asus Dual Radeon RX 9060 XT 8G GDDR6",
+    "image": "https://media.materiel.net/r250/products/MN0006248600.jpg"
    }
   ],
   "image": "images/gpus-amd-rx-9060-xt-8g.jpg",
-  "lastUpdated": "2026-11-28T01:02:59Z"
+  "lastUpdated": "2026-11-28T23:19:46Z"
  },
  {
   "id": "intel-arc-a380",
@@ -3684,13 +3694,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0BFD8DSM3?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:37:00Z",
+    "lastSeen": "2026-11-28T23:57:36Z",
     "product": "ASRock Intel Arc A380 Challenger ITX 6GB OC, 2250MHz GPU, 6GB GDDR6 96-bit, PCIe 4.0, Single Fan, 0dB Silent, DP 2.0, HDMI 2.0b : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:37:00Z"
+  "lastUpdated": "2026-11-28T23:57:36Z"
  },
  {
   "id": "intel-arc-a770",
@@ -3716,16 +3726,6 @@
   "name": "Arc B570",
   "priceMin": 325.35,
   "prices": [
-   {
-    "shop": "amazon.fr",
-    "price": 457.39,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B0DR337DJG?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:29:01Z",
-    "product": "Sparkle Intel Arc B570 Guardian OC 10GB GDDR6",
-    "image": null
-   },
    {
     "shop": "materiel.net",
     "price": 399.95,
@@ -3765,10 +3765,20 @@
     "lastSeen": "2026-11-28T15:26:44Z",
     "product": "Sparkle Scheda grafica Intel Arc B570 Guardian OC, 10 GB GDDR6, raffreddamento strappato 2.0, ventola assiale, luce respiratoria, piastra posteriore in metallo, SB570G-10GOC",
     "image": null
+   },
+   {
+    "shop": "amazon.fr",
+    "price": 457.39,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B0DR337DJG?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:48:26Z",
+    "product": "Sparkle Intel Arc B570 Guardian OC 10GB GDDR6",
+    "image": null
    }
   ],
   "image": "images/gpus-intel-arc-b570.jpg",
-  "lastUpdated": "2026-11-28T15:26:44Z"
+  "lastUpdated": "2026-11-28T23:48:26Z"
  },
  {
   "id": "rtx5000ada",
@@ -3851,13 +3861,13 @@
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0CKPTSVG4?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:36:45Z",
+    "lastSeen": "2026-11-28T23:55:45Z",
     "product": "PNY NVIDIA RTX 5000 Ada Generation 32 GB GDDR6 PCI Express 4.0 Dual Slot 4X DisplayPort, 8K Support, Ventilador Activo Ultra silencioso",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:36:45Z"
+  "lastUpdated": "2026-11-28T23:55:45Z"
  },
  {
   "id": "rtx4500ada",
@@ -3872,16 +3882,6 @@
     "inStock": true,
     "lastSeen": "2026-11-28T01:27:48Z",
     "product": "PNY NVIDIA RTX 4500 Ada Generation",
-    "image": null
-   },
-   {
-    "shop": "amazon.fr",
-    "price": 2773.3,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B0CJQH8519?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:37:33Z",
-    "product": "PNY NVIDIA RTX 4500 Ada Generation 24 Go GDDR6 PCI Express 4.0 Dual Slot 4X DisplayPort, Support 8K, Ventilateur Actif Ultra Silencieux",
     "image": null
    },
    {
@@ -3920,8 +3920,18 @@
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0CJQH8519?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:27:02Z",
+    "lastSeen": "2026-11-28T23:50:40Z",
     "product": "PNY NVIDIA RTX 4500 Ada Generation 24 GB GDDR6 PCI Express 4.0 Dual Slot 4X DisplayPort, 8K Support, Ventilador Activo Ultra silencioso",
+    "image": null
+   },
+   {
+    "shop": "amazon.fr",
+    "price": 2773.3,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B0CJQH8519?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:50:49Z",
+    "product": "PNY NVIDIA RTX 4500 Ada Generation 24 Go GDDR6 PCI Express 4.0 Dual Slot 4X DisplayPort, Support 8K, Ventilateur Actif Ultra Silencieux",
     "image": null
    },
    {
@@ -3930,7 +3940,7 @@
     "currency": "EUR",
     "url": "https://www.amazon.it/dp/B0CJQH8519?tag=fraym06-21",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:27:48Z",
+    "lastSeen": "2026-11-28T23:51:23Z",
     "product": "PNY NVIDIA RTX 4500 Ada Generation - Grafikkarte",
     "image": null
    },
@@ -3940,13 +3950,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0CJQH8519?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:29:09Z",
+    "lastSeen": "2026-11-28T23:52:17Z",
     "product": "PNY NVIDIA RTX 4500 Ada Generation 24GB GDDR6 PCI Express 4.0 Dual Slot 4X DisplayPort, 8K Support, Ultra Quiet Active Fan : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:29:09Z"
+  "lastUpdated": "2026-11-28T23:52:17Z"
  },
  {
   "id": "rtx4000ada",
@@ -3972,26 +3982,6 @@
   "name": "RTX 2000 Ada",
   "priceMin": 739.81,
   "prices": [
-   {
-    "shop": "amazon.it",
-    "price": 925.32,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B0CYQH4LLL?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:28:59Z",
-    "product": "PNY NVIDIA RTX 2000 Ada Professional Graphics Card 16GB GDDR11",
-    "image": null
-   },
-   {
-    "shop": "amazon.fr",
-    "price": 1159.67,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B0CYQH4LLL?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:30:07Z",
-    "product": "PNY NVIDIA RTX 2000 Ada Professional Graphics Card 16GB GDDR8",
-    "image": null
-   },
    {
     "shop": "morele.net",
     "price": 3937.96,
@@ -4083,13 +4073,23 @@
     "image": null
    },
    {
-    "shop": "amazon.com",
-    "price": 798.99,
-    "currency": "USD",
-    "url": "https://www.amazon.com/dp/B0CYQH4LLL?tag=fraym-20",
+    "shop": "amazon.it",
+    "price": 925.32,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B0CYQH4LLL?tag=fraym06-21",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:38:19Z",
-    "product": "PNY NVIDIA RTX 2000 Ada Generation 16GB GDDR6 PCI Express 4.0 Dual Slot, Low Profil 4X MiniDisplayPort, 8K Support, Ultraleiser Aktiver Lüfter : Electronics",
+    "lastSeen": "2026-11-28T23:46:16Z",
+    "product": "PNY NVIDIA RTX 2000 Ada Professional Graphics Card 16GB GDDR11",
+    "image": null
+   },
+   {
+    "shop": "amazon.fr",
+    "price": 955.5,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B0CYQH4LLL?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:49:10Z",
+    "product": "PNY NVIDIA RTX 2000 Ada Professional Graphics Card 16GB GDDR8",
     "image": null
    },
    {
@@ -4098,13 +4098,23 @@
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0CYQH4LLL?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:38:48Z",
+    "lastSeen": "2026-11-28T23:57:02Z",
     "product": "PNY NVIDIA RTX 2000 Ada Professional Graphics Card 16GB GDDR10",
+    "image": null
+   },
+   {
+    "shop": "amazon.com",
+    "price": 798.99,
+    "currency": "USD",
+    "url": "https://www.amazon.com/dp/B0CYQH4LLL?tag=fraym-20",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:59:20Z",
+    "product": "PNY NVIDIA RTX 2000 Ada Generation 16GB GDDR6 PCI Express 4.0 Dual Slot, Low Profil 4X MiniDisplayPort, 8K Support, Ultraleiser Aktiver Lüfter : Electronics",
     "image": null
    }
   ],
   "image": "images/gpus-rtx2000ada.jpg",
-  "lastUpdated": "2026-11-28T15:38:48Z"
+  "lastUpdated": "2026-11-28T23:59:20Z"
  },
  {
   "id": "rtxpro6000bw",
@@ -4237,13 +4247,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0FW53295F?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:41:28Z",
+    "lastSeen": "2026-11-29T00:03:26Z",
     "product": "PNY NVIDIA RTX PRO 6000 Blackwell Workstation Edition : Electronics",
     "image": null
    }
   ],
   "image": "images/gpus-rtxpro6000bw.jpg",
-  "lastUpdated": "2026-11-28T15:41:28Z"
+  "lastUpdated": "2026-11-29T00:03:26Z"
  },
  {
   "id": "radprow7900",
@@ -4266,29 +4276,19 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0C5DK4R3G?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:36:31Z",
+    "lastSeen": "2026-11-28T23:56:57Z",
     "product": "AMD Radeon™ Pro W7900, Professional Graphics Card, Workstation, AI, 3D Rendering, 48GB GDDR6, AV1, 61 TFLOPS, 96CUS, 295W TDP, 8K, 1x Mini DisplayPort, 3 x DisplayPort™ 2.1 : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:36:31Z"
+  "lastUpdated": "2026-11-28T23:56:57Z"
  },
  {
   "id": "radprow7800",
   "name": "Radeon PRO W7800",
   "priceMin": 2632.77,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 2599.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202305160059.html",
-    "inStock": false,
-    "lastSeen": "2026-11-28T01:02:59Z",
-    "product": "AMD Radeon Pro W7800",
-    "image": "https://media.materiel.net/r900/products/MN0006039683.jpg"
-   },
    {
     "shop": "morele.net",
     "price": 11320.93,
@@ -4318,10 +4318,20 @@
     "lastSeen": "2026-11-28T15:00:21Z",
     "product": "AMD Radeon Pro W7800",
     "image": "https://media.ldlc.com/r1600/ld/products/00/06/04/00/LD0006040070.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 2599.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202305160059.html",
+    "inStock": false,
+    "lastSeen": "2026-11-28T23:19:46Z",
+    "product": "AMD Radeon Pro W7800",
+    "image": "https://media.materiel.net/r900/products/MN0006039683.jpg"
    }
   ],
   "image": "images/gpus-radprow7800.jpg",
-  "lastUpdated": "2026-11-28T15:00:21Z"
+  "lastUpdated": "2026-11-28T23:19:46Z"
  },
  {
   "id": "amd-rx-580",
@@ -4374,13 +4384,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B06Y66K3XD?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:38:16Z",
+    "lastSeen": "2026-11-28T23:59:16Z",
     "product": "XFX Radeon RX 580 GTS XXX Edition 1386MHz OC+, 8GB GDDR5, VR Ready, Dual BIOS, 3xDP HDMI DVI, AMD Graphics Card (RX-580P8DFD6) : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:38:16Z"
+  "lastUpdated": "2026-11-28T23:59:16Z"
  },
  {
   "id": "amd-rx-6600-xt",
@@ -4393,13 +4403,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B099Y6439Y?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:37:53Z",
+    "lastSeen": "2026-11-28T23:58:46Z",
     "product": "Sapphire Technology Sapphire Nitro+ AMD Radeon RX 6600 XT 8GB GDDR6 Graphics Card, 11309-01-20G : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:37:53Z"
+  "lastUpdated": "2026-11-28T23:58:46Z"
  },
  {
   "id": "amd-rx-6950-xt",
@@ -4412,13 +4422,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0BKPT56HK?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:40:26Z",
+    "lastSeen": "2026-11-29T00:02:05Z",
     "product": "AMD Radeon™ RX 6950 XT gddr6 Graphics Card : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:40:26Z"
+  "lastUpdated": "2026-11-29T00:02:05Z"
  },
  {
   "id": "gtx1660s",
@@ -4456,16 +4466,6 @@
     "image": "https://images.morele.net/i256/6317640_7_i256.jpg"
    },
    {
-    "shop": "amazon.it",
-    "price": 539.5,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B07ZHWQ81N?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:27:03Z",
-    "product": "ASUS GeForce GTX 1660 Super Overclocked 6GB Dual-Fan Evo Edition VR Ready HDMI DisplayPort DVI Scheda grafica (DUAL-GTX1660S-O6G-EVO)",
-    "image": null
-   },
-   {
     "shop": "amazon.co.uk",
     "price": 461.52,
     "currency": "GBP",
@@ -4476,18 +4476,28 @@
     "image": null
    },
    {
+    "shop": "amazon.it",
+    "price": 539.5,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B07ZHWQ81N?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:44:54Z",
+    "product": "ASUS GeForce GTX 1660 Super Overclocked 6GB Dual-Fan Evo Edition VR Ready HDMI DisplayPort DVI Scheda grafica (DUAL-GTX1660S-O6G-EVO)",
+    "image": null
+   },
+   {
     "shop": "amazon.com",
     "price": 349.0,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B07ZHWQ81N?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:40:28Z",
+    "lastSeen": "2026-11-29T00:02:07Z",
     "product": "ASUS GeForce GTX 1660 Super Overclocked 6GB Dual-Fan Evo Edition VR Ready HDMI DisplayPort DVI Graphics Card, 3 Year Warranty : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:40:28Z"
+  "lastUpdated": "2026-11-29T00:02:07Z"
  },
  {
   "id": "nvidia-gtx-1050-ti",
@@ -4510,49 +4520,19 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B01M360WG6?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:38:25Z",
+    "lastSeen": "2026-11-28T23:59:28Z",
     "product": "ASUS GeForce GTX 1050 Ti 4GB Phoenix Fan Edition DVI-D HDMI DP 1.4 Gaming Graphics Card (PH-GTX1050TI-4G) Graphic Cards, 3 Year Warranty : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:38:25Z"
+  "lastUpdated": "2026-11-28T23:59:28Z"
  },
  {
   "id": "nvidia-gtx-1070-ti",
   "name": "GeForce GTX 1070 Ti",
   "priceMin": 598.81,
   "prices": [
-   {
-    "shop": "amazon.fr",
-    "price": 641.02,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B076RCTXGX?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:28:58Z",
-    "product": "ASUS Geforce GTX 1070 TI ROG Strix A8G Gaming GeForce GTX1070 Carte Graphique 8192 Mo",
-    "image": null
-   },
-   {
-    "shop": "amazon.it",
-    "price": 602.14,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B076RCTXGX?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:30:13Z",
-    "product": "ASUS Geforce GTX 1070 TI ROG Strix A8G Gaming GeForce GTX1070 - Scheda grafica 8192 MB",
-    "image": null
-   },
-   {
-    "shop": "amazon.es",
-    "price": 625.45,
-    "currency": "EUR",
-    "url": "https://www.amazon.es/dp/B076RCTXGX?tag=fraym08-21",
-    "inStock": true,
-    "lastSeen": "2026-11-28T15:28:02Z",
-    "product": "ASUS ROG-STRIX-GTX1070TI-A8G-GAMING GeForce GTX 1070 Ti 8 GB GDDR5 - Tarjeta gráfica (GeForce GTX 1070 Ti, 8 GB, GDDR5, 8008 MHz, 7680 x 4320 Pixeles, PCI Express 3.0)",
-    "image": null
-   },
    {
     "shop": "amazon.co.uk",
     "price": 514.98,
@@ -4562,26 +4542,46 @@
     "lastSeen": "2026-11-28T15:31:01Z",
     "product": "Asus Geforce GTX 1070 TI ROG Strix A8G Gaming GeForce GTX1070 Graphic Card 8192 MB",
     "image": null
+   },
+   {
+    "shop": "amazon.it",
+    "price": 602.14,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B076RCTXGX?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:46:56Z",
+    "product": "ASUS Geforce GTX 1070 TI ROG Strix A8G Gaming GeForce GTX1070 - Scheda grafica 8192 MB",
+    "image": null
+   },
+   {
+    "shop": "amazon.fr",
+    "price": 641.02,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B076RCTXGX?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:48:23Z",
+    "product": "ASUS Geforce GTX 1070 TI ROG Strix A8G Gaming GeForce GTX1070 Carte Graphique 8192 Mo",
+    "image": null
+   },
+   {
+    "shop": "amazon.es",
+    "price": 625.45,
+    "currency": "EUR",
+    "url": "https://www.amazon.es/dp/B076RCTXGX?tag=fraym08-21",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:51:24Z",
+    "product": "ASUS ROG-STRIX-GTX1070TI-A8G-GAMING GeForce GTX 1070 Ti 8 GB GDDR5 - Tarjeta gráfica (GeForce GTX 1070 Ti, 8 GB, GDDR5, 8008 MHz, 7680 x 4320 Pixeles, PCI Express 3.0)",
+    "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:31:01Z"
+  "lastUpdated": "2026-11-28T23:51:24Z"
  },
  {
   "id": "nvidia-gtx-1080",
   "name": "GeForce GTX 1080",
   "priceMin": 525.14,
   "prices": [
-   {
-    "shop": "amazon.fr",
-    "price": 741.26,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B01GELBO1C?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:29:18Z",
-    "product": "Carte Graphique MSI Nvidia GeForce GTX 1080 GAMING X 8G",
-    "image": null
-   },
    {
     "shop": "amazon.co.uk",
     "price": 451.62,
@@ -4611,10 +4611,20 @@
     "lastSeen": "2026-11-28T15:30:29Z",
     "product": "MSI GeForce GTX 1080 GAMING X 8G Scheda Grafica da 8 GB, GDDR5X",
     "image": null
+   },
+   {
+    "shop": "amazon.fr",
+    "price": 740.17,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B01GELBO1C?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:48:37Z",
+    "product": "Carte Graphique MSI Nvidia GeForce GTX 1080 GAMING X 8G",
+    "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:30:29Z"
+  "lastUpdated": "2026-11-28T23:48:37Z"
  },
  {
   "id": "nvidia-gtx-960",
@@ -4627,29 +4637,19 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B00SKTY6PS?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:40:29Z",
+    "lastSeen": "2026-11-29T00:02:09Z",
     "product": "MSI Video Card GTX 960 GAMING 2G Retail : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:40:29Z"
+  "lastUpdated": "2026-11-29T00:02:09Z"
  },
  {
   "id": "nvidia-rtx-2080-ti",
   "name": "GeForce RTX 2080 Ti",
   "priceMin": 738.89,
   "prices": [
-   {
-    "shop": "amazon.fr",
-    "price": 1545.33,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B07HNMT91C?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-11-28T15:24:29Z",
-    "product": "ASUS 90YV0CC0-M0NM00 Carte Graphique Nvidia Geforce ROG Strix RTX 2080TI 11 Go",
-    "image": null
-   },
    {
     "shop": "amazon.it",
     "price": 1151.83,
@@ -4661,12 +4661,22 @@
     "image": null
    },
    {
+    "shop": "amazon.fr",
+    "price": 1545.33,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B07HNMT91C?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:51:03Z",
+    "product": "ASUS 90YV0CC0-M0NM00 Carte Graphique Nvidia Geforce ROG Strix RTX 2080TI 11 Go",
+    "image": null
+   },
+   {
     "shop": "amazon.es",
     "price": 1175.7,
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B07HNMT91C?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:28:09Z",
+    "lastSeen": "2026-11-28T23:51:30Z",
     "product": "ASUS ROG Strix GeForce RTX 2080 Ti OC Edition - Tarjeta gráfica (11 GB, GDDR6, 352 bits, 7680 x 4320 Pixeles, PCI Express 3.0)",
     "image": null
    },
@@ -4676,39 +4686,19 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B07HNMT91C?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:41:23Z",
+    "lastSeen": "2026-11-29T00:03:20Z",
     "product": "ASUS GeForce RTX 2080 TI ROG Strix 11GB GDDR6 Graphics Card : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:41:23Z"
+  "lastUpdated": "2026-11-29T00:03:20Z"
  },
  {
   "id": "nvidia-rtx-3080-12g",
   "name": "GeForce RTX 3080 12G",
   "priceMin": 967.59,
   "prices": [
-   {
-    "shop": "amazon.fr",
-    "price": 1471.58,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B09TNLQRSJ?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-11-27T16:39:43Z",
-    "product": "MSI Gaming GeForce RTX 3080 LHR 12 Go GDRR6X 384 Bits HDMI/DP Nvlink Torx Fan 3 Ampères Architecture OC Carte Graphique (RTX 3080 Ventus 3X Plus 12G OC LHR)",
-    "image": null
-   },
-   {
-    "shop": "amazon.es",
-    "price": 1811.51,
-    "currency": "EUR",
-    "url": "https://www.amazon.es/dp/B09TNLQRSJ?tag=fraym08-21",
-    "inStock": true,
-    "lastSeen": "2026-11-27T16:40:38Z",
-    "product": "MSI Gaming GeForce RTX 3080 LHR 12GB GDRR6X 384-Bit HDMI/DP Nvlink Torx Fan 3 Ampere Architecture OC Tarjeta gráfica (RTX 3080 Ventus 3X Plus 12G OC LHR)",
-    "image": null
-   },
    {
     "shop": "amazon.co.uk",
     "price": 1507.31,
@@ -4720,12 +4710,32 @@
     "image": null
    },
    {
+    "shop": "amazon.es",
+    "price": 1811.51,
+    "currency": "EUR",
+    "url": "https://www.amazon.es/dp/B09TNLQRSJ?tag=fraym08-21",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:44:27Z",
+    "product": "MSI Gaming GeForce RTX 3080 LHR 12GB GDRR6X 384-Bit HDMI/DP Nvlink Torx Fan 3 Ampere Architecture OC Tarjeta gráfica (RTX 3080 Ventus 3X Plus 12G OC LHR)",
+    "image": null
+   },
+   {
+    "shop": "amazon.fr",
+    "price": 1471.58,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B09TNLQRSJ?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:46:29Z",
+    "product": "MSI Gaming GeForce RTX 3080 LHR 12 Go GDRR6X 384 Bits HDMI/DP Nvlink Torx Fan 3 Ampères Architecture OC Carte Graphique (RTX 3080 Ventus 3X Plus 12G OC LHR)",
+    "image": null
+   },
+   {
     "shop": "amazon.it",
     "price": 1573.57,
     "currency": "EUR",
     "url": "https://www.amazon.it/dp/B09TNLQRSJ?tag=fraym06-21",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:26:07Z",
+    "lastSeen": "2026-11-28T23:50:08Z",
     "product": "MSI Gaming GeForce RTX 3080 LHR 12 GB GDRR6X 384 bit HDMI/DP Nvlink Torx Fan 3 Ampere Architettura OC Scheda grafica (RTX 3080 Ventus 3X Plus 12G OC LHR)",
     "image": null
    },
@@ -4735,39 +4745,19 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B09TNLQRSJ?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:40:31Z",
+    "lastSeen": "2026-11-29T00:02:11Z",
     "product": "msi Gaming GeForce RTX 3080 LHR 12GB GDRR6X 384-Bit HDMI/DP Nvlink Torx Fan 3 Ampere Architecture OC Graphics Card (RTX 3080 Ventus 3X Plus 12G OC LHR) : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:40:31Z"
+  "lastUpdated": "2026-11-29T00:02:11Z"
  },
  {
   "id": "radprow7600",
   "name": "Radeon PRO W7600",
   "priceMin": 504.16,
   "prices": [
-   {
-    "shop": "amazon.it",
-    "price": 683.65,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B0CK29X5GV?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:28:12Z",
-    "product": "AMD Radeon Pro W7600 - Grafikkarte - Radeon Pro",
-    "image": null
-   },
-   {
-    "shop": "amazon.es",
-    "price": 674.78,
-    "currency": "EUR",
-    "url": "https://www.amazon.es/dp/B0CK29X5GV?tag=fraym08-21",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:29:46Z",
-    "product": "Amd Radeon Pro W7600 - Grafikkarten - Radeon Pro W7600 - 8gb Gddr6 - Pcie 4,0 X8 - 4 X Displayport (100-300000077)",
-    "image": null
-   },
    {
     "shop": "amazon.de",
     "price": 504.16,
@@ -4819,18 +4809,38 @@
     "image": null
    },
    {
+    "shop": "amazon.it",
+    "price": 683.65,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B0CK29X5GV?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:45:37Z",
+    "product": "AMD Radeon Pro W7600 - Grafikkarte - Radeon Pro",
+    "image": null
+   },
+   {
+    "shop": "amazon.es",
+    "price": 674.78,
+    "currency": "EUR",
+    "url": "https://www.amazon.es/dp/B0CK29X5GV?tag=fraym08-21",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:45:40Z",
+    "product": "Amd Radeon Pro W7600 - Grafikkarten - Radeon Pro W7600 - 8gb Gddr6 - Pcie 4,0 X8 - 4 X Displayport (100-300000077)",
+    "image": null
+   },
+   {
     "shop": "amazon.com",
     "price": 599.0,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0CK29X5GV?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:34:11Z",
+    "lastSeen": "2026-11-28T23:54:33Z",
     "product": "AMD Radeon Pro W7600 100-300000077 : Electronics",
     "image": null
    }
   ],
   "image": "images/gpus-radprow7600.jpg",
-  "lastUpdated": "2026-11-28T15:34:11Z"
+  "lastUpdated": "2026-11-28T23:54:33Z"
  },
  {
   "id": "radprow7700",
@@ -4882,13 +4892,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B07QC8RSZB?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:36:22Z",
+    "lastSeen": "2026-11-28T23:56:45Z",
     "product": "ZOTAC Gaming GeForce RTX 2060, Black : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:36:22Z"
+  "lastUpdated": "2026-11-28T23:56:45Z"
  },
  {
   "id": "rtx3090ti",
@@ -4927,7 +4937,7 @@
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:40:25Z"
+  "lastUpdated": "2026-11-29T00:02:03Z"
  },
  {
   "id": "rtx4070",
@@ -4940,18 +4950,18 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0BZHCQ6PF?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:35:43Z",
+    "lastSeen": "2026-11-28T23:55:53Z",
     "product": "GIGABYTE GeForce RTX 4070 WINDFORCE OC 12G Graphics Card, 3X WINDFORCE Fans, 12GB 192-bit GDDR6X, GV-N4070WF3OC-12GD Video Card : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:35:43Z"
+  "lastUpdated": "2026-11-28T23:55:53Z"
  },
  {
   "id": "rtx4070s",
   "name": "GeForce RTX 4070 Super",
-  "priceMin": 975.93,
+  "priceMin": 832.3,
   "prices": [
    {
     "shop": "morele.net",
@@ -4969,23 +4979,23 @@
     "currency": "EUR",
     "url": "https://www.amazon.fr/dp/B0CSJV61BN?tag=fraym-21",
     "inStock": true,
-    "lastSeen": "2026-11-28T01:37:47Z",
+    "lastSeen": "2026-11-28T23:50:50Z",
     "product": "GIGABYTE GeForce RTX 4070 Super WINDFORCE OC 12G Carte Graphique, 3 Ventilateurs WINDFORCE, 12 Go 192 Bits GDDR6X, GV-N407SWF3OC-12GD Carte vidéo",
     "image": null
    },
    {
     "shop": "amazon.com",
-    "price": 1054.0,
+    "price": 898.88,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0CSJV61BN?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:40:36Z",
+    "lastSeen": "2026-11-29T00:02:17Z",
     "product": "GIGABYTE GeForce RTX 4070 Super WINDFORCE OC 12G Graphics Card, 3X WINDFORCE Fans, 12GB 192-bit GDDR6X, GV-N407SWF3OC-12GD Video Card : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:40:36Z"
+  "lastUpdated": "2026-11-29T00:02:17Z"
  },
  {
   "id": "rtx4070tis",
@@ -5026,13 +5036,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0BNYR4VX8?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:36:25Z",
+    "lastSeen": "2026-11-28T23:56:49Z",
     "product": "PNY NVIDIA RTX 6000 ADA : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:36:25Z"
+  "lastUpdated": "2026-11-28T23:56:49Z"
  },
  {
   "id": "rx7900xt",
@@ -5065,13 +5075,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0BR6L7TKR?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:34:39Z",
+    "lastSeen": "2026-11-28T23:55:04Z",
     "product": "Sapphire 11323-02-20G Pulse AMD Radeon RX 7900 XT Gaming Graphics Card with 20GB GDDR6, AMD RDNA 3 : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:34:39Z"
+  "lastUpdated": "2026-11-28T23:55:04Z"
  },
  {
   "id": "rx7900xtx",
@@ -5113,13 +5123,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B07JBTS8HR?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:35:27Z",
+    "lastSeen": "2026-11-28T23:55:37Z",
     "product": "Gigabyte GeForce RTX 2070 Windforce 8G Graphics Card, 3X Windforce Fans, 8GB 256-Bit GDDR6, GV-N2070WF3-8GC Video Card : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:35:27Z"
+  "lastUpdated": "2026-11-28T23:55:37Z"
  },
  {
   "id": "rx7700xt",
@@ -5150,13 +5160,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B01I5O5AP2?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:37:14Z",
+    "lastSeen": "2026-11-28T23:57:54Z",
     "product": "ZOTAC GeForce GTX 1060 AMP Edition, ZT-P10600B-10M, 6GB GDDR5 VR Ready Super Compact Gaming Graphics Card : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:37:14Z"
+  "lastUpdated": "2026-11-28T23:57:54Z"
  },
  {
   "id": "amd-rx-560",
@@ -5226,26 +5236,6 @@
   "priceMin": 309.88,
   "prices": [
    {
-    "shop": "amazon.fr",
-    "price": 356.26,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B07NJPKZQG?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:28:50Z",
-    "product": "GIGABYTE GeForce GTX 1660 Ti OC 6G 192 Bits GDDR6 DisplayPort 1.4 HDMI 2.0B avec système de Refroidissement Windforce 2X Gv-N166TOC-6GD",
-    "image": null
-   },
-   {
-    "shop": "amazon.es",
-    "price": 362.03,
-    "currency": "EUR",
-    "url": "https://www.amazon.es/dp/B07NJPKZQG?tag=fraym08-21",
-    "inStock": true,
-    "lastSeen": "2026-11-28T01:37:01Z",
-    "product": "GIGABYTE Tarjeta Grafica GV-N166TOC-6GD GTX 1660TI OC 6GB GDDR6 1*HDMI/3*DP",
-    "image": null
-   },
-   {
     "shop": "morele.net",
     "price": 1332.5,
     "currency": "PLN",
@@ -5286,16 +5276,6 @@
     "image": "https://images.morele.net/i256/9471880_0_i256.jpg"
    },
    {
-    "shop": "amazon.it",
-    "price": 367.55,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B07NJPKZQG?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-11-28T15:25:06Z",
-    "product": "Sistema di raffreddamento scheda grafica GIGABYTE GeForce GTX 1660 Ti OC 6G 192-bit GDDR6 DisplayPort 1.4 HDMI 2.0 B con sistema di raffreddamento Windforce 2X Gv-N166TOC-6GD",
-    "image": null
-   },
-   {
     "shop": "amazon.co.uk",
     "price": 294.76,
     "currency": "GBP",
@@ -5304,10 +5284,40 @@
     "lastSeen": "2026-11-28T15:26:49Z",
     "product": "Gigabyte GEFORCE GTX 1660 TI OC 6G",
     "image": null
+   },
+   {
+    "shop": "amazon.fr",
+    "price": 356.26,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B07NJPKZQG?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:48:18Z",
+    "product": "GIGABYTE GeForce GTX 1660 Ti OC 6G 192 Bits GDDR6 DisplayPort 1.4 HDMI 2.0B avec système de Refroidissement Windforce 2X Gv-N166TOC-6GD",
+    "image": null
+   },
+   {
+    "shop": "amazon.es",
+    "price": 362.03,
+    "currency": "EUR",
+    "url": "https://www.amazon.es/dp/B07NJPKZQG?tag=fraym08-21",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:48:40Z",
+    "product": "GIGABYTE Tarjeta Grafica GV-N166TOC-6GD GTX 1660TI OC 6GB GDDR6 1*HDMI/3*DP",
+    "image": null
+   },
+   {
+    "shop": "amazon.it",
+    "price": 367.55,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B07NJPKZQG?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-11-28T23:49:13Z",
+    "product": "Sistema di raffreddamento scheda grafica GIGABYTE GeForce GTX 1660 Ti OC 6G 192-bit GDDR6 DisplayPort 1.4 HDMI 2.0 B con sistema di raffreddamento Windforce 2X Gv-N166TOC-6GD",
+    "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:26:49Z"
+  "lastUpdated": "2026-11-28T23:49:13Z"
  },
  {
   "id": "nvidia-rtx-2080-super",
@@ -5357,13 +5367,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B09YHTMKL2?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:34:43Z",
+    "lastSeen": "2026-11-28T23:55:10Z",
     "product": "MSI Gaming Radeon RX 6750 XT 192-bit 12GB GDDR6 DP/HDMI Triple Torx 4.0 Fans FreeSync DirectX 12 VR Ready OC Graphics Card (RX 6750 XT Gaming X Trio 12G) : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:34:43Z"
+  "lastUpdated": "2026-11-28T23:55:10Z"
  },
  {
   "id": "rx6650xt",
@@ -5376,13 +5386,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B09VYHB8XG?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:36:05Z",
+    "lastSeen": "2026-11-28T23:56:23Z",
     "product": "PowerColor Hellhound AMD Radeon RX 6650 XT Graphics Card with 8GB GDDR6 Memory : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:36:05Z"
+  "lastUpdated": "2026-11-28T23:56:23Z"
  },
  {
   "id": "intel-arc-a580",
@@ -5440,13 +5450,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B08VHWFWSD?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:37:47Z",
+    "lastSeen": "2026-11-28T23:58:38Z",
     "product": "MAXSUN AMD Radeon RX 550 4GB GDDR5 ITX Computer PC Gaming Video Graphics Card GPU 128-Bit DirectX 12 PCI Express X16 3.0 DVI-D Dual Link, HDMI, DisplayPort : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:37:47Z"
+  "lastUpdated": "2026-11-28T23:58:38Z"
  },
  {
   "id": "rx6700xt",
@@ -5552,7 +5562,7 @@
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:00:21Z"
+  "lastUpdated": "2026-11-28T23:53:42Z"
  },
  {
   "id": "nvidia-gtx-1650",
@@ -5642,7 +5652,7 @@
     "currency": "EUR",
     "url": "https://www.amazon.fr/dp/B01M4MIU94?tag=fraym-21",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:28:54Z",
+    "lastSeen": "2026-11-28T23:54:15Z",
     "product": "Zotac GeForce GTX 1050 Mini GeForce GTX 1050 2Go GDDR5 - Cartes Graphiques (NVIDIA, GeForce GTX 1050, 7680 x 4320 Pixels, GDDR5, PCI Express 3.0, 2.0b)",
     "image": null
    },
@@ -5652,13 +5662,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B01M4MIU94?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:41:19Z",
+    "lastSeen": "2026-11-29T00:03:15Z",
     "product": "ZOTAC GeForce GTX 1050, 2GB GDDR5 DisplayPort, HDMI, Dual-Link DVI-D, Super Compact Gaming Graphics Card (ZT-P10500A-10L) : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:41:19Z"
+  "lastUpdated": "2026-11-29T00:03:15Z"
  },
  {
   "id": "nvidia-gtx-1650-super",
@@ -5681,12 +5691,12 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B081Q6KKDS?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-11-28T15:41:20Z",
+    "lastSeen": "2026-11-29T00:03:17Z",
     "product": "GIGABYTE MSI GeForce GTX 1650 Super Ventus XS OC Gaming GeForce GTX 1650 Super 128-Bit HDMI/DP/DVI 4GB GDRR6 HDCP Support DirectX 12 Dual Fan VR Ready OC Graphics Card (GTX 1650 Super Ventus XS OC) : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-11-28T15:41:20Z"
+  "lastUpdated": "2026-11-29T00:03:17Z"
  }
 ]

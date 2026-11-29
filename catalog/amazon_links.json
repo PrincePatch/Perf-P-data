@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T15:41:28Z",
+ "generated": "2026-11-29T00:03:26Z",
  "markets": [
   "amazon.fr",
   "amazon.de",
@@ -9,8 +9,8 @@
   "amazon.com",
   "amazon.com.au"
  ],
- "nativeLinks": 2204,
- "onelinkLinks": 1261,
+ "nativeLinks": 2203,
+ "onelinkLinks": 1262,
  "note": "Liens d'affiliation Amazon pre-calcules vers la FICHE PRODUIT (/dp/<ASIN>), utilises par l'app quand aucune offre Amazon verifiee n'est disponible. ASIN valides sur la fiche Amazon elle-meme ; les marketplaces sans fiche recoivent le lien d'une marketplace voisine, OneLink redirigeant l'acheteur.",
  "items": {
   "gpus": {
@@ -7404,7 +7404,6 @@
      "amazon.fr",
      "amazon.de",
      "amazon.it",
-     "amazon.co.uk",
      "amazon.com"
     ],
     "links": {
@@ -7412,7 +7411,7 @@
      "amazon.de": "https://www.amazon.de/dp/B0BSNBHCK1?tag=fraym03-21",
      "amazon.es": "https://www.amazon.fr/dp/B0BSNBHCK1?tag=fraym-21",
      "amazon.it": "https://www.amazon.it/dp/B0BSNBHCK1?tag=fraym06-21",
-     "amazon.co.uk": "https://www.amazon.co.uk/dp/B0BSNBHCK1?tag=fraym0a-21",
+     "amazon.co.uk": "https://www.amazon.de/dp/B0BSNBHCK1?tag=fraym03-21",
      "amazon.com": "https://www.amazon.com/dp/B0BSNBHCK1?tag=fraym-20",
      "amazon.com.au": "https://www.amazon.com/dp/B0BSNBHCK1?tag=fraym-20"
     }

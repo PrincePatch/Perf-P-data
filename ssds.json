@@ -166,13 +166,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0B9C3ZVHR?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-04T13:10:49Z",
+    "lastSeen": "2026-12-05T01:11:10Z",
     "product": "Samsung 990 Pro 1TB Gen4 NVMe SSD 7450MB/s 6900MB/s R/W 1550K/1200K IOPS 600TBW 1.5M Hrs MTBF for PS5 5yrs : Clothing, Shoes & Jewelry",
     "image": null
    }
   ],
   "image": "images/ssds-nvme-990pro.jpg",
-  "lastUpdated": "2026-12-04T13:10:49Z"
+  "lastUpdated": "2026-12-05T01:11:10Z"
  },
  {
   "id": "nvme-990evo",
@@ -264,13 +264,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0BJL61R71?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-04T13:15:02Z",
+    "lastSeen": "2026-12-05T01:14:47Z",
     "product": "Kingston Fury Renegade 1TB PCIe Gen 4.0 NVMe M.2 Internal Gaming SSD with Heat Sink | PS5 Ready | Up to 7300MB/s | SFYRSK/1000G : Electronics",
     "image": null
    }
   ],
   "image": "images/ssds-nvme-fury.jpg",
-  "lastUpdated": "2026-12-04T13:15:02Z"
+  "lastUpdated": "2026-12-05T01:14:47Z"
  },
  {
   "id": "nvme-sn770",
@@ -421,13 +421,13 @@
     "currency": "EUR",
     "url": "https://www.amazon.fr/dp/B08PC3PGZM?tag=fraym-21",
     "inStock": true,
-    "lastSeen": "2026-12-04T12:59:56Z",
+    "lastSeen": "2026-12-05T01:08:21Z",
     "product": "Samsung SSD 870 EVO MZ-77E250B/EU | Disque SSD interne 2,5’’ haute vitesse, 250 Go - Pour les gamers et professionnels.",
     "image": null
    }
   ],
   "image": "images/ssds-sata-870-250.jpg",
-  "lastUpdated": "2026-12-04T12:59:56Z"
+  "lastUpdated": "2026-12-05T01:08:21Z"
  },
  {
   "id": "hdd-wdblue-2tb",
@@ -815,7 +815,7 @@
  {
   "id": "nvme-sn850x-1tb",
   "name": "WD Black SN850X 1 To",
-  "priceMin": 299.99,
+  "priceMin": 303.11,
   "prices": [
    {
     "shop": "morele.net",
@@ -826,16 +826,6 @@
     "lastSeen": "2026-12-02T14:51:57Z",
     "product": "Dysk SSD SanDisk Black SN850X 1TB M.2 2280 PCI-E x4 Gen4 NVMe (WDS100T2X0E)",
     "image": "https://images.morele.net/i256/12289814_7_i256.jpg"
-   },
-   {
-    "shop": "amazon.es",
-    "price": 299.99,
-    "currency": "EUR",
-    "url": "https://www.amazon.es/dp/B0B7CPSN2K?tag=fraym08-21",
-    "inStock": true,
-    "lastSeen": "2026-12-03T19:46:25Z",
-    "product": "WD_BLACK SN850X NVMe SSD, 1 TB M.2 2280, NVMe SSD con disipador de calor, Velocidades de lectura hasta 7300 MB/s, escritura 6300 MB/s, SSD para Juegos internos, PCIe Gen 4, SSD de alto rendimento",
-    "image": null
    }
   ],
   "image": null,
@@ -844,18 +834,8 @@
  {
   "id": "nvme-sn770-1tb",
   "name": "WD Black SN770 1 To",
-  "priceMin": 306.96,
+  "priceMin": 364.4,
   "prices": [
-   {
-    "shop": "amazon.es",
-    "price": 306.96,
-    "currency": "EUR",
-    "url": "https://www.amazon.es/dp/B09QV692XY?tag=fraym08-21",
-    "inStock": true,
-    "lastSeen": "2026-12-03T19:57:21Z",
-    "product": "WD_BLACK SN770 NVMe SSD, 1 TB M.2 2280 Game Drive, Velocidad de lectura hasta 5150 MB/s, PCIe Gen4 NVMe, SSD de juegos de alto rendimiento",
-    "image": null
-   },
    {
     "shop": "amazon.com",
     "price": 393.55,
@@ -931,13 +911,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0BGSWQ4FC?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-04T13:10:16Z",
+    "lastSeen": "2026-12-05T01:10:42Z",
     "product": "Kingston 1TB KC3000, M.2 2280 PCIe, NVMe, SKC3000S/1024G SSD : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-04T13:10:16Z"
+  "lastUpdated": "2026-12-05T01:10:42Z"
  },
  {
   "id": "nvme-mp600pro-1tb",
@@ -1148,16 +1128,6 @@
   "priceMin": 351.84,
   "prices": [
    {
-    "shop": "amazon.co.uk",
-    "price": 353.11,
-    "currency": "GBP",
-    "url": "https://www.amazon.co.uk/dp/B0CM42DVBR?tag=fraym0a-21",
-    "inStock": true,
-    "lastSeen": "2026-12-02T15:22:47Z",
-    "product": "Corsair MP700 PRO 2TB M.2 PCIe Gen5 x4 NVMe 2.0 SSD – M.2 2280 – Up to 12,400MB/sec Sequential Read – High-Density TLC NAND – Black",
-    "image": null
-   },
-   {
     "shop": "morele.net",
     "price": 2494.64,
     "currency": "PLN",
@@ -1168,18 +1138,28 @@
     "image": "https://images.morele.net/i256/13173490_0_i256.jpg"
    },
    {
+    "shop": "amazon.co.uk",
+    "price": 353.11,
+    "currency": "GBP",
+    "url": "https://www.amazon.co.uk/dp/B0CM42DVBR?tag=fraym0a-21",
+    "inStock": true,
+    "lastSeen": "2026-12-05T01:00:05Z",
+    "product": "Corsair MP700 PRO 2TB M.2 PCIe Gen5 x4 NVMe 2.0 SSD – M.2 2280 – Up to 12,400MB/sec Sequential Read – High-Density TLC NAND – Black",
+    "image": null
+   },
+   {
     "shop": "amazon.com",
     "price": 379.99,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0CM42DVBR?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-04T13:09:58Z",
+    "lastSeen": "2026-12-05T01:10:27Z",
     "product": "Corsair MP700 PRO 2TB M.2 PCIe Gen5 x4 NVMe 2.0 SSD – M.2 2280 – Up to 12,400MB/sec Sequential Read – High-Density TLC NAND – Black : Electronics",
     "image": null
    }
   ],
   "image": "images/ssds-nvme-mp700-2tb.jpg",
-  "lastUpdated": "2026-12-04T13:09:58Z"
+  "lastUpdated": "2026-12-05T01:10:27Z"
  },
  {
   "id": "nvme-980pro",
@@ -1211,13 +1191,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0977LW48F?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-04T13:10:29Z",
+    "lastSeen": "2026-12-05T01:10:53Z",
     "product": "Seagate FireCuda 530 1TB Solid State Drive - M.2 PCIe Gen4 Ã—4 NVMe 1.4, PS5 Internal SSD, speeds up to 7300MB/s, 3D TLC NAND, 1275 TBW, 1.8M MTBF, Heatsink, Rescue Services (ZP1000GM3A023) : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-04T13:10:29Z"
+  "lastUpdated": "2026-12-05T01:10:53Z"
  },
  {
   "id": "nvme-nv2-1tb",
@@ -1241,40 +1221,40 @@
  {
   "id": "nvme-sn570",
   "name": "WD Blue SN570 (Gen3)",
-  "priceMin": 148.14,
+  "priceMin": 148.12,
   "prices": [
    {
     "shop": "amazon.com",
-    "price": 159.99,
+    "price": 159.97,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B09HKDQ1RN?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-04T13:14:25Z",
+    "lastSeen": "2026-12-05T01:14:16Z",
     "product": "Western Digital 1TB WD Blue SN570 NVMe Internal Solid State Drive SSD - Gen3 x4 PCIe 8Gb/s, M.2 2280, Up to 3,500 MB/s - WDS100T3B0C : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-04T13:14:25Z"
+  "lastUpdated": "2026-12-05T01:14:16Z"
  },
  {
   "id": "nvme-sn570-1tb",
   "name": "WD Blue SN570 1 To",
-  "priceMin": 148.14,
+  "priceMin": 148.12,
   "prices": [
    {
     "shop": "amazon.com",
-    "price": 159.99,
+    "price": 159.97,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B09HKDQ1RN?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-04T13:16:50Z",
+    "lastSeen": "2026-12-05T01:16:18Z",
     "product": "Western Digital 1TB WD Blue SN570 NVMe Internal Solid State Drive SSD - Gen3 x4 PCIe 8Gb/s, M.2 2280, Up to 3,500 MB/s - WDS100T3B0C : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-04T13:16:50Z"
+  "lastUpdated": "2026-12-05T01:16:18Z"
  },
  {
   "id": "nvme-sn8100-2tb",
@@ -1298,7 +1278,7 @@
  {
   "id": "nvme-sn850x-4t",
   "name": "WD Black SN850X 4 To",
-  "priceMin": 823.02,
+  "priceMin": 930.52,
   "prices": [
    {
     "shop": "morele.net",
@@ -1311,28 +1291,18 @@
     "image": "https://images.morele.net/i256/12268976_5_i256.jpg"
    },
    {
-    "shop": "amazon.es",
-    "price": 823.02,
-    "currency": "EUR",
-    "url": "https://www.amazon.es/dp/B0D9WTKV1B?tag=fraym08-21",
-    "inStock": true,
-    "lastSeen": "2026-12-03T19:52:22Z",
-    "product": "WD_BLACK SN850X NVMe SSD, 4 TB M.2 2280, NVMe SSD con disipador de calor, Velocidades de lectura hasta 7300 MB/s, escritura 6600 MB/s, SSD para Juegos internos, PCIe Gen4, SSD de alto rendimento",
-    "image": null
-   },
-   {
     "shop": "amazon.com",
     "price": 1099.0,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0D9WTKV1B?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-04T13:16:30Z",
+    "lastSeen": "2026-12-05T01:16:03Z",
     "product": "WD_Black SN850X 4TB NVMe SSD with Heatsink - M.2 2280, Up to 7,300 MB/s Read speeds, Up to 6,300 MB/s Write speeds, Gaming Expansion, High Performance Internal Solid State Drive - WDS400T2XHE : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-04T13:16:30Z"
+  "lastUpdated": "2026-12-05T01:16:03Z"
  },
  {
   "id": "nvme-t705",
@@ -1381,22 +1351,22 @@
    },
    {
     "shop": "amazon.com",
-    "price": 279.0,
+    "price": 279.99,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0CTRV9CVP?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-04T13:09:39Z",
+    "lastSeen": "2026-12-05T01:10:11Z",
     "product": "Crucial T705 PCIe Gen5 NVMe 1TB SSD, Up to 13,600MB/s, TLC NAND, Intel & Ryzen Compatible, for Hardcore Gaming & High-Speed Storage, Solid State Drive, Includes 1Mo Adobe CC – CT1000T705SSD3 : Electronics",
     "image": null
    }
   ],
   "image": "images/ssds-nvme-t705.jpg",
-  "lastUpdated": "2026-12-04T13:09:39Z"
+  "lastUpdated": "2026-12-05T01:10:11Z"
  },
  {
   "id": "nvme-t705-2tb",
   "name": "Crucial T705 2 To",
-  "priceMin": 659.34,
+  "priceMin": 652.25,
   "prices": [
    {
     "shop": "amazon.co.uk",
@@ -1404,7 +1374,7 @@
     "currency": "GBP",
     "url": "https://www.amazon.co.uk/dp/B0CTS93WML?tag=fraym0a-21",
     "inStock": true,
-    "lastSeen": "2026-12-03T19:53:29Z",
+    "lastSeen": "2026-12-05T01:04:03Z",
     "product": "Crucial T705 2TB SSD PCIe Gen5 NVMe M.2 with Premium Heatsink, Up to 14,500MB/s, Microsoft DirectStorage, PCIe 4.0 Backwards Compatible, Internal Solid State Drive - CT2000T705SSD5",
     "image": null
    },
@@ -1414,23 +1384,23 @@
     "currency": "EUR",
     "url": "https://www.amazon.fr/dp/B0CTS93WML?tag=fraym-21",
     "inStock": true,
-    "lastSeen": "2026-12-04T13:06:22Z",
+    "lastSeen": "2026-12-05T01:10:44Z",
     "product": "Crucial T705 SSD 2To PCIe Gen5 NVMe M.2 avec Dissipateur Premium, Jusqu’à 14.500Mo/s, Microsoft DirectStorage, Rétrocompatibilité PCIe 4.0, Disque Dur Interne - CT2000T705SSD5",
     "image": null
    },
    {
     "shop": "amazon.es",
-    "price": 659.34,
+    "price": 652.25,
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0CTS93WML?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-04T13:10:06Z",
+    "lastSeen": "2026-12-05T01:12:17Z",
     "product": "Crucial T705 SSD 2TB PCIe 5.0 x4 Gen5 NVMe M.2 con Disipador, Velocidades de Lectura hasta 14500 MB/s, Escritura 12700 MB/s, para PC de Escritorio, TLC NAND, Disco Duro Interno - CT2000T705SSD5",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-04T13:10:06Z"
+  "lastUpdated": "2026-12-05T01:12:17Z"
  },
  {
   "id": "sata-bx500-1tb",
@@ -1463,13 +1433,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B07YD579WM?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-04T13:11:51Z",
+    "lastSeen": "2026-12-05T01:12:03Z",
     "product": "Crucial BX500 1TB 3D NAND SATA 2.5-Inch Internal SSD, up to 540MB/s - CT1000BX500SSD1, Solid State Drive : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-04T13:11:51Z"
+  "lastUpdated": "2026-12-05T01:12:03Z"
  },
  {
   "id": "sata-mx500",
@@ -1514,12 +1484,22 @@
     "image": "https://images.morele.net/i256/9642900_5_i256.jpg"
    },
    {
+    "shop": "amazon.com",
+    "price": 149.99,
+    "currency": "USD",
+    "url": "https://www.amazon.com/dp/B09DVQQL9G?tag=fraym-20",
+    "inStock": true,
+    "lastSeen": "2026-12-04T13:16:38Z",
+    "product": "Western Digital 1TB WD Green SN350 NVMe Internal SSD Solid State Drive - Gen3 PCIe, QLC, M.2 2280, Up to 3,200 MB/s - WDS100T3G0C : Electronics",
+    "image": null
+   },
+   {
     "shop": "amazon.de",
     "price": 244.98,
     "currency": "EUR",
     "url": "https://www.amazon.de/dp/B09DVQQL9G?tag=fraym03-21",
     "inStock": true,
-    "lastSeen": "2026-12-04T13:01:50Z",
+    "lastSeen": "2026-12-05T01:07:07Z",
     "product": "WD Green SN350 1TB NVMe Internal SSD Solid State Drive - Gen3 PCIe, QLC, M.2 2280, Up to 3,200 MB/s",
     "image": null
    },
@@ -1529,23 +1509,13 @@
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B09DVQQL9G?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-04T13:04:55Z",
+    "lastSeen": "2026-12-05T01:08:35Z",
     "product": "WD Green SN350 1TB NVMe Internal SSD Solid State Drive - Gen3 PCIe, QLC, M.2 2280, Up to 3,200 MB/s",
-    "image": null
-   },
-   {
-    "shop": "amazon.com",
-    "price": 149.99,
-    "currency": "USD",
-    "url": "https://www.amazon.com/dp/B09DVQQL9G?tag=fraym-20",
-    "inStock": true,
-    "lastSeen": "2026-12-04T13:16:38Z",
-    "product": "Western Digital 1TB WD Green SN350 NVMe Internal SSD Solid State Drive - Gen3 PCIe, QLC, M.2 2280, Up to 3,200 MB/s - WDS100T3G0C : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-04T13:16:38Z"
+  "lastUpdated": "2026-12-05T01:08:35Z"
  },
  {
   "id": "nvme-t700",
@@ -1617,13 +1587,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0C3K7MTSY?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-04T13:11:37Z",
+    "lastSeen": "2026-12-05T01:11:51Z",
     "product": "Crucial T700 PCIe Gen5 NVMe 2TB SSD, Up to 12,400MB/s, Intel & Ryzen Compatible, for Hardcore Gaming & High-Speed Storage, Solid State Drive – CT2000T700SSD3 : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-04T13:11:37Z"
+  "lastUpdated": "2026-12-05T01:11:51Z"
  },
  {
   "id": "sata-blue",
@@ -1636,13 +1606,13 @@
     "currency": "GBP",
     "url": "https://www.amazon.co.uk/dp/B073SB2MXT?tag=fraym0a-21",
     "inStock": true,
-    "lastSeen": "2026-12-03T19:47:59Z",
+    "lastSeen": "2026-12-05T01:01:04Z",
     "product": "WD Blue 3D NAND Internal SSD M.2 SATA - 1 TB, Blue - High Performance",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-03T19:57:02Z"
+  "lastUpdated": "2026-12-05T01:01:04Z"
  },
  {
   "id": "hdd-p300-1tb",

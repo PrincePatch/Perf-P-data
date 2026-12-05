@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T01:16:41Z",
+ "generated": "2026-12-05T16:03:56Z",
  "markets": [
   "amazon.fr",
   "amazon.de",
@@ -9,8 +9,8 @@
   "amazon.com",
   "amazon.com.au"
  ],
- "nativeLinks": 2199,
- "onelinkLinks": 1266,
+ "nativeLinks": 2196,
+ "onelinkLinks": 1269,
  "note": "Liens d'affiliation Amazon pre-calcules vers la FICHE PRODUIT (/dp/<ASIN>), utilises par l'app quand aucune offre Amazon verifiee n'est disponible. ASIN valides sur la fiche Amazon elle-meme ; les marketplaces sans fiche recoivent le lien d'une marketplace voisine, OneLink redirigeant l'acheteur.",
  "items": {
   "gpus": {
@@ -4559,7 +4559,6 @@
     "native": [
      "amazon.fr",
      "amazon.de",
-     "amazon.es",
      "amazon.it",
      "amazon.co.uk",
      "amazon.com.au"
@@ -4567,7 +4566,7 @@
     "links": {
      "amazon.fr": "https://www.amazon.fr/dp/B07VPF5NCH?tag=fraym-21",
      "amazon.de": "https://www.amazon.de/dp/B07VPF5NCH?tag=fraym03-21",
-     "amazon.es": "https://www.amazon.es/dp/B07VPF5NCH?tag=fraym08-21",
+     "amazon.es": "https://www.amazon.fr/dp/B07VPF5NCH?tag=fraym-21",
      "amazon.it": "https://www.amazon.it/dp/B07VPF5NCH?tag=fraym06-21",
      "amazon.co.uk": "https://www.amazon.co.uk/dp/B07VPF5NCH?tag=fraym0a-21",
      "amazon.com": "https://www.amazon.com.au/dp/B07VPF5NCH?tag=fraym-22",
@@ -4863,7 +4862,6 @@
     "native": [
      "amazon.fr",
      "amazon.de",
-     "amazon.es",
      "amazon.it",
      "amazon.co.uk",
      "amazon.com.au"
@@ -4871,7 +4869,7 @@
     "links": {
      "amazon.fr": "https://www.amazon.fr/dp/B07VPF5NCH?tag=fraym-21",
      "amazon.de": "https://www.amazon.de/dp/B07VPF5NCH?tag=fraym03-21",
-     "amazon.es": "https://www.amazon.es/dp/B07VPF5NCH?tag=fraym08-21",
+     "amazon.es": "https://www.amazon.fr/dp/B07VPF5NCH?tag=fraym-21",
      "amazon.it": "https://www.amazon.it/dp/B07VPF5NCH?tag=fraym06-21",
      "amazon.co.uk": "https://www.amazon.co.uk/dp/B07VPF5NCH?tag=fraym0a-21",
      "amazon.com": "https://www.amazon.com.au/dp/B07VPF5NCH?tag=fraym-22",
@@ -10114,8 +10112,7 @@
     "native": [
      "amazon.fr",
      "amazon.es",
-     "amazon.it",
-     "amazon.com.au"
+     "amazon.it"
     ],
     "links": {
      "amazon.fr": "https://www.amazon.fr/dp/B0B7NYH5RD?tag=fraym-21",
@@ -10123,8 +10120,8 @@
      "amazon.es": "https://www.amazon.es/dp/B0B7NYH5RD?tag=fraym08-21",
      "amazon.it": "https://www.amazon.it/dp/B0B7NYH5RD?tag=fraym06-21",
      "amazon.co.uk": "https://www.amazon.fr/dp/B0B7NYH5RD?tag=fraym-21",
-     "amazon.com": "https://www.amazon.com.au/dp/B0B7NYH5RD?tag=fraym-22",
-     "amazon.com.au": "https://www.amazon.com.au/dp/B0B7NYH5RD?tag=fraym-22"
+     "amazon.com": "https://www.amazon.fr/dp/B0B7NYH5RD?tag=fraym-21",
+     "amazon.com.au": "https://www.amazon.fr/dp/B0B7NYH5RD?tag=fraym-21"
     }
    },
    "noctua-nh-d15s": {

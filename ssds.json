@@ -5,36 +5,6 @@
   "priceMin": 276.84,
   "prices": [
    {
-    "shop": "morele.net",
-    "price": 1288.99,
-    "currency": "PLN",
-    "url": "https://www.morele.net/dysk-ssd-samsung-870-evo-1tb-2-5-sata-iii-mz-77e1t0b-eu-5945791/",
-    "inStock": true,
-    "lastSeen": "2026-12-05T15:07:20Z",
-    "product": "Dysk SSD Samsung 870 EVO 1TB 2.5\" SATA III (MZ-77E1T0B/EU)",
-    "image": "https://images.morele.net/i256/5945791_5_i256.jpg"
-   },
-   {
-    "shop": "ldlc.com",
-    "price": 399.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00402116.html",
-    "inStock": true,
-    "lastSeen": "2026-12-05T23:48:48Z",
-    "product": "Samsung SSD 870 EVO 1 To",
-    "image": "https://media.ldlc.com/r150/ld/products/00/05/77/35/LD0005773556_1_0005773565_0005773569.jpg"
-   },
-   {
-    "shop": "amazon.com",
-    "price": 298.99,
-    "currency": "USD",
-    "url": "https://www.amazon.com/dp/B08T1SMTF9?tag=fraym-20",
-    "inStock": true,
-    "lastSeen": "2026-12-06T00:21:27Z",
-    "product": "Samsung 870 EVO 1TB SATA 2.5\" Internal Solid State Drive (SSD) (MZ-77E1T0) : Electronics",
-    "image": null
-   },
-   {
     "shop": "materiel.net",
     "price": 399.95,
     "currency": "EUR",
@@ -43,15 +13,45 @@
     "lastSeen": "2026-12-06T05:27:04Z",
     "product": "Samsung 870 EVO - 1 To",
     "image": "https://media.materiel.net/r250/products/MN0005693354_1_0005764724_0005764757_0005764765.jpg"
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 399.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00402116.html",
+    "inStock": true,
+    "lastSeen": "2026-12-06T15:07:36Z",
+    "product": "Samsung SSD 870 EVO 1 To",
+    "image": "https://media.ldlc.com/r150/ld/products/00/05/77/35/LD0005773556_1_0005773565_0005773569.jpg"
+   },
+   {
+    "shop": "morele.net",
+    "price": 1288.99,
+    "currency": "PLN",
+    "url": "https://www.morele.net/dysk-ssd-samsung-870-evo-1tb-2-5-sata-iii-mz-77e1t0b-eu-5945791/",
+    "inStock": true,
+    "lastSeen": "2026-12-06T15:07:36Z",
+    "product": "Dysk SSD Samsung 870 EVO 1TB 2.5\" SATA III (MZ-77E1T0B/EU)",
+    "image": "https://images.morele.net/i256/5945791_5_i256.jpg"
+   },
+   {
+    "shop": "amazon.com",
+    "price": 298.99,
+    "currency": "USD",
+    "url": "https://www.amazon.com/dp/B08T1SMTF9?tag=fraym-20",
+    "inStock": true,
+    "lastSeen": "2026-12-06T15:32:09Z",
+    "product": "Samsung 870 EVO 1TB SATA 2.5\" Internal Solid State Drive (SSD) (MZ-77E1T0) : Electronics",
+    "image": null
    }
   ],
   "image": "images/ssds-sata-870evo.jpg",
-  "lastUpdated": "2026-12-06T05:27:04Z"
+  "lastUpdated": "2026-12-06T15:32:09Z"
  },
  {
   "id": "nvme-sn850x",
   "name": "WD Black SN850X (Gen4)",
-  "priceMin": 307.91,
+  "priceMin": 250.97,
   "prices": [
    {
     "shop": "morele.net",
@@ -59,13 +59,23 @@
     "currency": "PLN",
     "url": "https://www.morele.net/dysk-ssd-sandisk-black-sn850x-1tb-m-2-2280-pci-e-x4-gen4-nvme-wds100t2x0e-12289814/",
     "inStock": true,
-    "lastSeen": "2026-12-05T15:07:20Z",
+    "lastSeen": "2026-12-06T15:07:36Z",
     "product": "Dysk SSD SanDisk Black SN850X 1TB M.2 2280 PCI-E x4 Gen4 NVMe (WDS100T2X0E)",
     "image": "https://images.morele.net/i256/12289814_7_i256.jpg"
+   },
+   {
+    "shop": "amazon.com",
+    "price": 271.05,
+    "currency": "USD",
+    "url": "https://www.amazon.com/dp/B0B7CPSN2K?tag=fraym-20",
+    "inStock": true,
+    "lastSeen": "2026-12-06T15:44:59Z",
+    "product": "WD_BLACK SN850X 1TB NVMe SSD with Heatsink - M.2 2280, Up to 7,300 MB/s Read speeds, Up to 6,300 MB/s write speeds, Gaming Expansion, High Performance Internal Solid State Drive - WDS100T2XHE : Electronics",
+    "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-05T15:07:20Z"
+  "lastUpdated": "2026-12-06T15:44:59Z"
  },
  {
   "id": "nvme-p3",
@@ -111,26 +121,6 @@
     "image": "https://images.morele.net/i256/12945874_0_i256.jpg"
    },
    {
-    "shop": "ldlc.com",
-    "price": 269.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00512844.html",
-    "inStock": true,
-    "lastSeen": "2026-12-05T23:48:48Z",
-    "product": "Samsung SSD 990 PRO M.2 PCIe NVMe 1 To",
-    "image": "https://media.ldlc.com/r150/ld/products/00/05/97/31/LD0005973119.jpg"
-   },
-   {
-    "shop": "ldlc.com",
-    "price": 329.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00556467.html",
-    "inStock": false,
-    "lastSeen": "2026-12-05T23:48:48Z",
-    "product": "Samsung SSD 990 PRO M.2 PCIe NVMe 1 To avec dissipateur",
-    "image": "https://media.ldlc.com/r150/ld/products/00/06/04/10/LD0006041024.jpg"
-   },
-   {
     "shop": "materiel.net",
     "price": 269.95,
     "currency": "EUR",
@@ -151,16 +141,6 @@
     "image": "https://media.materiel.net/r250/products/MN0006075528.jpg"
    },
    {
-    "shop": "amazon.com",
-    "price": 299.99,
-    "currency": "USD",
-    "url": "https://www.amazon.com/dp/B0B9C3ZVHR?tag=fraym-20",
-    "inStock": true,
-    "lastSeen": "2026-12-06T06:11:56Z",
-    "product": "Samsung 990 Pro 1TB Gen4 NVMe SSD 7450MB/s 6900MB/s R/W 1550K/1200K IOPS 600TBW 1.5M Hrs MTBF for PS5 5yrs : Clothing, Shoes & Jewelry",
-    "image": null
-   },
-   {
     "shop": "amazon.fr",
     "price": 181.87,
     "currency": "EUR",
@@ -169,10 +149,40 @@
     "lastSeen": "2026-12-06T06:15:12Z",
     "product": "Samsung SSD 990 Pro NVMe M.2 Pcle 4.0, SSD Interne, Capacité 1 To, Vitesse de lecture jusqu'à 7 450 Mo/s, Gestion Intelligente de la Chaleur avec Revêtement en Nickel, MZ-V9P1T0BW",
     "image": null
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 269.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00512844.html",
+    "inStock": true,
+    "lastSeen": "2026-12-06T15:07:36Z",
+    "product": "Samsung SSD 990 PRO M.2 PCIe NVMe 1 To",
+    "image": "https://media.ldlc.com/r150/ld/products/00/05/97/31/LD0005973119.jpg"
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 329.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00556467.html",
+    "inStock": false,
+    "lastSeen": "2026-12-06T15:07:36Z",
+    "product": "Samsung SSD 990 PRO M.2 PCIe NVMe 1 To avec dissipateur",
+    "image": "https://media.ldlc.com/r150/ld/products/00/06/04/10/LD0006041024.jpg"
+   },
+   {
+    "shop": "amazon.com",
+    "price": 299.99,
+    "currency": "USD",
+    "url": "https://www.amazon.com/dp/B0B9C3ZVHR?tag=fraym-20",
+    "inStock": true,
+    "lastSeen": "2026-12-06T15:38:23Z",
+    "product": "Samsung 990 Pro 1TB Gen4 NVMe SSD 7450MB/s 6900MB/s R/W 1550K/1200K IOPS 600TBW 1.5M Hrs MTBF for PS5 5yrs : Clothing, Shoes & Jewelry",
+    "image": null
    }
   ],
   "image": "images/ssds-nvme-990pro.jpg",
-  "lastUpdated": "2026-12-06T06:15:12Z"
+  "lastUpdated": "2026-12-06T15:38:23Z"
  },
  {
   "id": "nvme-990evo",
@@ -188,16 +198,6 @@
     "lastSeen": "2026-12-05T15:07:20Z",
     "product": "Dysk SSD Samsung 990 EVO Plus 1TB M.2 2280 PCI-E x4 Gen4 NVMe (MZ−V9S1T0BW)",
     "image": "https://images.morele.net/i256/14205706_0_i256.jpg"
-   },
-   {
-    "shop": "ldlc.com",
-    "price": 239.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00653106.html",
-    "inStock": true,
-    "lastSeen": "2026-12-05T23:48:48Z",
-    "product": "Samsung SSD 990 EVO Plus M.2 PCIe NVMe 1 To",
-    "image": "https://media.ldlc.com/r150/ld/products/00/06/20/93/LD0006209365.jpg"
    },
    {
     "shop": "materiel.net",
@@ -218,10 +218,20 @@
     "lastSeen": "2026-12-06T06:12:52Z",
     "product": "Samsung 990 EVO Plus, 1TB, PCIe 4.0 x4 / 5.0 x2, NVMe2.0 (up to 7150 MB/s), NVMe M.2 (2280), Internal Solid State Drive (SSD), MZ-V9S1T0BW",
     "image": null
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 239.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00653106.html",
+    "inStock": true,
+    "lastSeen": "2026-12-06T15:07:36Z",
+    "product": "Samsung SSD 990 EVO Plus M.2 PCIe NVMe 1 To",
+    "image": "https://media.ldlc.com/r150/ld/products/00/06/20/93/LD0006209365.jpg"
    }
   ],
   "image": "images/ssds-nvme-990evo.jpg",
-  "lastUpdated": "2026-12-06T06:12:52Z"
+  "lastUpdated": "2026-12-06T15:07:36Z"
  },
  {
   "id": "nvme-fury",
@@ -239,12 +249,22 @@
     "image": "https://images.morele.net/i256/12317231_3_i256.jpg"
    },
    {
+    "shop": "materiel.net",
+    "price": 459.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202504150072.html",
+    "inStock": true,
+    "lastSeen": "2026-12-06T05:27:04Z",
+    "product": "Kingston FURY Renegade G5 - 1 To",
+    "image": "https://media.materiel.net/r250/products/MN0006237439.jpg"
+   },
+   {
     "shop": "ldlc.com",
     "price": 459.95,
     "currency": "EUR",
     "url": "https://www.ldlc.com/fiche/PB00677448.html",
     "inStock": true,
-    "lastSeen": "2026-12-05T23:48:48Z",
+    "lastSeen": "2026-12-06T15:07:36Z",
     "product": "Kingston FURY Renegade G5 1 To",
     "image": "https://media.ldlc.com/r150/ld/products/00/06/23/76/LD0006237651.jpg"
    },
@@ -254,23 +274,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0BJL61R71?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-06T00:26:48Z",
+    "lastSeen": "2026-12-06T15:33:15Z",
     "product": "Kingston Fury Renegade 1TB PCIe Gen 4.0 NVMe M.2 Internal Gaming SSD with Heat Sink | PS5 Ready | Up to 7300MB/s | SFYRSK/1000G : Electronics",
     "image": null
-   },
-   {
-    "shop": "materiel.net",
-    "price": 459.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202504150072.html",
-    "inStock": true,
-    "lastSeen": "2026-12-06T05:27:04Z",
-    "product": "Kingston FURY Renegade G5 - 1 To",
-    "image": "https://media.materiel.net/r250/products/MN0006237439.jpg"
    }
   ],
   "image": "images/ssds-nvme-fury.jpg",
-  "lastUpdated": "2026-12-06T05:27:04Z"
+  "lastUpdated": "2026-12-06T15:33:15Z"
  },
  {
   "id": "nvme-sn770",
@@ -283,13 +293,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B09QV692XY?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-06T06:15:02Z",
+    "lastSeen": "2026-12-06T15:41:00Z",
     "product": "WD_BLACK 1TB SN770 NVMe Internal Gaming SSD Solid State Drive - Gen4 PCIe, M.2 2280, Up to 5,150 MB/s - WDS100T3X0E - [Previous Generation] : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-06T06:15:02Z"
+  "lastUpdated": "2026-12-06T15:41:00Z"
  },
  {
   "id": "hdd-barracuda",
@@ -327,16 +337,6 @@
     "image": "https://images.morele.net/i256/1042367_0_i256.jpg"
    },
    {
-    "shop": "ldlc.com",
-    "price": 189.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00254175.html",
-    "inStock": true,
-    "lastSeen": "2026-12-05T23:48:48Z",
-    "product": "Seagate BarraCuda 2 To (ST2000DM008)",
-    "image": "https://media.ldlc.com/r150/ld/products/00/06/00/96/LD0006009614.jpg"
-   },
-   {
     "shop": "materiel.net",
     "price": 189.95,
     "currency": "EUR",
@@ -345,10 +345,20 @@
     "lastSeen": "2026-12-06T05:27:04Z",
     "product": "Seagate BarraCuda - 2 To - 256 Mo",
     "image": "https://media.materiel.net/r250/products/MN0006044483.jpg"
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 189.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00254175.html",
+    "inStock": true,
+    "lastSeen": "2026-12-06T15:07:36Z",
+    "product": "Seagate BarraCuda 2 To (ST2000DM008)",
+    "image": "https://media.ldlc.com/r150/ld/products/00/06/00/96/LD0006009614.jpg"
    }
   ],
   "image": "images/ssds-hdd-barracuda.jpg",
-  "lastUpdated": "2026-12-06T05:27:04Z"
+  "lastUpdated": "2026-12-06T15:07:36Z"
  },
  {
   "id": "sata-870-250",
@@ -376,12 +386,22 @@
     "image": "https://images.morele.net/i256/5945789_5_i256.jpg"
    },
    {
+    "shop": "materiel.net",
+    "price": 129.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202012170058.html",
+    "inStock": true,
+    "lastSeen": "2026-12-06T05:27:04Z",
+    "product": "Samsung 870 EVO - 250 Go",
+    "image": "https://media.materiel.net/r250/products/MN0005693354_1_0005764724.jpg"
+   },
+   {
     "shop": "ldlc.com",
     "price": 129.95,
     "currency": "EUR",
     "url": "https://www.ldlc.com/fiche/PB00402114.html",
     "inStock": true,
-    "lastSeen": "2026-12-05T23:48:48Z",
+    "lastSeen": "2026-12-06T15:07:36Z",
     "product": "Samsung SSD 870 EVO 250 Go",
     "image": "https://media.ldlc.com/r150/ld/products/00/05/77/35/LD0005773556_1.jpg"
    },
@@ -391,69 +411,19 @@
     "currency": "EUR",
     "url": "https://www.amazon.fr/dp/B08PC3PGZM?tag=fraym-21",
     "inStock": true,
-    "lastSeen": "2026-12-06T00:23:46Z",
+    "lastSeen": "2026-12-06T15:32:45Z",
     "product": "Samsung SSD 870 EVO MZ-77E250B/EU | Disque SSD interne 2,5’’ haute vitesse, 250 Go - Pour les gamers et professionnels.",
     "image": null
-   },
-   {
-    "shop": "materiel.net",
-    "price": 129.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202012170058.html",
-    "inStock": true,
-    "lastSeen": "2026-12-06T05:27:04Z",
-    "product": "Samsung 870 EVO - 250 Go",
-    "image": "https://media.materiel.net/r250/products/MN0005693354_1_0005764724.jpg"
    }
   ],
   "image": "images/ssds-sata-870-250.jpg",
-  "lastUpdated": "2026-12-06T05:27:04Z"
+  "lastUpdated": "2026-12-06T15:32:45Z"
  },
  {
   "id": "hdd-wdblue-2tb",
   "name": "WD Blue 2 To (7200)",
   "priceMin": 159.95,
   "prices": [
-   {
-    "shop": "ldlc.com",
-    "price": 159.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00285849.html",
-    "inStock": true,
-    "lastSeen": "2026-12-05T23:48:48Z",
-    "product": "WD My Passport for Mac 2 To Midnight Blue (USB 3.0 / USB-C)",
-    "image": "https://media.ldlc.com/r150/ld/products/00/05/55/07/LD0005550789_2.jpg"
-   },
-   {
-    "shop": "ldlc.com",
-    "price": 329.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00748280.html",
-    "inStock": true,
-    "lastSeen": "2026-12-05T23:48:48Z",
-    "product": "Western Digital SSD WD Blue SN5100 2 To (B0E)",
-    "image": "https://media.ldlc.com/r150/ld/products/00/06/36/08/LD0006360854_0006362795.jpg"
-   },
-   {
-    "shop": "ldlc.com",
-    "price": 199.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00406860.html",
-    "inStock": false,
-    "lastSeen": "2026-12-05T23:48:48Z",
-    "product": "Western Digital WD Blue 2 To",
-    "image": "https://media.ldlc.com/r150/ld/products/00/06/16/20/LD0006162042.jpg"
-   },
-   {
-    "shop": "ldlc.com",
-    "price": 249.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00267106.html",
-    "inStock": false,
-    "lastSeen": "2026-12-05T23:48:48Z",
-    "product": "Western Digital WD Blue Mobile 2 To",
-    "image": "https://media.ldlc.com/r150/ld/products/00/06/16/20/LD0006162038.jpg"
-   },
    {
     "shop": "materiel.net",
     "price": 159.95,
@@ -493,10 +463,50 @@
     "lastSeen": "2026-12-06T05:27:04Z",
     "product": "Western Digital WD Blue Mobile - 2 To - 128 Mo",
     "image": "https://media.materiel.net/r250/products/MN0005812207_1.jpg"
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 159.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00285849.html",
+    "inStock": true,
+    "lastSeen": "2026-12-06T15:07:36Z",
+    "product": "WD My Passport for Mac 2 To Midnight Blue (USB 3.0 / USB-C)",
+    "image": "https://media.ldlc.com/r150/ld/products/00/05/55/07/LD0005550789_2.jpg"
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 329.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00748280.html",
+    "inStock": true,
+    "lastSeen": "2026-12-06T15:07:36Z",
+    "product": "Western Digital SSD WD Blue SN5100 2 To (B0E)",
+    "image": "https://media.ldlc.com/r150/ld/products/00/06/36/08/LD0006360854_0006362795.jpg"
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 199.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00406860.html",
+    "inStock": false,
+    "lastSeen": "2026-12-06T15:07:36Z",
+    "product": "Western Digital WD Blue 2 To",
+    "image": "https://media.ldlc.com/r150/ld/products/00/06/16/20/LD0006162042.jpg"
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 249.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00267106.html",
+    "inStock": false,
+    "lastSeen": "2026-12-06T15:07:36Z",
+    "product": "Western Digital WD Blue Mobile 2 To",
+    "image": "https://media.ldlc.com/r150/ld/products/00/06/16/20/LD0006162038.jpg"
    }
   ],
   "image": "images/ssds-hdd-wdblue-2tb.jpg",
-  "lastUpdated": "2026-12-06T05:27:04Z"
+  "lastUpdated": "2026-12-06T15:07:36Z"
  },
  {
   "id": "hdd-firecuda-2tb",
@@ -529,7 +539,7 @@
     "currency": "EUR",
     "url": "https://www.ldlc.com/fiche/PB00463459.html",
     "inStock": true,
-    "lastSeen": "2026-12-05T23:48:48Z",
+    "lastSeen": "2026-12-06T15:07:36Z",
     "product": "Seagate FireCuda Gaming HDD 2 To",
     "image": "https://media.ldlc.com/r1600/ld/products/00/05/89/63/LD0005896388_1_0005896446.jpg"
    },
@@ -539,59 +549,19 @@
     "currency": "EUR",
     "url": "https://www.materiel.net/produit/202110110060.html",
     "inStock": true,
-    "lastSeen": "2026-12-05T23:48:48Z",
+    "lastSeen": "2026-12-06T15:07:36Z",
     "product": "Seagate FireCuda Gaming HDD - 2 To",
     "image": "https://media.materiel.net/r900/products/MN0005896664_1_0005896675.jpg"
    }
   ],
   "image": "images/ssds-hdd-firecuda-2tb.jpg",
-  "lastUpdated": "2026-12-05T23:48:48Z"
+  "lastUpdated": "2026-12-06T15:07:36Z"
  },
  {
   "id": "hdd-wdblack-4tb",
   "name": "WD Black 4 To (7200)",
   "priceMin": 259.95,
   "prices": [
-   {
-    "shop": "ldlc.com",
-    "price": 259.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00258191.html",
-    "inStock": true,
-    "lastSeen": "2026-12-05T23:48:48Z",
-    "product": "WD Elements Portable 4 To Noir (USB 3.0)",
-    "image": "https://media.ldlc.com/r150/ld/products/00/04/35/40/LD0004354071_2_0004664966_0005059920.jpg"
-   },
-   {
-    "shop": "ldlc.com",
-    "price": 259.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00749010.html",
-    "inStock": true,
-    "lastSeen": "2026-12-05T23:48:48Z",
-    "product": "WD Elements Portable 4 To Noir (USB-C)",
-    "image": "https://media.ldlc.com/r150/ld/products/00/06/36/33/LD0006363352.jpg"
-   },
-   {
-    "shop": "ldlc.com",
-    "price": 269.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00285817.html",
-    "inStock": true,
-    "lastSeen": "2026-12-05T23:48:48Z",
-    "product": "WD My Passport 4 To Noir (USB 3.0)",
-    "image": "https://media.ldlc.com/r150/ld/products/00/05/55/06/LD0005550644_2.jpg"
-   },
-   {
-    "shop": "ldlc.com",
-    "price": 269.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00759973.html",
-    "inStock": true,
-    "lastSeen": "2026-12-05T23:48:48Z",
-    "product": "WD My Passport 4 To Noir (USB-C)",
-    "image": "https://media.ldlc.com/r150/ld/products/00/06/37/41/LD0006374102_0006387956_0006387974.jpg"
-   },
    {
     "shop": "materiel.net",
     "price": 259.95,
@@ -651,10 +621,50 @@
     "lastSeen": "2026-12-06T05:27:04Z",
     "product": "Western Digital (WD) My Passport Ultra - 4 To (Bleu / Noir)",
     "image": "https://media.materiel.net/r250/products/MN0006289647.jpg"
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 259.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00258191.html",
+    "inStock": true,
+    "lastSeen": "2026-12-06T15:07:36Z",
+    "product": "WD Elements Portable 4 To Noir (USB 3.0)",
+    "image": "https://media.ldlc.com/r150/ld/products/00/04/35/40/LD0004354071_2_0004664966_0005059920.jpg"
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 259.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00749010.html",
+    "inStock": true,
+    "lastSeen": "2026-12-06T15:07:36Z",
+    "product": "WD Elements Portable 4 To Noir (USB-C)",
+    "image": "https://media.ldlc.com/r150/ld/products/00/06/36/33/LD0006363352.jpg"
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 269.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00285817.html",
+    "inStock": true,
+    "lastSeen": "2026-12-06T15:07:36Z",
+    "product": "WD My Passport 4 To Noir (USB 3.0)",
+    "image": "https://media.ldlc.com/r150/ld/products/00/05/55/06/LD0005550644_2.jpg"
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 269.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00759973.html",
+    "inStock": true,
+    "lastSeen": "2026-12-06T15:07:36Z",
+    "product": "WD My Passport 4 To Noir (USB-C)",
+    "image": "https://media.ldlc.com/r150/ld/products/00/06/37/41/LD0006374102_0006387956_0006387974.jpg"
    }
   ],
   "image": "images/ssds-hdd-wdblack-4tb.jpg",
-  "lastUpdated": "2026-12-06T05:27:04Z"
+  "lastUpdated": "2026-12-06T15:07:36Z"
  },
  {
   "id": "sata-a400-480",
@@ -697,7 +707,7 @@
     "currency": "EUR",
     "url": "https://www.ldlc.com/fiche/PB00228337.html",
     "inStock": true,
-    "lastSeen": "2026-12-05T23:48:48Z",
+    "lastSeen": "2026-12-06T15:07:36Z",
     "product": "Kingston SSD A400 480 Go",
     "image": "https://media.ldlc.com/r150/ld/products/00/04/33/96/LD0004339698_2_0004339830_0004340279.jpg"
    },
@@ -707,13 +717,13 @@
     "currency": "EUR",
     "url": "https://www.materiel.net/produit/201705020025.html",
     "inStock": true,
-    "lastSeen": "2026-12-05T23:48:48Z",
+    "lastSeen": "2026-12-06T15:07:36Z",
     "product": "Kingston A400 - 480 Go",
     "image": "https://media.materiel.net/r900/products/MN0005488117_1.jpg"
    }
   ],
   "image": "images/ssds-sata-a400-480.jpg",
-  "lastUpdated": "2026-12-05T23:48:48Z"
+  "lastUpdated": "2026-12-06T15:07:36Z"
  },
  {
   "id": "sata-sandisk-1tb",
@@ -753,7 +763,7 @@
     "currency": "EUR",
     "url": "https://www.ldlc.com/fiche/PB00653106.html",
     "inStock": true,
-    "lastSeen": "2026-12-05T23:48:48Z",
+    "lastSeen": "2026-12-06T15:07:36Z",
     "product": "Samsung SSD 990 EVO Plus M.2 PCIe NVMe 1 To",
     "image": "https://media.ldlc.com/r1600/ld/products/00/06/20/93/LD0006209365.jpg"
    },
@@ -763,18 +773,18 @@
     "currency": "EUR",
     "url": "https://www.materiel.net/produit/202409160082.html",
     "inStock": true,
-    "lastSeen": "2026-12-05T23:48:48Z",
+    "lastSeen": "2026-12-06T15:07:36Z",
     "product": "Samsung SSD 990 EVO Plus - 1 To",
     "image": "https://media.materiel.net/r900/products/MN0006209652.jpg"
    }
   ],
   "image": "images/ssds-nvme-990evo-1tb.jpg",
-  "lastUpdated": "2026-12-05T23:48:48Z"
+  "lastUpdated": "2026-12-06T15:07:36Z"
  },
  {
   "id": "nvme-sn850x-1tb",
   "name": "WD Black SN850X 1 To",
-  "priceMin": 307.91,
+  "priceMin": 250.97,
   "prices": [
    {
     "shop": "morele.net",
@@ -785,10 +795,20 @@
     "lastSeen": "2026-12-05T15:07:20Z",
     "product": "Dysk SSD SanDisk Black SN850X 1TB M.2 2280 PCI-E x4 Gen4 NVMe (WDS100T2X0E)",
     "image": "https://images.morele.net/i256/12289814_7_i256.jpg"
+   },
+   {
+    "shop": "amazon.com",
+    "price": 271.05,
+    "currency": "USD",
+    "url": "https://www.amazon.com/dp/B0B7CPSN2K?tag=fraym-20",
+    "inStock": true,
+    "lastSeen": "2026-12-06T15:35:24Z",
+    "product": "WD_BLACK SN850X 1TB NVMe SSD with Heatsink - M.2 2280, Up to 7,300 MB/s Read speeds, Up to 6,300 MB/s write speeds, Gaming Expansion, High Performance Internal Solid State Drive - WDS100T2XHE : Electronics",
+    "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-05T15:07:20Z"
+  "lastUpdated": "2026-12-06T15:35:24Z"
  },
  {
   "id": "nvme-sn770-1tb",
@@ -801,13 +821,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B09QV692XY?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-06T06:15:53Z",
+    "lastSeen": "2026-12-06T15:42:01Z",
     "product": "WD_BLACK 1TB SN770 NVMe Internal Gaming SSD Solid State Drive - Gen4 PCIe, M.2 2280, Up to 5,150 MB/s - WDS100T3X0E - [Previous Generation] : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-06T06:15:53Z"
+  "lastUpdated": "2026-12-06T15:42:01Z"
  },
  {
   "id": "nvme-kc3000-1tb",
@@ -845,16 +865,6 @@
     "image": "https://images.morele.net/i256/5949889_0_i256.jpg"
    },
    {
-    "shop": "materiel.net",
-    "price": 279.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202110120091.html",
-    "inStock": true,
-    "lastSeen": "2026-12-05T23:48:48Z",
-    "product": "Kingston KC3000 - 1 To",
-    "image": "https://media.materiel.net/r900/products/MN0005899502_1_0005899520.jpg"
-   },
-   {
     "shop": "amazon.co.uk",
     "price": 373.76,
     "currency": "GBP",
@@ -865,18 +875,28 @@
     "image": null
    },
    {
+    "shop": "materiel.net",
+    "price": 279.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202110120091.html",
+    "inStock": true,
+    "lastSeen": "2026-12-06T15:07:36Z",
+    "product": "Kingston KC3000 - 1 To",
+    "image": "https://media.materiel.net/r900/products/MN0005899502_1_0005899520.jpg"
+   },
+   {
     "shop": "amazon.com",
     "price": 297.77,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0BGSWQ4FC?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-06T06:17:56Z",
+    "lastSeen": "2026-12-06T15:44:16Z",
     "product": "Kingston 1TB KC3000, M.2 2280 PCIe, NVMe, SKC3000S/1024G SSD : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-06T06:17:56Z"
+  "lastUpdated": "2026-12-06T15:44:16Z"
  },
  {
   "id": "nvme-mp600pro-1tb",
@@ -969,26 +989,6 @@
   "priceMin": 792.62,
   "prices": [
    {
-    "shop": "ldlc.com",
-    "price": 949.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00574041.html",
-    "inStock": true,
-    "lastSeen": "2026-12-05T23:48:48Z",
-    "product": "Samsung SSD 990 PRO M.2 PCIe NVMe 4 To",
-    "image": "https://media.ldlc.com/r150/ld/products/00/05/97/31/LD0005973115_0006070004.jpg"
-   },
-   {
-    "shop": "ldlc.com",
-    "price": 999.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00574043.html",
-    "inStock": true,
-    "lastSeen": "2026-12-05T23:48:48Z",
-    "product": "Samsung SSD 990 PRO M.2 PCIe NVMe 4 To avec dissipateur",
-    "image": "https://media.ldlc.com/r150/ld/products/00/06/04/10/LD0006041024_0006041043_0006070016.jpg"
-   },
-   {
     "shop": "morele.net",
     "price": 3408.27,
     "currency": "PLN",
@@ -1027,36 +1027,36 @@
     "lastSeen": "2026-12-06T05:27:04Z",
     "product": "Samsung 990 PRO avec dissipateur - 4 To",
     "image": "https://media.materiel.net/r250/products/MN0006075528_0006075532_0006075536.jpg"
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 949.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00574041.html",
+    "inStock": true,
+    "lastSeen": "2026-12-06T15:07:36Z",
+    "product": "Samsung SSD 990 PRO M.2 PCIe NVMe 4 To",
+    "image": "https://media.ldlc.com/r150/ld/products/00/05/97/31/LD0005973115_0006070004.jpg"
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 999.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00574043.html",
+    "inStock": true,
+    "lastSeen": "2026-12-06T15:07:36Z",
+    "product": "Samsung SSD 990 PRO M.2 PCIe NVMe 4 To avec dissipateur",
+    "image": "https://media.ldlc.com/r150/ld/products/00/06/04/10/LD0006041024_0006041043_0006070016.jpg"
    }
   ],
   "image": "images/ssds-nvme-990pro-4tb.jpg",
-  "lastUpdated": "2026-12-06T05:27:04Z"
+  "lastUpdated": "2026-12-06T15:07:36Z"
  },
  {
   "id": "nvme-9100pro-2tb",
   "name": "Samsung 9100 Pro 2 To",
   "priceMin": 355.88,
   "prices": [
-   {
-    "shop": "ldlc.com",
-    "price": 519.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00672865.html",
-    "inStock": true,
-    "lastSeen": "2026-12-05T23:48:48Z",
-    "product": "Samsung SSD 9100 PRO M.2 PCIe NVMe 2 To",
-    "image": "https://media.ldlc.com/r150/ld/products/00/06/22/81/LD0006228158.jpg"
-   },
-   {
-    "shop": "ldlc.com",
-    "price": 679.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00672869.html",
-    "inStock": true,
-    "lastSeen": "2026-12-05T23:48:48Z",
-    "product": "Samsung SSD 9100 PRO M.2 PCIe NVMe 2 To avec dissipateur",
-    "image": "https://media.ldlc.com/r150/ld/products/00/06/22/81/LD0006228182_0006228187.jpg"
-   },
    {
     "shop": "materiel.net",
     "price": 519.95,
@@ -1086,10 +1086,30 @@
     "lastSeen": "2026-12-06T06:08:41Z",
     "product": "Samsung SSD Interne 9100 Pro, NVMe 2.0 PCIe 5.0x4, Capacité 2To, Vitesse de Lecture jusqu'à 14 800 Mo/s, Les Performances de la Gen5, MZ-VAP2T0BW",
     "image": null
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 519.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00672865.html",
+    "inStock": true,
+    "lastSeen": "2026-12-06T15:07:36Z",
+    "product": "Samsung SSD 9100 PRO M.2 PCIe NVMe 2 To",
+    "image": "https://media.ldlc.com/r150/ld/products/00/06/22/81/LD0006228158.jpg"
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 679.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00672869.html",
+    "inStock": true,
+    "lastSeen": "2026-12-06T15:07:36Z",
+    "product": "Samsung SSD 9100 PRO M.2 PCIe NVMe 2 To avec dissipateur",
+    "image": "https://media.ldlc.com/r150/ld/products/00/06/22/81/LD0006228182_0006228187.jpg"
    }
   ],
   "image": "images/ssds-nvme-9100pro-2tb.jpg",
-  "lastUpdated": "2026-12-06T06:08:41Z"
+  "lastUpdated": "2026-12-06T15:07:36Z"
  },
  {
   "id": "nvme-mp700-2tb",
@@ -1131,13 +1151,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B08GS7748F?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-06T06:15:52Z",
+    "lastSeen": "2026-12-06T15:41:59Z",
     "product": "Samsung 980 PRO NVMe M.2 SSD, 1TB, PCIe 4.0, 7000MB/s Read, 5000MB/s Write, Internal SSD for Gaming and Video Editing, MZ-V8P1T0BW : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-06T06:15:52Z"
+  "lastUpdated": "2026-12-06T15:41:59Z"
  },
  {
   "id": "nvme-fc530-1tb",
@@ -1158,13 +1178,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0BBWH1R8H?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-06T06:14:21Z",
+    "lastSeen": "2026-12-06T15:40:17Z",
     "product": "Kingston NV2 1TB M.2 2280 NVMe Internal SSD | PCIe 4.0 Gen 4x4 | Up to 3500 MB/s | SNV2S/1000G : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-06T06:14:21Z"
+  "lastUpdated": "2026-12-06T15:40:17Z"
  },
  {
   "id": "nvme-sn570",
@@ -1177,13 +1197,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B09HKDQ1RN?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-06T06:19:27Z",
+    "lastSeen": "2026-12-06T15:46:06Z",
     "product": "Western Digital 1TB WD Blue SN570 NVMe Internal Solid State Drive SSD - Gen3 x4 PCIe 8Gb/s, M.2 2280, Up to 3,500 MB/s - WDS100T3B0C : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-06T06:19:27Z"
+  "lastUpdated": "2026-12-06T15:46:06Z"
  },
  {
   "id": "nvme-sn570-1tb",
@@ -1196,32 +1216,32 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B09HKDQ1RN?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-06T06:20:18Z",
+    "lastSeen": "2026-12-06T15:46:58Z",
     "product": "Western Digital 1TB WD Blue SN570 NVMe Internal Solid State Drive SSD - Gen3 x4 PCIe 8Gb/s, M.2 2280, Up to 3,500 MB/s - WDS100T3B0C : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-06T06:20:18Z"
+  "lastUpdated": "2026-12-06T15:46:58Z"
  },
  {
   "id": "nvme-sn8100-2tb",
   "name": "WD Black SN8100 2 To",
-  "priceMin": 434.25,
+  "priceMin": 434.26,
   "prices": [
    {
     "shop": "amazon.com",
-    "price": 468.99,
+    "price": 469.0,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0F3BD1W6R?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-06T06:15:50Z",
+    "lastSeen": "2026-12-06T15:41:57Z",
     "product": "WD_Black SN8100 2TB NVMe SSD - PCIe 5.0x4, M.2 2280, Up to 14,900MB/s Read Speed, up to 11,000MB/s Write Speed, Best for AI Applications, Gaming, and Video Editing - WDS200T1X0M : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-06T06:15:50Z"
+  "lastUpdated": "2026-12-06T15:41:57Z"
  },
  {
   "id": "nvme-sn850x-4t",
@@ -1240,17 +1260,17 @@
    },
    {
     "shop": "amazon.com",
-    "price": 1098.99,
+    "price": 1099.0,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0D9WTKV1B?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-06T06:08:34Z",
+    "lastSeen": "2026-12-06T15:35:41Z",
     "product": "WD_Black SN850X 4TB NVMe SSD with Heatsink - M.2 2280, Up to 7,300 MB/s Read speeds, Up to 6,300 MB/s Write speeds, Gaming Expansion, High Performance Internal Solid State Drive - WDS400T2XHE : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-06T06:08:34Z"
+  "lastUpdated": "2026-12-06T15:35:41Z"
  },
  {
   "id": "nvme-t705",
@@ -1283,7 +1303,7 @@
     "currency": "EUR",
     "url": "https://www.ldlc.com/fiche/PB00602374.html",
     "inStock": true,
-    "lastSeen": "2026-12-05T23:48:48Z",
+    "lastSeen": "2026-12-06T15:07:36Z",
     "product": "Crucial T705 1 To - Avec dissipateur",
     "image": "https://media.ldlc.com/r1600/ld/products/00/06/11/87/LD0006118742.jpg"
    },
@@ -1293,23 +1313,23 @@
     "currency": "EUR",
     "url": "https://www.materiel.net/produit/202403020004.html",
     "inStock": true,
-    "lastSeen": "2026-12-05T23:48:48Z",
+    "lastSeen": "2026-12-06T15:07:36Z",
     "product": "Crucial T705 - 1 To avec dissipateur",
     "image": "https://media.materiel.net/r900/products/MN0006120125.jpg"
    },
    {
     "shop": "amazon.com",
-    "price": 279.99,
+    "price": 288.37,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0CTRV9CVP?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-06T06:17:33Z",
+    "lastSeen": "2026-12-06T15:43:49Z",
     "product": "Crucial T705 PCIe Gen5 NVMe 1TB SSD, Up to 13,600MB/s, TLC NAND, Intel & Ryzen Compatible, for Hardcore Gaming & High-Speed Storage, Solid State Drive, Includes 1Mo Adobe CC – CT1000T705SSD3 : Electronics",
     "image": null
    }
   ],
   "image": "images/ssds-nvme-t705.jpg",
-  "lastUpdated": "2026-12-06T06:17:33Z"
+  "lastUpdated": "2026-12-06T15:43:49Z"
  },
  {
   "id": "nvme-t705-2tb",
@@ -1352,7 +1372,7 @@
     "currency": "EUR",
     "url": "https://www.amazon.fr/dp/B0CTS93WML?tag=fraym-21",
     "inStock": true,
-    "lastSeen": "2026-12-06T06:13:44Z",
+    "lastSeen": "2026-12-06T15:40:01Z",
     "product": "Crucial T705 SSD 2To PCIe Gen5 NVMe M.2 avec Dissipateur Premium, Jusqu’à 14.500Mo/s, Microsoft DirectStorage, Rétrocompatibilité PCIe 4.0, Disque Dur Interne - CT2000T705SSD5",
     "image": null
    },
@@ -1362,13 +1382,13 @@
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0CTS93WML?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-06T06:18:56Z",
+    "lastSeen": "2026-12-06T15:44:26Z",
     "product": "Crucial T705 SSD 2TB PCIe 5.0 x4 Gen5 NVMe M.2 con Disipador, Velocidades de Lectura hasta 14500 MB/s, Escritura 12700 MB/s, para PC de Escritorio, TLC NAND, Disco Duro Interno - CT2000T705SSD5",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-06T06:18:56Z"
+  "lastUpdated": "2026-12-06T15:44:26Z"
  },
  {
   "id": "sata-bx500-1tb",
@@ -1401,13 +1421,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B07YD579WM?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-06T06:18:48Z",
+    "lastSeen": "2026-12-06T15:45:18Z",
     "product": "Crucial BX500 1TB 3D NAND SATA 2.5-Inch Internal SSD, up to 540MB/s - CT1000BX500SSD1, Solid State Drive : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-06T06:18:48Z"
+  "lastUpdated": "2026-12-06T15:45:18Z"
  },
  {
   "id": "sata-mx500",
@@ -1420,13 +1440,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B078211KBB?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-06T00:20:53Z",
+    "lastSeen": "2026-12-06T15:32:03Z",
     "product": "Crucial MX500 1TB 3D NAND SATA 2.5 Inch Internal SSD, up to 560MB/s - CT1000MX500SSD1 : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-06T00:20:53Z"
+  "lastUpdated": "2026-12-06T15:32:03Z"
  },
  {
   "id": "sata-redsa500-1tb",
@@ -1473,28 +1493,28 @@
     "image": null
    },
    {
-    "shop": "amazon.com",
-    "price": 149.99,
-    "currency": "USD",
-    "url": "https://www.amazon.com/dp/B09DVQQL9G?tag=fraym-20",
-    "inStock": true,
-    "lastSeen": "2026-12-06T06:16:38Z",
-    "product": "Western Digital 1TB WD Green SN350 NVMe Internal SSD Solid State Drive - Gen3 PCIe, QLC, M.2 2280, Up to 3,200 MB/s - WDS100T3G0C : Electronics",
-    "image": null
-   },
-   {
     "shop": "amazon.es",
     "price": 251.49,
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B09DVQQL9G?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-06T06:16:50Z",
+    "lastSeen": "2026-12-06T15:42:23Z",
     "product": "WD Green SN350 1TB NVMe Internal SSD Solid State Drive - Gen3 PCIe, QLC, M.2 2280, Up to 3,200 MB/s",
+    "image": null
+   },
+   {
+    "shop": "amazon.com",
+    "price": 149.99,
+    "currency": "USD",
+    "url": "https://www.amazon.com/dp/B09DVQQL9G?tag=fraym-20",
+    "inStock": true,
+    "lastSeen": "2026-12-06T15:42:55Z",
+    "product": "Western Digital 1TB WD Green SN350 NVMe Internal SSD Solid State Drive - Gen3 PCIe, QLC, M.2 2280, Up to 3,200 MB/s - WDS100T3G0C : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-06T06:16:50Z"
+  "lastUpdated": "2026-12-06T15:42:55Z"
  },
  {
   "id": "nvme-t700",
@@ -1507,7 +1527,7 @@
     "currency": "PLN",
     "url": "https://www.morele.net/dysk-ssd-crucial-t700-1tb-m-2-2280-pci-e-x4-gen5-nvme-ct1000t700ssd5-12906582/",
     "inStock": true,
-    "lastSeen": "2026-12-05T15:07:20Z",
+    "lastSeen": "2026-12-06T15:07:36Z",
     "product": "Dysk SSD Crucial T700 1TB M.2 2280 PCI-E x4 Gen5 NVMe (CT1000T700SSD5)",
     "image": "https://images.morele.net/i256/12906582_0_i256.jpg"
    },
@@ -1517,13 +1537,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0C3K1QBSG?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-06T06:14:51Z",
+    "lastSeen": "2026-12-06T15:40:48Z",
     "product": "Crucial T700 PCIe Gen5 NVMe 1TB SSD, Up to 11,700MB/s, Intel & Ryzen Compatible, for Hardcore Gaming & High-Speed Storage, Solid State Drive – CT1000T700SSD3 : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-06T06:14:51Z"
+  "lastUpdated": "2026-12-06T15:40:48Z"
  },
  {
   "id": "nvme-t700-2tb",
@@ -1576,13 +1596,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0C3K7MTSY?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-06T06:18:38Z",
+    "lastSeen": "2026-12-06T15:45:08Z",
     "product": "Crucial T700 PCIe Gen5 NVMe 2TB SSD, Up to 12,400MB/s, Intel & Ryzen Compatible, for Hardcore Gaming & High-Speed Storage, Solid State Drive – CT2000T700SSD3 : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-06T06:18:38Z"
+  "lastUpdated": "2026-12-06T15:45:08Z"
  },
  {
   "id": "sata-blue",
@@ -1848,12 +1868,12 @@
     "currency": "EUR",
     "url": "https://www.amazon.fr/dp/B071F9MLJJ?tag=fraym-21",
     "inStock": true,
-    "lastSeen": "2026-12-06T06:07:17Z",
+    "lastSeen": "2026-12-06T15:34:25Z",
     "product": "Western Digital Blue 1000Go Série ATA III disque dur - disques durs (2.5\", 1000 Go, 5400 tr/min, Série ATA III, 128 Mo, Disque dur)",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-06T06:07:17Z"
+  "lastUpdated": "2026-12-06T15:34:25Z"
  }
 ]

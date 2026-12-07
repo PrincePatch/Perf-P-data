@@ -15,16 +15,6 @@
     "image": null
    },
    {
-    "shop": "ldlc.com",
-    "price": 59.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00553942.html",
-    "inStock": false,
-    "lastSeen": "2026-12-06T23:55:09Z",
-    "product": "MSI MAG A550BN",
-    "image": "https://media.ldlc.com/r1600/ld/products/00/05/88/55/LD0005885517_1_0006036033.jpg"
-   },
-   {
     "shop": "morele.net",
     "price": 219.0,
     "currency": "PLN",
@@ -65,16 +55,6 @@
     "image": null
    },
    {
-    "shop": "amazon.de",
-    "price": 49.33,
-    "currency": "EUR",
-    "url": "https://www.amazon.de/dp/B0991W1HKT?tag=fraym03-21",
-    "inStock": true,
-    "lastSeen": "2026-12-07T06:20:08Z",
-    "product": "MSI MAG A550BN - 550W, 80 Plus Bronze Netzteil | ATX-Netzteil, 12V Single-Rail, DC/DC-Spannungswandler-Design, 120mm Lüfter",
-    "image": null
-   },
-   {
     "shop": "amazon.fr",
     "price": 47.49,
     "currency": "EUR",
@@ -85,18 +65,38 @@
     "image": null
    },
    {
+    "shop": "ldlc.com",
+    "price": 59.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00553942.html",
+    "inStock": false,
+    "lastSeen": "2026-12-07T18:15:16Z",
+    "product": "MSI MAG A550BN",
+    "image": "https://media.ldlc.com/r1600/ld/products/00/05/88/55/LD0005885517_1_0006036033.jpg"
+   },
+   {
+    "shop": "amazon.de",
+    "price": 49.33,
+    "currency": "EUR",
+    "url": "https://www.amazon.de/dp/B0991W1HKT?tag=fraym03-21",
+    "inStock": true,
+    "lastSeen": "2026-12-07T19:04:46Z",
+    "product": "MSI MAG A550BN - 550W, 80 Plus Bronze Netzteil | ATX-Netzteil, 12V Single-Rail, DC/DC-Spannungswandler-Design, 120mm Lüfter",
+    "image": null
+   },
+   {
     "shop": "amazon.es",
     "price": 50.37,
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0991W1HKT?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-07T06:26:47Z",
+    "lastSeen": "2026-12-07T19:06:53Z",
     "product": "MSI mag A550BN - Fuente de alimentación Gaming: 80 Plus Bronze, 550 vatios, 12V Single-Rail, Circuito DC-to-DC, Ventilador de 120mm",
     "image": null
    }
   ],
   "image": "images/psus-msi-mag-a550bn.jpg",
-  "lastUpdated": "2026-12-07T06:26:47Z"
+  "lastUpdated": "2026-12-07T19:06:53Z"
  },
  {
   "id": "be-quiet-pure-power-12-m-650w",
@@ -123,36 +123,6 @@
   "priceMin": 68.82,
   "prices": [
    {
-    "shop": "amazon.de",
-    "price": 68.82,
-    "currency": "EUR",
-    "url": "https://www.amazon.de/dp/B0DMTLB5LJ?tag=fraym03-21",
-    "inStock": true,
-    "lastSeen": "2026-12-06T06:14:59Z",
-    "product": "CORSAIR RM650e ATX-Netzteil mit 12V-2x6 Kable – Schwarz | Vollständig Modulares, Geräuscharmes, Zero RPM-Lüftermodus, ATX 3.1-Konform, PCIe 5.1-Unterstützung, Cybenetics Gold",
-    "image": null
-   },
-   {
-    "shop": "amazon.it",
-    "price": 69.59,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B0DMTLB5LJ?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-12-06T15:43:43Z",
-    "product": "CORSAIR RM650e (2025) Alimentatore ATX completamente modulare – Nero | Basso Rumore, Con cavo 12V-2x6, Conforme a ATX 3.1 e PCIe 5.1, Efficienza Cybenetics Gold, Condensatori a 105°C",
-    "image": null
-   },
-   {
-    "shop": "ldlc.com",
-    "price": 99.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00672682.html",
-    "inStock": true,
-    "lastSeen": "2026-12-06T23:55:09Z",
-    "product": "Corsair RM650e (2025)",
-    "image": "https://media.ldlc.com/r150/ld/products/00/06/22/66/LD0006226600.jpg"
-   },
-   {
     "shop": "morele.net",
     "price": 349.0,
     "currency": "PLN",
@@ -171,26 +141,46 @@
     "lastSeen": "2026-12-07T05:50:25Z",
     "product": "Corsair RM650e (2025) - Noir",
     "image": "https://media.materiel.net/r250/products/MN0006241005.jpg"
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 99.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00672682.html",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:15:16Z",
+    "product": "Corsair RM650e (2025)",
+    "image": "https://media.ldlc.com/r150/ld/products/00/06/22/66/LD0006226600.jpg"
+   },
+   {
+    "shop": "amazon.de",
+    "price": 68.82,
+    "currency": "EUR",
+    "url": "https://www.amazon.de/dp/B0DMTLB5LJ?tag=fraym03-21",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:56:16Z",
+    "product": "CORSAIR RM650e ATX-Netzteil mit 12V-2x6 Kable – Schwarz | Vollständig Modulares, Geräuscharmes, Zero RPM-Lüftermodus, ATX 3.1-Konform, PCIe 5.1-Unterstützung, Cybenetics Gold",
+    "image": null
+   },
+   {
+    "shop": "amazon.it",
+    "price": 69.59,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B0DMTLB5LJ?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:57:01Z",
+    "product": "CORSAIR RM650e (2025) Alimentatore ATX completamente modulare – Nero | Basso Rumore, Con cavo 12V-2x6, Conforme a ATX 3.1 e PCIe 5.1, Efficienza Cybenetics Gold, Condensatori a 105°C",
+    "image": null
    }
   ],
   "image": "images/psus-corsair-rm650e.jpg",
-  "lastUpdated": "2026-12-07T05:50:25Z"
+  "lastUpdated": "2026-12-07T18:57:01Z"
  },
  {
   "id": "msi-mag-a650gl",
   "name": "MSI MAG A650GL",
   "priceMin": 68.7,
   "prices": [
-   {
-    "shop": "ldlc.com",
-    "price": 119.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00721810.html",
-    "inStock": false,
-    "lastSeen": "2026-12-06T23:55:09Z",
-    "product": "MSI MAG A650GLS PCIE5",
-    "image": "https://media.ldlc.com/r1600/ld/products/00/06/31/19/LD0006311975.jpg"
-   },
    {
     "shop": "morele.net",
     "price": 475.32,
@@ -222,44 +212,34 @@
     "image": null
    },
    {
+    "shop": "ldlc.com",
+    "price": 119.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00721810.html",
+    "inStock": false,
+    "lastSeen": "2026-12-07T18:15:16Z",
+    "product": "MSI MAG A650GLS PCIE5",
+    "image": "https://media.ldlc.com/r1600/ld/products/00/06/31/19/LD0006311975.jpg"
+   },
+   {
     "shop": "amazon.com",
     "price": 99.99,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0CGFZVGF9?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-07T06:25:25Z",
+    "lastSeen": "2026-12-07T19:07:24Z",
     "product": "MSI MAG A650GL, Fully Modular Compact Gaming 650W Power Supply, 80+ Gold, ATX PSU, 10 Year Warranty : Electronics",
     "image": null
    }
   ],
   "image": "images/psus-msi-mag-a650gl.jpg",
-  "lastUpdated": "2026-12-07T06:25:25Z"
+  "lastUpdated": "2026-12-07T19:07:24Z"
  },
  {
   "id": "corsair-rm750e",
   "name": "Corsair RM750e",
   "priceMin": 85.98,
   "prices": [
-   {
-    "shop": "ldlc.com",
-    "price": 119.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00663403.html",
-    "inStock": true,
-    "lastSeen": "2026-12-06T23:55:09Z",
-    "product": "Corsair RM750e (2025)",
-    "image": "https://media.ldlc.com/r150/ld/products/00/06/20/69/LD0006206987.jpg"
-   },
-   {
-    "shop": "ldlc.com",
-    "price": 124.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00677513.html",
-    "inStock": true,
-    "lastSeen": "2026-12-06T23:55:09Z",
-    "product": "Corsair RM750e (2025) - Blanc",
-    "image": "https://media.ldlc.com/r150/ld/products/00/06/23/79/LD0006237925.jpg"
-   },
    {
     "shop": "morele.net",
     "price": 532.21,
@@ -311,18 +291,38 @@
     "image": null
    },
    {
+    "shop": "ldlc.com",
+    "price": 119.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00663403.html",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:15:16Z",
+    "product": "Corsair RM750e (2025)",
+    "image": "https://media.ldlc.com/r150/ld/products/00/06/20/69/LD0006206987.jpg"
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 124.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00677513.html",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:15:16Z",
+    "product": "Corsair RM750e (2025) - Blanc",
+    "image": "https://media.ldlc.com/r150/ld/products/00/06/23/79/LD0006237925.jpg"
+   },
+   {
     "shop": "amazon.it",
     "price": 85.98,
     "currency": "EUR",
     "url": "https://www.amazon.it/dp/B0DMTMK2Q5?tag=fraym06-21",
     "inStock": true,
-    "lastSeen": "2026-12-07T06:16:49Z",
+    "lastSeen": "2026-12-07T19:03:31Z",
     "product": "CORSAIR RM750e (2025) Alimentatore ATX Modulare Silenzioso 12V-2x6 – Nero | Con cavo, conforme a ATX 3.1 e PCIe 5.1, efficienza Cybenetics Gold, condensatori a 105°C",
     "image": null
    }
   ],
   "image": "images/psus-corsair-rm750e.jpg",
-  "lastUpdated": "2026-12-07T06:16:49Z"
+  "lastUpdated": "2026-12-07T19:03:31Z"
  },
  {
   "id": "be-quiet-pure-power-12-m-750w",
@@ -358,26 +358,6 @@
   "name": "Seasonic Focus GX-750",
   "priceMin": 116.05,
   "prices": [
-   {
-    "shop": "ldlc.com",
-    "price": 169.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00647656.html",
-    "inStock": true,
-    "lastSeen": "2026-12-06T23:55:09Z",
-    "product": "Seasonic FOCUS GX-750 ATX 3 (2024) - Blanc",
-    "image": "https://media.ldlc.com/r150/ld/products/00/06/17/41/LD0006174146.jpg"
-   },
-   {
-    "shop": "ldlc.com",
-    "price": 169.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00647650.html",
-    "inStock": false,
-    "lastSeen": "2026-12-06T23:55:09Z",
-    "product": "Seasonic FOCUS GX-750 ATX 3 (2024)",
-    "image": "https://media.ldlc.com/r150/ld/products/00/06/17/40/LD0006174024.jpg"
-   },
    {
     "shop": "morele.net",
     "price": 499.0,
@@ -417,46 +397,36 @@
     "lastSeen": "2026-12-07T05:50:25Z",
     "product": "Seasonic FOCUS GX-750 ATX 3 (2024) - Noir",
     "image": "https://media.materiel.net/r250/products/MN0006196225.jpg"
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 169.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00647656.html",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:15:16Z",
+    "product": "Seasonic FOCUS GX-750 ATX 3 (2024) - Blanc",
+    "image": "https://media.ldlc.com/r150/ld/products/00/06/17/41/LD0006174146.jpg"
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 169.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00647650.html",
+    "inStock": false,
+    "lastSeen": "2026-12-07T18:15:16Z",
+    "product": "Seasonic FOCUS GX-750 ATX 3 (2024)",
+    "image": "https://media.ldlc.com/r150/ld/products/00/06/17/40/LD0006174024.jpg"
    }
   ],
   "image": "images/psus-seasonic-focus-gx-750.jpg",
-  "lastUpdated": "2026-12-07T05:50:25Z"
+  "lastUpdated": "2026-12-07T18:15:16Z"
  },
  {
   "id": "corsair-rm750x",
   "name": "Corsair RM750x",
   "priceMin": 91.58,
   "prices": [
-   {
-    "shop": "amazon.de",
-    "price": 92.35,
-    "currency": "EUR",
-    "url": "https://www.amazon.de/dp/B0D9C2K4VS?tag=fraym03-21",
-    "inStock": true,
-    "lastSeen": "2026-12-06T06:06:07Z",
-    "product": "CORSAIR RM750x Vollständig Modulares ATX-Netzteil – Schwarz | Zero RPM-Lüftermodus, ATX 3.1-Konform, PCIe 5.1-Unterstützung, Geräuscharmes, Cybenetics Gold, Native 12V-2x6-Anschluss",
-    "image": null
-   },
-   {
-    "shop": "amazon.co.uk",
-    "price": 104.16,
-    "currency": "GBP",
-    "url": "https://www.amazon.co.uk/dp/B0D9BZ2BDB?tag=fraym0a-21",
-    "inStock": true,
-    "lastSeen": "2026-12-06T06:10:28Z",
-    "product": "CORSAIR RM750x Fully Modular Low-Noise ATX Power Supply – Black | ATX 3.1 Compliant, PCIe 5.1 Support, Cybenetics Gold Efficiency, Native 12V-2x6 Connector",
-    "image": null
-   },
-   {
-    "shop": "ldlc.com",
-    "price": 159.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00656140.html",
-    "inStock": true,
-    "lastSeen": "2026-12-06T23:55:09Z",
-    "product": "Corsair RM750x Cybenetics Gold (2024)",
-    "image": "https://media.ldlc.com/r1600/ld/products/00/06/19/18/LD0006191829.jpg"
-   },
    {
     "shop": "morele.net",
     "price": 577.45,
@@ -498,16 +468,6 @@
     "image": "https://images.morele.net/i256/12706245_1_i256.jpg"
    },
    {
-    "shop": "amazon.it",
-    "price": 106.48,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B0D9C2K4VS?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-12-07T00:29:14Z",
-    "product": "CORSAIR RM750x Alimentatore ATX Basso Rumore Completamente Modulare — Nero | Compatibile con ATX 3.1, Supporto PCIe 5.1, Efficienza Cybenetics Gold, Connettore Nativo 12V-2x6",
-    "image": null
-   },
-   {
     "shop": "materiel.net",
     "price": 159.95,
     "currency": "EUR",
@@ -518,16 +478,6 @@
     "image": "https://media.materiel.net/r900/products/MN0006192069.jpg"
    },
    {
-    "shop": "amazon.fr",
-    "price": 91.58,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B0D9C2K4VS?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-12-07T06:15:54Z",
-    "product": "CORSAIR RM750x Alimentation ATX entièrement modulaire et silencieuse – Noir | Conformité ATX 3.1, Prise en Charge PCIe 5.1, Efficacité Cybenetics Gold, Connecteur natif 12V–2x6",
-    "image": null
-   },
-   {
     "shop": "amazon.com",
     "price": 122.99,
     "currency": "USD",
@@ -536,10 +486,60 @@
     "lastSeen": "2026-12-07T06:29:06Z",
     "product": "CORSAIR RM750x ATX 3.1 PCIe 5.1 750W Power Supply – Black | Native 12V-2x6 Connector, Fully Modular, Low-Noise, Cybenetics Gold, NA : Electronics",
     "image": null
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 159.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00656140.html",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:15:16Z",
+    "product": "Corsair RM750x Cybenetics Gold (2024)",
+    "image": "https://media.ldlc.com/r1600/ld/products/00/06/19/18/LD0006191829.jpg"
+   },
+   {
+    "shop": "amazon.de",
+    "price": 92.35,
+    "currency": "EUR",
+    "url": "https://www.amazon.de/dp/B0D9C2K4VS?tag=fraym03-21",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:54:30Z",
+    "product": "CORSAIR RM750x Vollständig Modulares ATX-Netzteil – Schwarz | Zero RPM-Lüftermodus, ATX 3.1-Konform, PCIe 5.1-Unterstützung, Geräuscharmes, Cybenetics Gold, Native 12V-2x6-Anschluss",
+    "image": null
+   },
+   {
+    "shop": "amazon.it",
+    "price": 102.38,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B0D9C2K4VS?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:59:52Z",
+    "product": "CORSAIR RM750x Alimentatore ATX Basso Rumore Completamente Modulare — Nero | Compatibile con ATX 3.1, Supporto PCIe 5.1, Efficienza Cybenetics Gold, Connettore Nativo 12V-2x6",
+    "image": null
+   },
+   {
+    "shop": "amazon.co.uk",
+    "price": 104.16,
+    "currency": "GBP",
+    "url": "https://www.amazon.co.uk/dp/B0D9BZ2BDB?tag=fraym0a-21",
+    "inStock": true,
+    "lastSeen": "2026-12-07T19:01:40Z",
+    "product": "CORSAIR RM750x Fully Modular Low-Noise ATX Power Supply – Black | ATX 3.1 Compliant, PCIe 5.1 Support, Cybenetics Gold Efficiency, Native 12V-2x6 Connector",
+    "image": null
+   },
+   {
+    "shop": "amazon.fr",
+    "price": 91.58,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B0D9C2K4VS?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-12-07T19:04:34Z",
+    "product": "CORSAIR RM750x Alimentation ATX entièrement modulaire et silencieuse – Noir | Conformité ATX 3.1, Prise en Charge PCIe 5.1, Efficacité Cybenetics Gold, Connecteur natif 12V–2x6",
+    "image": null
    }
   ],
   "image": "images/psus-corsair-rm750x.jpg",
-  "lastUpdated": "2026-12-07T06:29:06Z"
+  "lastUpdated": "2026-12-07T19:04:34Z"
  },
  {
   "id": "msi-mpg-a750g",
@@ -583,26 +583,6 @@
   "name": "Corsair RM850e",
   "priceMin": 93.73,
   "prices": [
-   {
-    "shop": "ldlc.com",
-    "price": 134.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00663406.html",
-    "inStock": true,
-    "lastSeen": "2026-12-06T23:55:09Z",
-    "product": "Corsair RM850e (2025)",
-    "image": "https://media.ldlc.com/r150/ld/products/00/06/20/70/LD0006207012.jpg"
-   },
-   {
-    "shop": "ldlc.com",
-    "price": 134.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00677515.html",
-    "inStock": true,
-    "lastSeen": "2026-12-06T23:55:09Z",
-    "product": "Corsair RM850e (2025) - Blanc",
-    "image": "https://media.ldlc.com/r150/ld/products/00/06/23/79/LD0006237932.jpg"
-   },
    {
     "shop": "morele.net",
     "price": 611.04,
@@ -664,44 +644,44 @@
     "image": "https://media.materiel.net/r250/products/MN0006240262.jpg"
    },
    {
+    "shop": "ldlc.com",
+    "price": 134.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00663406.html",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:15:16Z",
+    "product": "Corsair RM850e (2025)",
+    "image": "https://media.ldlc.com/r150/ld/products/00/06/20/70/LD0006207012.jpg"
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 134.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00677515.html",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:15:16Z",
+    "product": "Corsair RM850e (2025) - Blanc",
+    "image": "https://media.ldlc.com/r150/ld/products/00/06/23/79/LD0006237932.jpg"
+   },
+   {
     "shop": "amazon.de",
     "price": 93.73,
     "currency": "EUR",
     "url": "https://www.amazon.de/dp/B0DMTN5WLB?tag=fraym03-21",
     "inStock": true,
-    "lastSeen": "2026-12-07T06:15:15Z",
+    "lastSeen": "2026-12-07T19:02:11Z",
     "product": "CORSAIR RM850e ATX-Netzteil mit 12V-2x6 Kable – Schwarz | Vollständig Modulares, Geräuscharmes, Zero RPM-Lüftermodus, ATX 3.1-Konform, PCIe 5.1-Unterstützung, Cybenetics Gold",
     "image": null
    }
   ],
   "image": "images/psus-corsair-rm850e.jpg",
-  "lastUpdated": "2026-12-07T06:15:15Z"
+  "lastUpdated": "2026-12-07T19:02:11Z"
  },
  {
   "id": "corsair-rm850x",
   "name": "Corsair RM850x",
   "priceMin": 113.14,
   "prices": [
-   {
-    "shop": "amazon.de",
-    "price": 114.63,
-    "currency": "EUR",
-    "url": "https://www.amazon.de/dp/B0D9C1DT62?tag=fraym03-21",
-    "inStock": true,
-    "lastSeen": "2026-12-06T06:09:55Z",
-    "product": "CORSAIR RM850x Geräuscharmes Vollständig Modulares ATX-Netzteil – Schwarz | Zero RPM-Lüftermodus, ATX 3.1-Konform, PCIe 5.1-Unterstützung, Cybenetics Gold, Native 12V-2x6-Anschluss",
-    "image": null
-   },
-   {
-    "shop": "ldlc.com",
-    "price": 164.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00656151.html",
-    "inStock": true,
-    "lastSeen": "2026-12-06T23:55:09Z",
-    "product": "Corsair RM850x Cybenetics Gold (2024)",
-    "image": "https://media.ldlc.com/r150/ld/products/00/06/19/18/LD0006191888.jpg"
-   },
    {
     "shop": "morele.net",
     "price": 669.0,
@@ -753,12 +733,32 @@
     "image": null
    },
    {
+    "shop": "ldlc.com",
+    "price": 164.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00656151.html",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:15:16Z",
+    "product": "Corsair RM850x Cybenetics Gold (2024)",
+    "image": "https://media.ldlc.com/r150/ld/products/00/06/19/18/LD0006191888.jpg"
+   },
+   {
+    "shop": "amazon.de",
+    "price": 114.63,
+    "currency": "EUR",
+    "url": "https://www.amazon.de/dp/B0D9C1DT62?tag=fraym03-21",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:58:19Z",
+    "product": "CORSAIR RM850x Geräuscharmes Vollständig Modulares ATX-Netzteil – Schwarz | Zero RPM-Lüftermodus, ATX 3.1-Konform, PCIe 5.1-Unterstützung, Cybenetics Gold, Native 12V-2x6-Anschluss",
+    "image": null
+   },
+   {
     "shop": "amazon.es",
     "price": 132.13,
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0D9C1DT62?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-07T06:24:29Z",
+    "lastSeen": "2026-12-07T19:06:07Z",
     "product": "CORSAIR RM850x Fuente de Alimentación ATX – Negro | Totalmente Modular, Bajo Nivel de Ruido, Compatible con ATX 3.1 y PCIe 5.1, Cybenetics Gold, Conector 12V–2x6 Nativo",
     "image": null
    },
@@ -768,39 +768,19 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0FLFGG1CC?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-07T06:26:36Z",
+    "lastSeen": "2026-12-07T19:08:30Z",
     "product": "CORSAIR RM850x ATX 3.1 PCIe 5.1 Ready Fully Modular 850W Power Supply – Low-Noise, Cybenetics Gold Efficiency, Native 12V-2x6 Connector – Black : Electronics",
     "image": null
    }
   ],
   "image": "images/psus-corsair-rm850x.jpg",
-  "lastUpdated": "2026-12-07T06:26:36Z"
+  "lastUpdated": "2026-12-07T19:08:30Z"
  },
  {
   "id": "seasonic-focus-gx-850",
   "name": "Seasonic Focus GX-850",
   "priceMin": 147.22,
   "prices": [
-   {
-    "shop": "ldlc.com",
-    "price": 199.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00647652.html",
-    "inStock": true,
-    "lastSeen": "2026-12-06T23:55:09Z",
-    "product": "Seasonic FOCUS GX-850 ATX 3 (2024)",
-    "image": "https://media.ldlc.com/r150/ld/products/00/06/17/41/LD0006174106.jpg"
-   },
-   {
-    "shop": "ldlc.com",
-    "price": 199.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00647659.html",
-    "inStock": true,
-    "lastSeen": "2026-12-06T23:55:09Z",
-    "product": "Seasonic FOCUS GX-850 ATX 3 (2024) - Blanc",
-    "image": "https://media.ldlc.com/r150/ld/products/00/06/17/41/LD0006174157.jpg"
-   },
    {
     "shop": "morele.net",
     "price": 773.0,
@@ -852,18 +832,38 @@
     "image": "https://media.materiel.net/r250/products/MN0006196228.jpg"
    },
    {
+    "shop": "ldlc.com",
+    "price": 199.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00647652.html",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:15:16Z",
+    "product": "Seasonic FOCUS GX-850 ATX 3 (2024)",
+    "image": "https://media.ldlc.com/r150/ld/products/00/06/17/41/LD0006174106.jpg"
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 199.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00647659.html",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:15:16Z",
+    "product": "Seasonic FOCUS GX-850 ATX 3 (2024) - Blanc",
+    "image": "https://media.ldlc.com/r150/ld/products/00/06/17/41/LD0006174157.jpg"
+   },
+   {
     "shop": "amazon.com",
     "price": 159.0,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0CSN7KNF6?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-07T06:29:09Z",
+    "lastSeen": "2026-12-07T19:10:58Z",
     "product": "SEASONIC FOCUS V4 GX-850-850W - 80+ Gold - Full-Modular - ATX Form Factor - Premium Japanese Capacitor - 10 Year Warranty - Nvidia RTX 30/40 Super & AMD GPU Compatible (Ref. SRP-FGX851-A5A32SF) : Electronics",
     "image": null
    }
   ],
   "image": "images/psus-seasonic-focus-gx-850.jpg",
-  "lastUpdated": "2026-12-07T06:29:09Z"
+  "lastUpdated": "2026-12-07T19:10:58Z"
  },
  {
   "id": "be-quiet-straight-power-12-850w",
@@ -886,13 +886,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0C86K2RP7?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-07T06:21:20Z",
+    "lastSeen": "2026-12-07T19:05:12Z",
     "product": "be quiet! Straight Power 12 Power Supply Unit 850 W 20+4 Pin, W128428696 (Supply Unit 850 W 20+4 Pin ATX ATX Black) : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-07T06:21:20Z"
+  "lastUpdated": "2026-12-07T19:05:12Z"
  },
  {
   "id": "nzxt-c850-gold",
@@ -915,13 +915,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0D1VDTX8B?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-07T06:21:52Z",
+    "lastSeen": "2026-12-07T19:05:31Z",
     "product": "NZXT C850 Gold ATX 3.1-850W Fully Modular Power Supply | 850W 80 PLUS Gold ATX 3.1 PSU, fully modular and quiet. PCIe 5 ready for modern GPUs, backed by a 10-year warranty. : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-07T06:21:52Z"
+  "lastUpdated": "2026-12-07T19:05:31Z"
  },
  {
   "id": "corsair-rm1000e",
@@ -937,26 +937,6 @@
     "lastSeen": "2026-12-06T06:10:55Z",
     "product": "CORSAIR RM1000e ATX-Netzteil mit 12V-2x6 Kable – Schwarz | Vollständig Modulares, Geräuscharmes, Zero RPM-Lüftermodus, ATX 3.1-Konform, PCIe 5.1-Unterstützung, Cybenetics Gold",
     "image": null
-   },
-   {
-    "shop": "ldlc.com",
-    "price": 174.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00663407.html",
-    "inStock": true,
-    "lastSeen": "2026-12-06T23:55:09Z",
-    "product": "Corsair RM1000e (2025)",
-    "image": "https://media.ldlc.com/r150/ld/products/00/06/20/70/LD0006207029.jpg"
-   },
-   {
-    "shop": "ldlc.com",
-    "price": 174.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00677518.html",
-    "inStock": true,
-    "lastSeen": "2026-12-06T23:55:09Z",
-    "product": "Corsair RM1000e (2025) - Blanc",
-    "image": "https://media.ldlc.com/r150/ld/products/00/06/23/79/LD0006237942.jpg"
    },
    {
     "shop": "morele.net",
@@ -1017,26 +997,36 @@
     "lastSeen": "2026-12-07T05:50:25Z",
     "product": "Corsair RM1000e (2025) - Noir",
     "image": "https://media.materiel.net/r250/products/MN0006207121.jpg"
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 174.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00663407.html",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:15:16Z",
+    "product": "Corsair RM1000e (2025)",
+    "image": "https://media.ldlc.com/r150/ld/products/00/06/20/70/LD0006207029.jpg"
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 174.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00677518.html",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:15:16Z",
+    "product": "Corsair RM1000e (2025) - Blanc",
+    "image": "https://media.ldlc.com/r150/ld/products/00/06/23/79/LD0006237942.jpg"
    }
   ],
   "image": "images/psus-corsair-rm1000e.jpg",
-  "lastUpdated": "2026-12-07T05:50:25Z"
+  "lastUpdated": "2026-12-07T18:15:16Z"
  },
  {
   "id": "corsair-rm1000x",
   "name": "Corsair RM1000x",
   "priceMin": 189.86,
   "prices": [
-   {
-    "shop": "ldlc.com",
-    "price": 199.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00656152.html",
-    "inStock": true,
-    "lastSeen": "2026-12-06T23:55:09Z",
-    "product": "Corsair RM1000x Cybenetics Gold (2024)",
-    "image": "https://media.ldlc.com/r1600/ld/products/00/06/19/18/LD0006191891.jpg"
-   },
    {
     "shop": "morele.net",
     "price": 816.39,
@@ -1066,10 +1056,20 @@
     "lastSeen": "2026-12-07T05:50:25Z",
     "product": "Corsair RM1000x (2024)",
     "image": "https://media.materiel.net/r900/products/MN0006192083.jpg"
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 199.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00656152.html",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:15:16Z",
+    "product": "Corsair RM1000x Cybenetics Gold (2024)",
+    "image": "https://media.ldlc.com/r1600/ld/products/00/06/19/18/LD0006191891.jpg"
    }
   ],
   "image": "images/psus-corsair-rm1000x.jpg",
-  "lastUpdated": "2026-12-07T05:50:25Z"
+  "lastUpdated": "2026-12-07T18:15:16Z"
  },
  {
   "id": "be-quiet-dark-power-13-1000w",
@@ -1085,46 +1085,26 @@
     "lastSeen": "2026-12-06T23:55:09Z",
     "product": "Zasilacz be quiet! Pure Power 13 M 1000W (BP028EU)",
     "image": "https://images.morele.net/i256/15303344_0_i256.jpg"
+   },
+   {
+    "shop": "amazon.de",
+    "price": 253.83,
+    "currency": "EUR",
+    "url": "https://www.amazon.de/dp/B0BS91Y54H?tag=fraym03-21",
+    "inStock": true,
+    "lastSeen": "2026-12-07T19:02:30Z",
+    "product": "be quiet! Dark Power 13 1000W, ATX 3.0, 80 Plus® Titanium, modular Netzteil, PCIe 5.0 und PCIe 4.0 Grafikkarten, 12VHPWR Kabel enthalten, nahezu unhörbarer Silent Wings-Lüfter",
+    "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-06T23:55:09Z"
+  "lastUpdated": "2026-12-07T19:02:30Z"
  },
  {
   "id": "corsair-hx1000i",
   "name": "Corsair HX1000i",
-  "priceMin": 184.92,
+  "priceMin": 174.92,
   "prices": [
-   {
-    "shop": "amazon.fr",
-    "price": 184.92,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B0C4B8BWM3?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-12-06T15:41:06Z",
-    "product": "Corsair HX1000i Alimentation ATX Entièrement Modulaire – Noir | Efficacité 80 PLUS Platinum, À Très Faible Bruit, Compatible ATX 3.1 et PCIe 5.1, Compatible Avec le Logiciel CORSAIR Icue",
-    "image": null
-   },
-   {
-    "shop": "ldlc.com",
-    "price": 237.45,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00714159.html",
-    "inStock": true,
-    "lastSeen": "2026-12-06T23:55:09Z",
-    "product": "Corsair HX1000i 80PLUS Platinum ATX 3.1",
-    "image": "https://media.ldlc.com/r150/ld/products/00/06/03/68/LD0006036861.jpg"
-   },
-   {
-    "shop": "ldlc.com",
-    "price": 249.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00554552.html",
-    "inStock": true,
-    "lastSeen": "2026-12-06T23:55:09Z",
-    "product": "Corsair HX1000i 80PLUS Platinum ATX 3.1",
-    "image": "https://media.ldlc.com/r150/ld/products/00/06/03/68/LD0006036861.jpg"
-   },
    {
     "shop": "morele.net",
     "price": 1049.0,
@@ -1164,10 +1144,40 @@
     "lastSeen": "2026-12-07T05:50:25Z",
     "product": "Corsair HX1000i",
     "image": "https://media.materiel.net/r250/products/MN0006196131.jpg"
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 237.45,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00714159.html",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:15:16Z",
+    "product": "Corsair HX1000i 80PLUS Platinum ATX 3.1",
+    "image": "https://media.ldlc.com/r150/ld/products/00/06/03/68/LD0006036861.jpg"
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 249.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00554552.html",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:15:16Z",
+    "product": "Corsair HX1000i 80PLUS Platinum ATX 3.1",
+    "image": "https://media.ldlc.com/r150/ld/products/00/06/03/68/LD0006036861.jpg"
+   },
+   {
+    "shop": "amazon.fr",
+    "price": 174.92,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B0C4B8BWM3?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:57:52Z",
+    "product": "Corsair HX1000i Alimentation ATX Entièrement Modulaire – Noir | Efficacité 80 PLUS Platinum, À Très Faible Bruit, Compatible ATX 3.1 et PCIe 5.1, Compatible Avec le Logiciel CORSAIR Icue",
+    "image": null
    }
   ],
   "image": "images/psus-corsair-hx1000i.jpg",
-  "lastUpdated": "2026-12-07T05:50:25Z"
+  "lastUpdated": "2026-12-07T18:57:52Z"
  },
  {
   "id": "msi-meg-ai1300p",
@@ -1224,12 +1234,22 @@
     "image": "https://images.morele.net/i256/12370813_0_i256.jpg"
    },
    {
+    "shop": "amazon.fr",
+    "price": 84.08,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B0BF5VWL23?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-12-07T06:25:22Z",
+    "product": "Thermaltake Toughpower GF3 1000W 80+ Gold for New Gen GPU",
+    "image": null
+   },
+   {
     "shop": "amazon.es",
     "price": 101.49,
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0BF5VWL23?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-07T00:32:12Z",
+    "lastSeen": "2026-12-07T19:00:52Z",
     "product": "Thermaltake Toughpower GF 3 1000W | PC-ATX-3.0-Netzteil | PCIe Gen 5.0 | 80-Plus-Gold | Voll-Modular | leiser 140 Lüfter | EU Zertifiziert | Schwarz",
     "image": null
    },
@@ -1239,39 +1259,19 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0GVQ2BGKF?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-07T06:24:31Z",
+    "lastSeen": "2026-12-07T19:06:55Z",
     "product": "Thermaltake Toughpower GF3 1000W; ATX 3.1; Native PCIe 5.1 12V-2x6; Color Matched Connectors; Japanese Main Capacitors; Colored Custom 135mm Fan; 80 Plus Gold Certified; Snow; PS-TPD-1000FNFAGU-S : Everything Else",
-    "image": null
-   },
-   {
-    "shop": "amazon.fr",
-    "price": 84.08,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B0BF5VWL23?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-12-07T06:25:22Z",
-    "product": "Thermaltake Toughpower GF3 1000W 80+ Gold for New Gen GPU",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-07T06:25:22Z"
+  "lastUpdated": "2026-12-07T19:06:55Z"
  },
  {
   "id": "gigabyte-ud1000gm-pg5",
   "name": "Gigabyte UD1000GM PG5",
   "priceMin": 84.17,
   "prices": [
-   {
-    "shop": "amazon.de",
-    "price": 84.17,
-    "currency": "EUR",
-    "url": "https://www.amazon.de/dp/B0FFMZ9NT9?tag=fraym03-21",
-    "inStock": true,
-    "lastSeen": "2026-12-06T06:08:08Z",
-    "product": "GIGABYTE UD1000GM PG5 V2 Netzteil – PCIe Gen 5.1, 80 Plus Gold, Vollmodulares Design, 120-mm-Lüfter, ATX 3.1-kompatibel, EU-Stecker",
-    "image": null
-   },
    {
     "shop": "morele.net",
     "price": 386.97,
@@ -1313,64 +1313,34 @@
     "image": null
    },
    {
+    "shop": "amazon.de",
+    "price": 84.17,
+    "currency": "EUR",
+    "url": "https://www.amazon.de/dp/B0FFMZ9NT9?tag=fraym03-21",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:57:42Z",
+    "product": "GIGABYTE UD1000GM PG5 V2 Netzteil – PCIe Gen 5.1, 80 Plus Gold, Vollmodulares Design, 120-mm-Lüfter, ATX 3.1-kompatibel, EU-Stecker",
+    "image": null
+   },
+   {
     "shop": "amazon.com",
     "price": 119.99,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0FJZHR289?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-07T06:27:54Z",
+    "lastSeen": "2026-12-07T19:09:47Z",
     "product": "GIGABYTE UD1000GM PG5 V2-1000W 80 Plus Gold Certified - PCIe5.1 Ready - ATX3.1 - Fully Modular Power Supply (UD1000GM PG5 V2) : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-07T06:27:54Z"
+  "lastUpdated": "2026-12-07T19:09:47Z"
  },
  {
   "id": "asus-rog-strix-1000w",
   "name": "ASUS ROG Strix 1000W",
   "priceMin": 174.17,
   "prices": [
-   {
-    "shop": "ldlc.com",
-    "price": 229.9,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00672811.html",
-    "inStock": true,
-    "lastSeen": "2026-12-06T23:55:09Z",
-    "product": "ASUS ROG Strix 1000W Platinum",
-    "image": "https://media.ldlc.com/r150/ld/products/00/06/22/75/LD0006227553.jpg"
-   },
-   {
-    "shop": "ldlc.com",
-    "price": 269.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00745721.html",
-    "inStock": true,
-    "lastSeen": "2026-12-06T23:55:09Z",
-    "product": "ASUS ROG Strix 1000W Platinum - ROG Equalizer",
-    "image": "https://media.ldlc.com/r150/ld/products/00/06/35/42/LD0006354213.jpg"
-   },
-   {
-    "shop": "ldlc.com",
-    "price": 269.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00672812.html",
-    "inStock": true,
-    "lastSeen": "2026-12-06T23:55:09Z",
-    "product": "ASUS ROG Strix 1000W Platinum White Edition",
-    "image": "https://media.ldlc.com/r150/ld/products/00/06/22/75/LD0006227573.jpg"
-   },
-   {
-    "shop": "ldlc.com",
-    "price": 269.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00748273.html",
-    "inStock": false,
-    "lastSeen": "2026-12-06T23:55:09Z",
-    "product": "ASUS ROG Strix 1000W Platinum White Edition - ROG Equalizer",
-    "image": "https://media.ldlc.com/r150/ld/products/00/06/36/27/LD0006362745.jpg"
-   },
    {
     "shop": "materiel.net",
     "price": 269.95,
@@ -1440,10 +1410,50 @@
     "lastSeen": "2026-12-07T00:23:27Z",
     "product": "ASUS ROG Strix 1000W Gold Aura Edition – Bloc d'alimentation PC (1000 Watt, modulable, 80+ Gold, ATX 3.0 Compatible, Lambda A+, PCIE 5.0, Ventilateurs axiaux, Aura Sync RGB)",
     "image": null
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 229.9,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00672811.html",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:15:16Z",
+    "product": "ASUS ROG Strix 1000W Platinum",
+    "image": "https://media.ldlc.com/r150/ld/products/00/06/22/75/LD0006227553.jpg"
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 269.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00745721.html",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:15:16Z",
+    "product": "ASUS ROG Strix 1000W Platinum - ROG Equalizer",
+    "image": "https://media.ldlc.com/r150/ld/products/00/06/35/42/LD0006354213.jpg"
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 269.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00672812.html",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:15:16Z",
+    "product": "ASUS ROG Strix 1000W Platinum White Edition",
+    "image": "https://media.ldlc.com/r150/ld/products/00/06/22/75/LD0006227573.jpg"
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 269.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00748273.html",
+    "inStock": false,
+    "lastSeen": "2026-12-07T18:15:16Z",
+    "product": "ASUS ROG Strix 1000W Platinum White Edition - ROG Equalizer",
+    "image": "https://media.ldlc.com/r150/ld/products/00/06/36/27/LD0006362745.jpg"
    }
   ],
   "image": "images/psus-asus-rog-strix-1000w.jpg",
-  "lastUpdated": "2026-12-07T00:23:27Z"
+  "lastUpdated": "2026-12-07T18:15:16Z"
  },
  {
   "id": "corsair-cx550",
@@ -1459,26 +1469,6 @@
     "lastSeen": "2026-12-06T06:08:09Z",
     "product": "CORSAIR CX550 Non Modular Low-Noise ATX 550 Watt Power Supply – Black | 80 PLUS Bronze, UK",
     "image": null
-   },
-   {
-    "shop": "ldlc.com",
-    "price": 56.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00663137.html",
-    "inStock": true,
-    "lastSeen": "2026-12-06T23:55:09Z",
-    "product": "Corsair CX550 80PLUS Bronze (2023)",
-    "image": "https://media.ldlc.com/r150/ld/products/00/06/08/18/LD0006081883.jpg"
-   },
-   {
-    "shop": "ldlc.com",
-    "price": 59.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00580848.html",
-    "inStock": true,
-    "lastSeen": "2026-12-06T23:55:09Z",
-    "product": "Corsair CX550 80PLUS Bronze (2023)",
-    "image": "https://media.ldlc.com/r150/ld/products/00/06/08/18/LD0006081883.jpg"
    },
    {
     "shop": "materiel.net",
@@ -1531,16 +1521,6 @@
     "image": "https://images.morele.net/i256/600759930_0_i256.jpg"
    },
    {
-    "shop": "amazon.de",
-    "price": 50.34,
-    "currency": "EUR",
-    "url": "https://www.amazon.de/dp/B0CK8MXWK1?tag=fraym03-21",
-    "inStock": true,
-    "lastSeen": "2026-12-07T06:17:55Z",
-    "product": "CORSAIR CX550 ATX 550W EU Netzteil - Schwarz | 80 PLUS Bronze zertifiziert, Kompaktes, Geräuscharm, Ummantelte Kabel, Nicht Modular",
-    "image": null
-   },
-   {
     "shop": "amazon.it",
     "price": 49.1,
     "currency": "EUR",
@@ -1549,26 +1529,46 @@
     "lastSeen": "2026-12-07T06:25:50Z",
     "product": "CORSAIR CX550 ATX 550W Alimentazione – Nero | Certificazione 80 PLUS Bronze, Bassa Rumorosità, Cavi con Guaina, Non Modulare, EU",
     "image": null
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 56.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00663137.html",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:15:16Z",
+    "product": "Corsair CX550 80PLUS Bronze (2023)",
+    "image": "https://media.ldlc.com/r150/ld/products/00/06/08/18/LD0006081883.jpg"
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 59.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00580848.html",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:15:16Z",
+    "product": "Corsair CX550 80PLUS Bronze (2023)",
+    "image": "https://media.ldlc.com/r150/ld/products/00/06/08/18/LD0006081883.jpg"
+   },
+   {
+    "shop": "amazon.de",
+    "price": 50.34,
+    "currency": "EUR",
+    "url": "https://www.amazon.de/dp/B0CK8MXWK1?tag=fraym03-21",
+    "inStock": true,
+    "lastSeen": "2026-12-07T19:04:11Z",
+    "product": "CORSAIR CX550 ATX 550W EU Netzteil - Schwarz | 80 PLUS Bronze zertifiziert, Kompaktes, Geräuscharm, Ummantelte Kabel, Nicht Modular",
+    "image": null
    }
   ],
   "image": "images/psus-corsair-cx550.jpg",
-  "lastUpdated": "2026-12-07T06:25:50Z"
+  "lastUpdated": "2026-12-07T19:04:11Z"
  },
  {
   "id": "corsair-cx750",
   "name": "Corsair CX750",
   "priceMin": 63.74,
   "prices": [
-   {
-    "shop": "ldlc.com",
-    "price": 89.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00580852.html",
-    "inStock": true,
-    "lastSeen": "2026-12-06T23:55:09Z",
-    "product": "Corsair CX750 80PLUS Bronze (2023)",
-    "image": "https://media.ldlc.com/r1600/ld/products/00/06/08/19/LD0006081970.jpg"
-   },
    {
     "shop": "materiel.net",
     "price": 89.95,
@@ -1620,18 +1620,28 @@
     "image": null
    },
    {
+    "shop": "ldlc.com",
+    "price": 89.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00580852.html",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:15:16Z",
+    "product": "Corsair CX750 80PLUS Bronze (2023)",
+    "image": "https://media.ldlc.com/r1600/ld/products/00/06/08/19/LD0006081970.jpg"
+   },
+   {
     "shop": "amazon.com",
     "price": 68.84,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0CQMJN49P?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-07T06:26:30Z",
+    "lastSeen": "2026-12-07T19:08:24Z",
     "product": "CORSAIR CX750 80 Plus Bronze Non Modular Low-Noise ATX 750 Watt Power Supply - NA - Black : Home & Kitchen",
     "image": null
    }
   ],
   "image": "images/psus-corsair-cx750.jpg",
-  "lastUpdated": "2026-12-07T06:26:30Z"
+  "lastUpdated": "2026-12-07T19:08:24Z"
  },
  {
   "id": "corsair-hx1200",
@@ -1664,29 +1674,19 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B01MZ8A8NW?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-07T06:28:25Z",
+    "lastSeen": "2026-12-07T19:10:17Z",
     "product": "Corsair HX Series, HX1200, 1200 Watt, Fully Modular Power Supply, 80+ Platinum Certified, Model Number: CP-9020140-NA : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-07T06:28:25Z"
+  "lastUpdated": "2026-12-07T19:10:17Z"
  },
  {
   "id": "corsair-sf750",
   "name": "Corsair SF750",
   "priceMin": 118.1,
   "prices": [
-   {
-    "shop": "amazon.de",
-    "price": 131.85,
-    "currency": "EUR",
-    "url": "https://www.amazon.de/dp/B0D5HY3F9X?tag=fraym03-21",
-    "inStock": true,
-    "lastSeen": "2026-12-06T06:08:16Z",
-    "product": "CORSAIR SF750 Vollständig Modulares ATX-Netzteil – Schwarz | ATX 3.1-Kompatibel, PCIe 5.1-Fähig, 80 PLUS Platinum, Geräuscharm, SFX-to-ATX-Halterung Enthalten",
-    "image": null
-   },
    {
     "shop": "amazon.fr",
     "price": 118.1,
@@ -1695,16 +1695,6 @@
     "inStock": true,
     "lastSeen": "2026-12-07T00:22:00Z",
     "product": "CORSAIR SF750 (2024) Alimentation SFX 750W Modulaire – Noir | 80 PLUS Platinum, Entièrement modulaire, compatible ATX 3.1 et PCIe 5.1, faible bruit, support de montage SFX vers ATX inclus",
-    "image": null
-   },
-   {
-    "shop": "amazon.com",
-    "price": 159.99,
-    "currency": "USD",
-    "url": "https://www.amazon.com/dp/B0D45QCZHX?tag=fraym-20",
-    "inStock": true,
-    "lastSeen": "2026-12-07T00:34:03Z",
-    "product": "CORSAIR SF750 (2024) Small ATX 3.1 PCIe 5.1 750W Power Supply – Black | Low-Noise, Fully Modular, 80 PLUS Platinum, Zero RPM Mode, SFX-to-ATX Bracket Included, NA : Electronics",
     "image": null
    },
    {
@@ -1718,44 +1708,44 @@
     "image": "https://images.morele.net/i256/13270320_3_i256.jpg"
    },
    {
+    "shop": "amazon.de",
+    "price": 130.84,
+    "currency": "EUR",
+    "url": "https://www.amazon.de/dp/B0D5HY3F9X?tag=fraym03-21",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:54:55Z",
+    "product": "CORSAIR SF750 Vollständig Modulares ATX-Netzteil – Schwarz | ATX 3.1-Kompatibel, PCIe 5.1-Fähig, 80 PLUS Platinum, Geräuscharm, SFX-to-ATX-Halterung Enthalten",
+    "image": null
+   },
+   {
+    "shop": "amazon.com",
+    "price": 159.99,
+    "currency": "USD",
+    "url": "https://www.amazon.com/dp/B0D45QCZHX?tag=fraym-20",
+    "inStock": true,
+    "lastSeen": "2026-12-07T19:01:00Z",
+    "product": "CORSAIR SF750 (2024) Small ATX 3.1 PCIe 5.1 750W Power Supply – Black | Low-Noise, Fully Modular, 80 PLUS Platinum, Zero RPM Mode, SFX-to-ATX Bracket Included, NA : Electronics",
+    "image": null
+   },
+   {
     "shop": "amazon.co.uk",
     "price": 115.82,
     "currency": "GBP",
     "url": "https://www.amazon.co.uk/dp/B0D5HTTCSB?tag=fraym0a-21",
     "inStock": true,
-    "lastSeen": "2026-12-07T06:15:38Z",
+    "lastSeen": "2026-12-07T19:03:10Z",
     "product": "CORSAIR SF750 (2024) Fully Modular SFX Low Noise Power Supply – Black | ATX 3.1 Compliant, PCIe 5.1 Ready, 80 PLUS Platinum, Small Form Factor, SFX-to-ATX Bracket Included",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-07T06:15:38Z"
+  "lastUpdated": "2026-12-07T19:03:10Z"
  },
  {
   "id": "seasonic-focus-gx-1000",
   "name": "Seasonic Focus GX-1000",
   "priceMin": 130.0,
   "prices": [
-   {
-    "shop": "ldlc.com",
-    "price": 224.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00647654.html",
-    "inStock": true,
-    "lastSeen": "2026-12-06T23:55:09Z",
-    "product": "Seasonic FOCUS GX-1000 ATX 3 (2024)",
-    "image": "https://media.ldlc.com/r150/ld/products/00/06/17/41/LD0006174140.jpg"
-   },
-   {
-    "shop": "ldlc.com",
-    "price": 224.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00647662.html",
-    "inStock": true,
-    "lastSeen": "2026-12-06T23:55:09Z",
-    "product": "Seasonic FOCUS GX-1000 ATX 3 (2024) - Blanc",
-    "image": "https://media.ldlc.com/r150/ld/products/00/06/17/42/LD0006174207.jpg"
-   },
    {
     "shop": "materiel.net",
     "price": 224.95,
@@ -1775,16 +1765,6 @@
     "lastSeen": "2026-12-06T23:55:09Z",
     "product": "Seasonic FOCUS GX-1000 ATX 3 (2024) - Blanc",
     "image": "https://media.materiel.net/r250/products/MN0006196234.jpg"
-   },
-   {
-    "shop": "amazon.es",
-    "price": 165.2,
-    "currency": "EUR",
-    "url": "https://www.amazon.es/dp/B0DJHCTJFC?tag=fraym08-21",
-    "inStock": true,
-    "lastSeen": "2026-12-07T00:26:14Z",
-    "product": "Seasonic Netzteil 1000w FocuS-GX-1000 Atx3 Modular Gold (focuS-GX-1000-V4)",
-    "image": null
    },
    {
     "shop": "morele.net",
@@ -1807,18 +1787,48 @@
     "image": "https://images.morele.net/i256/14168211_0_i256.jpg"
    },
    {
+    "shop": "ldlc.com",
+    "price": 224.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00647654.html",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:15:16Z",
+    "product": "Seasonic FOCUS GX-1000 ATX 3 (2024)",
+    "image": "https://media.ldlc.com/r150/ld/products/00/06/17/41/LD0006174140.jpg"
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 224.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00647662.html",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:15:16Z",
+    "product": "Seasonic FOCUS GX-1000 ATX 3 (2024) - Blanc",
+    "image": "https://media.ldlc.com/r150/ld/products/00/06/17/42/LD0006174207.jpg"
+   },
+   {
+    "shop": "amazon.es",
+    "price": 165.2,
+    "currency": "EUR",
+    "url": "https://www.amazon.es/dp/B0DJHCTJFC?tag=fraym08-21",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:59:21Z",
+    "product": "Seasonic Netzteil 1000w FocuS-GX-1000 Atx3 Modular Gold (focuS-GX-1000-V4)",
+    "image": null
+   },
+   {
     "shop": "amazon.de",
     "price": 130.0,
     "currency": "EUR",
     "url": "https://www.amazon.de/dp/B0DP4JRTST?tag=fraym03-21",
     "inStock": true,
-    "lastSeen": "2026-12-07T06:15:41Z",
+    "lastSeen": "2026-12-07T19:02:34Z",
     "product": "Seasonic Focus GX-1000 ATX 3.1 White | PC-Netzteil | 80 Plus & Cybenetics Gold Vollmodular 12V-2x6 RTX 5090 AMD RX 9000 Ready Premium Japanische Kondensatoren",
     "image": null
    }
   ],
   "image": "images/psus-seasonic-focus-gx-1000.jpg",
-  "lastUpdated": "2026-12-07T06:15:41Z"
+  "lastUpdated": "2026-12-07T19:02:34Z"
  },
  {
   "id": "seasonic-vertex-gx-1000",
@@ -1867,17 +1877,17 @@
    },
    {
     "shop": "amazon.com",
-    "price": 323.04,
+    "price": 327.04,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0BQRCD834?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-07T06:27:09Z",
+    "lastSeen": "2026-12-07T19:09:02Z",
     "product": "Seasonic Vertex GX-1000-1000W - 80+ Gold - ATX 3.0 & PCIe 5.0 Ready - Fully Modular - Premium Japanese Capacitors - 12 Year Warranty - Nvidia RTX 40/50 & AMD GPU Compatible : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-07T06:27:09Z"
+  "lastUpdated": "2026-12-07T19:09:02Z"
  },
  {
   "id": "be-quiet-pure-power-12-m-550w",
@@ -1944,7 +1954,7 @@
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-07T06:22:47Z"
+  "lastUpdated": "2026-12-07T19:06:09Z"
  },
  {
   "id": "be-quiet-dark-power-13-850w",
@@ -1980,16 +1990,6 @@
   "name": "MSI MAG A750GL PCIE5",
   "priceMin": 99.77,
   "prices": [
-   {
-    "shop": "ldlc.com",
-    "price": 119.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00562322.html",
-    "inStock": true,
-    "lastSeen": "2026-12-06T23:55:09Z",
-    "product": "MSI MAG A750GL PCIE5",
-    "image": "https://media.ldlc.com/r1600/ld/products/00/06/05/15/LD0006051585.jpg"
-   },
    {
     "shop": "materiel.net",
     "price": 119.95,
@@ -2029,36 +2029,26 @@
     "lastSeen": "2026-12-07T05:50:25Z",
     "product": "Zasilacz MSI MAG A750GLS PCIE5 750W ATX 3.1 (306-7ZPHX11-HD8)",
     "image": "https://images.morele.net/i256/15475174_1_i256.jpg"
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 119.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00562322.html",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:15:16Z",
+    "product": "MSI MAG A750GL PCIE5",
+    "image": "https://media.ldlc.com/r1600/ld/products/00/06/05/15/LD0006051585.jpg"
    }
   ],
   "image": "images/psus-msi-mag-a750gl.jpg",
-  "lastUpdated": "2026-12-07T05:50:25Z"
+  "lastUpdated": "2026-12-07T18:15:16Z"
  },
  {
   "id": "msi-mag-a850gl",
   "name": "MSI MAG A850GL PCIE5",
   "priceMin": 85.82,
   "prices": [
-   {
-    "shop": "amazon.it",
-    "price": 95.07,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B0CB9MSJ5N?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-12-06T15:39:14Z",
-    "product": "MSI MAG A850GL PCIE5, Alimentatore compatto da 850 W completamente modulare, 80+ Gold, ATX 3.1 e PCIe 5.1 Ready, cavo nativo dual-color 12V-2x6, garanzia 10 anni",
-    "image": null
-   },
-   {
-    "shop": "ldlc.com",
-    "price": 109.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00562324.html",
-    "inStock": true,
-    "lastSeen": "2026-12-06T23:55:09Z",
-    "product": "MSI MAG A850GL PCIE5",
-    "image": "https://media.ldlc.com/r150/ld/products/00/06/05/16/LD0006051636.jpg"
-   },
    {
     "shop": "materiel.net",
     "price": 109.95,
@@ -2120,12 +2110,32 @@
     "image": null
    },
    {
+    "shop": "ldlc.com",
+    "price": 109.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00562324.html",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:15:16Z",
+    "product": "MSI MAG A850GL PCIE5",
+    "image": "https://media.ldlc.com/r150/ld/products/00/06/05/16/LD0006051636.jpg"
+   },
+   {
+    "shop": "amazon.it",
+    "price": 95.07,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B0CB9MSJ5N?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:54:46Z",
+    "product": "MSI MAG A850GL PCIE5, Alimentatore compatto da 850 W completamente modulare, 80+ Gold, ATX 3.1 e PCIe 5.1 Ready, cavo nativo dual-color 12V-2x6, garanzia 10 anni",
+    "image": null
+   },
+   {
     "shop": "amazon.de",
     "price": 100.94,
     "currency": "EUR",
     "url": "https://www.amazon.de/dp/B0CB9MSJ5N?tag=fraym03-21",
     "inStock": true,
-    "lastSeen": "2026-12-07T06:18:09Z",
+    "lastSeen": "2026-12-07T19:04:17Z",
     "product": "MSI MAG A850GL PCIE 5 & ATX 3.0 Gaming-Netzteil – voll modular – 80 Plus Gold Zertifiziert 850 W – kompakte Größe – ATX-Netzteil",
     "image": null
    },
@@ -2135,13 +2145,13 @@
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0CB9MSJ5N?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-07T06:19:14Z",
+    "lastSeen": "2026-12-07T19:04:25Z",
     "product": "MSI mag 850W Fuente de alimentación 80 Plus Gold - ATX 3.0 PCIe 5.0 Ready - 12VHPWR [mag A850GL PCIE5]",
     "image": null
    }
   ],
   "image": "images/psus-msi-mag-a850gl.jpg",
-  "lastUpdated": "2026-12-07T06:19:14Z"
+  "lastUpdated": "2026-12-07T19:04:25Z"
  },
  {
   "id": "nzxt-c750-gold",
@@ -2167,46 +2177,6 @@
   "name": "NZXT C1000 Gold",
   "priceMin": 111.76,
   "prices": [
-   {
-    "shop": "amazon.de",
-    "price": 111.76,
-    "currency": "EUR",
-    "url": "https://www.amazon.de/dp/B0DCJDCHRV?tag=fraym03-21",
-    "inStock": true,
-    "lastSeen": "2026-12-05T15:52:13Z",
-    "product": "NZXT C1000 Gold ATX 3.1-1000W Vollmodulares Netzteil | 1000W 80 PLUS Gold ATX 3.1 Netzteil, vollständig modular und leise. PCIe 5 für moderne GPUs, 10 Jahre Garantie.",
-    "image": null
-   },
-   {
-    "shop": "amazon.fr",
-    "price": 126.58,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B0DCJDCHRV?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-12-06T15:42:14Z",
-    "product": "NZXT C1000 Gold ATX 3.1 - Alimentation 1000W Entièrement Modulaire | Alimentation 1000W 80 PLUS Gold ATX 3.1, entièrement modulaire, silencieuse. Prête PCIe 5 pour GPU modernes, garantie 10 ans.",
-    "image": null
-   },
-   {
-    "shop": "amazon.it",
-    "price": 137.87,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B0DCJDCHRV?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-12-06T15:43:40Z",
-    "product": "NZXT C1000 Gold ATX 3.1 - Alimentatore 1000W Completamente Modulare | PSU 1000W 80 PLUS Gold ATX 3.1, completamente modulare e silenzioso. Pronto per PCIe 5 e GPU moderne, garanzia 10 anni.",
-    "image": null
-   },
-   {
-    "shop": "amazon.es",
-    "price": 139.63,
-    "currency": "EUR",
-    "url": "https://www.amazon.es/dp/B0DCJDCHRV?tag=fraym08-21",
-    "inStock": true,
-    "lastSeen": "2026-12-07T00:29:05Z",
-    "product": "NZXT C1000 Gold ATX 3.1 - Fuente Alimentación 1000W Totalmente Modular | PSU 1000W 80 PLUS Gold ATX 3.1, totalmente modular y silenciosa. Lista para PCIe 5 y GPU modernas, garantía de 10 años.",
-    "image": null
-   },
    {
     "shop": "morele.net",
     "price": 636.99,
@@ -2236,46 +2206,56 @@
     "lastSeen": "2026-12-07T05:50:25Z",
     "product": "Zasilacz Nzxt C1000 Gold ATX 3.1 1000W (PA-0G2BB-EU)",
     "image": "https://images.morele.net/i256/14159027_1_i256.jpg"
+   },
+   {
+    "shop": "amazon.it",
+    "price": 138.99,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B0DCJDCHRV?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:56:59Z",
+    "product": "NZXT C1000 Gold ATX 3.1 - Alimentatore 1000W Completamente Modulare | PSU 1000W 80 PLUS Gold ATX 3.1, completamente modulare e silenzioso. Pronto per PCIe 5 e GPU moderne, garanzia 10 anni.",
+    "image": null
+   },
+   {
+    "shop": "amazon.fr",
+    "price": 112.5,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B0DCJDCHRV?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:58:42Z",
+    "product": "NZXT C1000 Gold ATX 3.1 - Alimentation 1000W Entièrement Modulaire | Alimentation 1000W 80 PLUS Gold ATX 3.1, entièrement modulaire, silencieuse. Prête PCIe 5 pour GPU modernes, garantie 10 ans.",
+    "image": null
+   },
+   {
+    "shop": "amazon.de",
+    "price": 111.76,
+    "currency": "EUR",
+    "url": "https://www.amazon.de/dp/B0DCJDCHRV?tag=fraym03-21",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:59:28Z",
+    "product": "NZXT C1000 Gold ATX 3.1-1000W Vollmodulares Netzteil | 1000W 80 PLUS Gold ATX 3.1 Netzteil, vollständig modular und leise. PCIe 5 für moderne GPUs, 10 Jahre Garantie.",
+    "image": null
+   },
+   {
+    "shop": "amazon.es",
+    "price": 139.63,
+    "currency": "EUR",
+    "url": "https://www.amazon.es/dp/B0DCJDCHRV?tag=fraym08-21",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:59:48Z",
+    "product": "NZXT C1000 Gold ATX 3.1 - Fuente Alimentación 1000W Totalmente Modular | PSU 1000W 80 PLUS Gold ATX 3.1, totalmente modular y silenciosa. Lista para PCIe 5 y GPU modernas, garantía de 10 años.",
+    "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-07T05:50:25Z"
+  "lastUpdated": "2026-12-07T18:59:48Z"
  },
  {
   "id": "asus-tuf-gaming-750w",
   "name": "ASUS TUF Gaming 750W Gold",
   "priceMin": 66.65,
   "prices": [
-   {
-    "shop": "amazon.de",
-    "price": 75.55,
-    "currency": "EUR",
-    "url": "https://www.amazon.de/dp/B0BK54TKB9?tag=fraym03-21",
-    "inStock": true,
-    "lastSeen": "2026-12-06T06:15:13Z",
-    "product": "ASUS TUF Gaming 750W Gold Netzteil | 750 Watt, Vollmodular, ATX 3.1-kompatibel, Axial-tech LÃ¼fter, PCB-Beschichtung, Doppelkugellager",
-    "image": null
-   },
-   {
-    "shop": "amazon.it",
-    "price": 95.08,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B0BK54TKB9?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-12-06T15:40:53Z",
-    "product": "ASUS TUF GAMING 750W GOLD, Alimentatore Modulare per PC, Nero | Potenza 750W, Certificazione 80+ Gold, Ventola Axial Tech da 120 mm, Rivestimento PCB, Compatibile con ATX 3.1 e PCIe 5.1",
-    "image": null
-   },
-   {
-    "shop": "amazon.es",
-    "price": 100.82,
-    "currency": "EUR",
-    "url": "https://www.amazon.es/dp/B0BK54TKB9?tag=fraym08-21",
-    "inStock": true,
-    "lastSeen": "2026-12-06T15:43:38Z",
-    "product": "ASUS TUF Gaming 750W Gold - Fuente de alimentación Modular (80+ Gold, Compatible con ATX 3.1, componentes de Grado Militar, Doble rodamiento de Bolas, Axial-Tech, PCB, 10 años de garantía)",
-    "image": null
-   },
    {
     "shop": "morele.net",
     "price": 286.6,
@@ -2335,26 +2315,36 @@
     "lastSeen": "2026-12-07T05:50:25Z",
     "product": "Zasilacz Asus TUF Gaming Gold EVO 750W (90YE00SB-B0NA00)",
     "image": "https://images.morele.net/i256/15912019_7_i256.jpg"
+   },
+   {
+    "shop": "amazon.it",
+    "price": 95.08,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B0BK54TKB9?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:55:12Z",
+    "product": "ASUS TUF GAMING 750W GOLD, Alimentatore Modulare per PC, Nero | Potenza 750W, Certificazione 80+ Gold, Ventola Axial Tech da 120 mm, Rivestimento PCB, Compatibile con ATX 3.1 e PCIe 5.1",
+    "image": null
+   },
+   {
+    "shop": "amazon.de",
+    "price": 67.14,
+    "currency": "EUR",
+    "url": "https://www.amazon.de/dp/B0BK54TKB9?tag=fraym03-21",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:59:19Z",
+    "product": "ASUS TUF Gaming 750W Gold Netzteil | 750 Watt, Vollmodular, ATX 3.1-kompatibel, Axial-tech LÃ¼fter, PCB-Beschichtung, Doppelkugellager",
+    "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-07T05:50:25Z"
+  "lastUpdated": "2026-12-07T18:59:19Z"
  },
  {
   "id": "gigabyte-ud850gm",
   "name": "Gigabyte UD850GM",
   "priceMin": 88.76,
   "prices": [
-   {
-    "shop": "amazon.fr",
-    "price": 99.83,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B0CT9138Y6?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-12-06T15:42:26Z",
-    "product": "GIGABYTE UD850GM PG5W Bloc d'alimentation - PCIe 5.0, 80 Plus Gold, Design entièrement modulaire, Ventilateur 120 mm, Compatible ATX 3.0, Prise EU",
-    "image": null
-   },
    {
     "shop": "morele.net",
     "price": 381.67,
@@ -2386,34 +2376,34 @@
     "image": "https://images.morele.net/i256/12580302_0_i256.jpg"
    },
    {
+    "shop": "amazon.fr",
+    "price": 99.83,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B0CT9138Y6?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:58:55Z",
+    "product": "GIGABYTE UD850GM PG5W Bloc d'alimentation - PCIe 5.0, 80 Plus Gold, Design entièrement modulaire, Ventilateur 120 mm, Compatible ATX 3.0, Prise EU",
+    "image": null
+   },
+   {
     "shop": "amazon.it",
     "price": 127.93,
     "currency": "EUR",
     "url": "https://www.amazon.it/dp/B0CT9138Y6?tag=fraym06-21",
     "inStock": true,
-    "lastSeen": "2026-12-07T06:19:01Z",
+    "lastSeen": "2026-12-07T19:04:25Z",
     "product": "GIGABYTE UD850GM PG5W Alimentatore - PCIe 5.0, 80 PLUS Gold, Design completamente modulare, Ventola da 120 mm, Compatibile con ATX 3.0, Spina EU",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-07T06:19:01Z"
+  "lastUpdated": "2026-12-07T19:04:25Z"
  },
  {
   "id": "corsair-cx650",
   "name": "Corsair CX650",
   "priceMin": 38.74,
   "prices": [
-   {
-    "shop": "ldlc.com",
-    "price": 79.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00580851.html",
-    "inStock": true,
-    "lastSeen": "2026-12-06T23:55:09Z",
-    "product": "Corsair CX650 80PLUS Bronze (2023)",
-    "image": "https://media.ldlc.com/r1600/ld/products/00/06/08/19/LD0006081965.jpg"
-   },
    {
     "shop": "materiel.net",
     "price": 79.95,
@@ -2455,16 +2445,6 @@
     "image": "https://images.morele.net/i256/13118194_3_i256.jpg"
    },
    {
-    "shop": "amazon.it",
-    "price": 50.78,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B0CK8NDN1Q?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-12-07T00:21:49Z",
-    "product": "CORSAIR CX650 ATX 650W Alimentazione – Nero | Certificazione 80 PLUS Bronze, Bassa Rumorosità, Cavi con Guaina, Non Modulare, EU",
-    "image": null
-   },
-   {
     "shop": "amazon.co.uk",
     "price": 33.32,
     "currency": "GBP",
@@ -2485,18 +2465,38 @@
     "image": null
    },
    {
+    "shop": "ldlc.com",
+    "price": 79.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00580851.html",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:15:16Z",
+    "product": "Corsair CX650 80PLUS Bronze (2023)",
+    "image": "https://media.ldlc.com/r1600/ld/products/00/06/08/19/LD0006081965.jpg"
+   },
+   {
+    "shop": "amazon.it",
+    "price": 50.78,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B0CK8NDN1Q?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:57:33Z",
+    "product": "CORSAIR CX650 ATX 650W Alimentazione – Nero | Certificazione 80 PLUS Bronze, Bassa Rumorosità, Cavi con Guaina, Non Modulare, EU",
+    "image": null
+   },
+   {
     "shop": "amazon.com",
     "price": 71.19,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0CQMSTN94?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-07T06:27:25Z",
+    "lastSeen": "2026-12-07T19:09:19Z",
     "product": "CORSAIR CX650 Small 650W Power Supply – Black | Low-Noise, Non-Modular, 80 PLUS Bronze, NA : Home & Kitchen",
     "image": null
    }
   ],
   "image": "images/psus-corsair-cx650.jpg",
-  "lastUpdated": "2026-12-07T06:27:25Z"
+  "lastUpdated": "2026-12-07T19:09:19Z"
  },
  {
   "id": "cooler-master-mwe-gold-750-v2",
@@ -2539,13 +2539,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B08M9LDLXH?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-07T06:29:38Z",
+    "lastSeen": "2026-12-07T19:11:25Z",
     "product": "Cooler Master MWE Gold 750 V2 Power Supply, Fully Modular | Certification Cybenetics Gold & Noise Standard +, 80 PLUS Gold, 750W, Semi-Fanless Low Noise, Fully Modular : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-07T06:29:38Z"
+  "lastUpdated": "2026-12-07T19:11:25Z"
  },
  {
   "id": "seasonic-prime-tx-1000",
@@ -2561,16 +2561,6 @@
   "priceMin": 579.95,
   "prices": [
    {
-    "shop": "ldlc.com",
-    "price": 579.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00255067.html",
-    "inStock": false,
-    "lastSeen": "2026-12-06T23:55:09Z",
-    "product": "Corsair AX1600i 80PLUS Titanium",
-    "image": "https://media.ldlc.com/r1600/ld/products/00/05/67/38/LD0005673811_1.jpg"
-   },
-   {
     "shop": "materiel.net",
     "price": 579.95,
     "currency": "EUR",
@@ -2579,26 +2569,26 @@
     "lastSeen": "2026-12-06T23:55:09Z",
     "product": "Corsair AX1600i Digital",
     "image": "https://media.materiel.net/r900/oproducts/AR201801040066_g1.jpg"
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 579.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00255067.html",
+    "inStock": false,
+    "lastSeen": "2026-12-07T18:15:16Z",
+    "product": "Corsair AX1600i 80PLUS Titanium",
+    "image": "https://media.ldlc.com/r1600/ld/products/00/05/67/38/LD0005673811_1.jpg"
    }
   ],
   "image": "images/psus-corsair-ax1600i.jpg",
-  "lastUpdated": "2026-12-06T23:55:09Z"
+  "lastUpdated": "2026-12-07T18:15:16Z"
  },
  {
   "id": "msi-mpg-a1000g",
   "name": "MSI MPG A1000G PCIE5",
-  "priceMin": 117.13,
+  "priceMin": 98.28,
   "prices": [
-   {
-    "shop": "ldlc.com",
-    "price": 134.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00663809.html",
-    "inStock": true,
-    "lastSeen": "2026-12-06T23:55:09Z",
-    "product": "MSI MPG A1000GS PCIE5",
-    "image": "https://media.ldlc.com/r1600/ld/products/00/06/20/76/LD0006207651.jpg"
-   },
    {
     "shop": "materiel.net",
     "price": 134.95,
@@ -2608,16 +2598,6 @@
     "lastSeen": "2026-12-06T23:55:09Z",
     "product": "MSI MPG A1000GS PCIE5",
     "image": "https://media.materiel.net/r900/products/MN0006210275.jpg"
-   },
-   {
-    "shop": "amazon.it",
-    "price": 117.13,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B0B434DB7Y?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-12-07T00:21:18Z",
-    "product": "MSI MPG A1000G PCIE5 Alimentatore, 1000W, certificato 80 Plus Gold, ATX 3.0 | completamente modulare, supporto GPU PCIe 5.0, condensatori giapponesi da 105°C, cavi piatti – garanzia 10 anni",
-    "image": null
    },
    {
     "shop": "morele.net",
@@ -2678,10 +2658,30 @@
     "lastSeen": "2026-12-07T05:50:25Z",
     "product": "Zasilacz MSI MAG A1000GL PCIE5 White 1000W (306-7ZP9B51-CE0)",
     "image": "https://images.morele.net/i256/15815006_0_i256.jpg"
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 134.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00663809.html",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:15:16Z",
+    "product": "MSI MPG A1000GS PCIE5",
+    "image": "https://media.ldlc.com/r1600/ld/products/00/06/20/76/LD0006207651.jpg"
+   },
+   {
+    "shop": "amazon.it",
+    "price": 98.28,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B0B434DB7Y?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-12-07T18:57:16Z",
+    "product": "MSI MPG A1000G PCIE5 Alimentatore, 1000W, certificato 80 Plus Gold, ATX 3.0 | completamente modulare, supporto GPU PCIe 5.0, condensatori giapponesi da 105°C, cavi piatti – garanzia 10 anni",
+    "image": null
    }
   ],
   "image": "images/psus-msi-mpg-a1000g.jpg",
-  "lastUpdated": "2026-12-07T05:50:25Z"
+  "lastUpdated": "2026-12-07T18:57:16Z"
  },
  {
   "id": "seasonic-focus-gx-650",

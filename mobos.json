@@ -13,26 +13,6 @@
   "priceMin": 109.07,
   "prices": [
    {
-    "shop": "materiel.net",
-    "price": 139.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202609250123.html",
-    "inStock": true,
-    "lastSeen": "2026-12-10T21:54:07Z",
-    "product": "Gigabyte B550M X AORUS ELITE",
-    "image": "https://media.materiel.net/r250/products/MN0006383195.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 164.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202609250124.html",
-    "inStock": true,
-    "lastSeen": "2026-12-10T21:54:07Z",
-    "product": "Gigabyte B550M X AORUS ELITE WIFI7",
-    "image": "https://media.materiel.net/r250/products/MN0006383199.jpg"
-   },
-   {
     "shop": "ldlc.com",
     "price": 139.95,
     "currency": "EUR",
@@ -111,10 +91,30 @@
     "lastSeen": "2026-12-10T21:54:07Z",
     "product": "Płyta główna Gigabyte B550 AORUS ELITE WIFI7",
     "image": "https://images.morele.net/i256/600491273_0_i256.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 139.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202609250123.html",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:18:48Z",
+    "product": "Gigabyte B550M X AORUS ELITE",
+    "image": "https://media.materiel.net/r250/products/MN0006383195.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 164.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202609250124.html",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:18:48Z",
+    "product": "Gigabyte B550M X AORUS ELITE WIFI7",
+    "image": "https://media.materiel.net/r250/products/MN0006383199.jpg"
    }
   ],
   "image": "images/mobos-b550-aorus.jpg",
-  "lastUpdated": "2026-12-10T21:54:07Z"
+  "lastUpdated": "2026-12-11T13:18:48Z"
  },
  {
   "id": "z790-edge",
@@ -153,53 +153,13 @@
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-10T21:54:07Z"
+  "lastUpdated": "2026-12-11T13:48:11Z"
  },
  {
   "id": "b760-pro",
   "name": "ASUS Prime B760-Plus",
   "priceMin": 80.03,
   "prices": [
-   {
-    "shop": "amazon.es",
-    "price": 86.99,
-    "currency": "EUR",
-    "url": "https://www.amazon.es/dp/B0BRYY69YD?tag=fraym08-21",
-    "inStock": true,
-    "lastSeen": "2026-12-10T02:53:58Z",
-    "product": "ASUS Prime B760-PLUS | Intel B760, ATX, memoria DDR5, PCIe 5.0, 3X PCIe 4.0 M.2, Thunderbolt 4, Aura Sync",
-    "image": null
-   },
-   {
-    "shop": "amazon.com",
-    "price": 140.88,
-    "currency": "USD",
-    "url": "https://www.amazon.com/dp/B0BRYY69YD?tag=fraym-20",
-    "inStock": true,
-    "lastSeen": "2026-12-10T02:55:40Z",
-    "product": "ASUS Prime B760-PLUS (Socket 1700/B760/DDR5/S-ATA 6Gb/s/ATX) : Electronics",
-    "image": null
-   },
-   {
-    "shop": "materiel.net",
-    "price": 139.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202211250028.html",
-    "inStock": true,
-    "lastSeen": "2026-12-10T21:54:07Z",
-    "product": "Asus PRIME B760-PLUS D4",
-    "image": "https://media.materiel.net/r250/products/MN0006004739.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 159.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202307180093.html",
-    "inStock": true,
-    "lastSeen": "2026-12-10T21:54:07Z",
-    "product": "Asus PRIME B760-PLUS",
-    "image": "https://media.materiel.net/r250/products/MN0006055359.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 139.95,
@@ -271,54 +231,64 @@
     "image": null
    },
    {
+    "shop": "materiel.net",
+    "price": 139.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202211250028.html",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:18:48Z",
+    "product": "Asus PRIME B760-PLUS D4",
+    "image": "https://media.materiel.net/r250/products/MN0006004739.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 159.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202307180093.html",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:18:48Z",
+    "product": "Asus PRIME B760-PLUS",
+    "image": "https://media.materiel.net/r250/products/MN0006055359.jpg"
+   },
+   {
+    "shop": "amazon.com",
+    "price": 137.18,
+    "currency": "USD",
+    "url": "https://www.amazon.com/dp/B0BRYY69YD?tag=fraym-20",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:49:35Z",
+    "product": "ASUS Prime B760-PLUS (Socket 1700/B760/DDR5/S-ATA 6Gb/s/ATX) : Electronics",
+    "image": null
+   },
+   {
+    "shop": "amazon.es",
+    "price": 86.99,
+    "currency": "EUR",
+    "url": "https://www.amazon.es/dp/B0BRYY69YD?tag=fraym08-21",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:50:10Z",
+    "product": "ASUS Prime B760-PLUS | Intel B760, ATX, memoria DDR5, PCIe 5.0, 3X PCIe 4.0 M.2, Thunderbolt 4, Aura Sync",
+    "image": null
+   },
+   {
     "shop": "amazon.fr",
-    "price": 87.45,
+    "price": 100.59,
     "currency": "EUR",
     "url": "https://www.amazon.fr/dp/B0BRYY69YD?tag=fraym-21",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:42:31Z",
+    "lastSeen": "2026-12-11T13:55:24Z",
     "product": "ASUS PRIME B760-PLUS – Carte mère Intel B760 LGA 1700 ATX (DDR5, PCIe 5.0, 3 x PCIe 4.0 M.2, DisplayPort, VGA, HDMI, SATA 6 Gb/s, USB 3.2 Gen 2x2 Type-C, Thunderbolt USB4 support, Aura Sync RGB)",
     "image": null
    }
   ],
   "image": "images/mobos-b760-pro.jpg",
-  "lastUpdated": "2026-12-10T22:42:31Z"
+  "lastUpdated": "2026-12-11T13:55:24Z"
  },
  {
   "id": "z890-carbon",
   "name": "MSI MPG Z890 Carbon WiFi",
   "priceMin": 237.81,
   "prices": [
-   {
-    "shop": "alternate.fr",
-    "price": 312.0,
-    "currency": "EUR",
-    "url": "https://www.alternate.fr/MSI/MPG-Z890-EDGE-TI-WIFI-carte-mère-socket-1851/html/product/100078184",
-    "inStock": true,
-    "lastSeen": "2026-12-08T09:30:56Z",
-    "product": "MSI MPG Z890 EDGE TI WIFI carte mère socket 1851",
-    "image": "https://www.alternate.fr/p/200x200/4/8/MSI_MPG_Z890_EDGE_TI_WIFI_carte_m_re_socket_1851@@100078184.jpg"
-   },
-   {
-    "shop": "alternate.fr",
-    "price": 387.0,
-    "currency": "EUR",
-    "url": "https://www.alternate.fr/MSI/MPG-Z890-EDGE-TI-WIFI-carte-mère-socket-1851/html/product/100078251",
-    "inStock": true,
-    "lastSeen": "2026-12-08T09:30:56Z",
-    "product": "MSI MPG Z890 EDGE TI WIFI carte mère socket 1851",
-    "image": "https://www.alternate.fr/p/200x200/1/5/MSI_MPG_Z890_EDGE_TI_WIFI_carte_m_re_socket_1851@@100078251_30.jpg"
-   },
-   {
-    "shop": "amazon.com",
-    "price": 319.99,
-    "currency": "USD",
-    "url": "https://www.amazon.com/dp/B0DJPTRFN6?tag=fraym-20",
-    "inStock": true,
-    "lastSeen": "2026-12-10T02:53:41Z",
-    "product": "MSI MPG Z890 Carbon WiFi Gaming Motherboard (Support Core Ultra Series 2 Intel Processors, LGA 1851, DDR5, PCIe 5.0, M.2, SATA, 5Gbps LAN, USB Type-C, Wi-Fi 7, Bluetooth 5.4, Thunderbolt 4, ATX) : Electronics",
-    "image": null
-   },
    {
     "shop": "ldlc.com",
     "price": 569.95,
@@ -420,54 +390,44 @@
     "image": "https://media.materiel.net/r900/products/MN0006176632.jpg"
    },
    {
+    "shop": "amazon.com",
+    "price": 319.99,
+    "currency": "USD",
+    "url": "https://www.amazon.com/dp/B0DJPTRFN6?tag=fraym-20",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:49:19Z",
+    "product": "MSI MPG Z890 Carbon WiFi Gaming Motherboard (Support Core Ultra Series 2 Intel Processors, LGA 1851, DDR5, PCIe 5.0, M.2, SATA, 5Gbps LAN, USB Type-C, Wi-Fi 7, Bluetooth 5.4, Thunderbolt 4, ATX) : Electronics",
+    "image": null
+   },
+   {
     "shop": "amazon.it",
-    "price": 440.97,
+    "price": 441.2,
     "currency": "EUR",
     "url": "https://www.amazon.it/dp/B0DJPTRFN6?tag=fraym06-21",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:36:00Z",
+    "lastSeen": "2026-12-11T13:51:47Z",
     "product": "MSI MPG Z890 Carbonio WiFi Gaming Scheda madre (supporta processori Core Ultra Series 2 Intel, LGA 1851, DDR5, PCIe 5.0, M.2, SATA, 5 Gbps LAN, USB Type-C, Wi-Fi 7, Bluetooth 5.4, Thunderbolt",
     "image": null
    },
    {
     "shop": "amazon.es",
-    "price": 426.83,
+    "price": 427.05,
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0DJPTRFN6?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:43:32Z",
+    "lastSeen": "2026-12-11T13:55:27Z",
     "product": "MSI MPG Z890 Carbon WiFi Gaming Motherboard (compatible con procesadores Intel Core Ultra Series 2, LGA 1851, DDR5, PCIe 5.0, M.2, SATA, LAN de 5 Gbps, USB tipo C, Wi-Fi 7, Bluetooth 5.4, Thunderbolt",
     "image": null
    }
   ],
   "image": "images/mobos-z890-carbon.jpg",
-  "lastUpdated": "2026-12-10T22:43:32Z"
+  "lastUpdated": "2026-12-11T13:55:27Z"
  },
  {
   "id": "b860-gaming",
   "name": "Gigabyte B860 Gaming X",
   "priceMin": 175.75,
   "prices": [
-   {
-    "shop": "amazon.co.uk",
-    "price": 160.0,
-    "currency": "GBP",
-    "url": "https://www.amazon.co.uk/dp/B0DQLLLHYY?tag=fraym0a-21",
-    "inStock": true,
-    "lastSeen": "2026-12-10T02:48:00Z",
-    "product": "GIGABYTE B860 GAMING X WIFI6E DDR5 ATX LGA 1851 Motherboard",
-    "image": null
-   },
-   {
-    "shop": "amazon.es",
-    "price": 200.83,
-    "currency": "EUR",
-    "url": "https://www.amazon.es/dp/B0DQLLLHYY?tag=fraym08-21",
-    "inStock": true,
-    "lastSeen": "2026-12-10T02:53:46Z",
-    "product": "GIGABYTE B860 Gaming X WIFI6E Intel Core Ultra (Serie 2) LGA 1851 Placa base, ATX, DDR5, 3X M.2, PCIe 5.0, USB-C, WIFI6E, LAN de 2.5GbE, EZ-Latch",
-    "image": null
-   },
    {
     "shop": "morele.net",
     "price": 755.72,
@@ -499,74 +459,44 @@
     "image": "https://images.morele.net/i256/14456121_4_i256.jpg"
    },
    {
+    "shop": "amazon.es",
+    "price": 234.5,
+    "currency": "EUR",
+    "url": "https://www.amazon.es/dp/B0DQLLLHYY?tag=fraym08-21",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:50:06Z",
+    "product": "GIGABYTE B860 Gaming X WIFI6E Intel Core Ultra (Serie 2) LGA 1851 Placa base, ATX, DDR5, 3X M.2, PCIe 5.0, USB-C, WIFI6E, LAN de 2.5GbE, EZ-Latch",
+    "image": null
+   },
+   {
     "shop": "amazon.it",
     "price": 244.47,
     "currency": "EUR",
     "url": "https://www.amazon.it/dp/B0DQLLLHYY?tag=fraym06-21",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:35:21Z",
+    "lastSeen": "2026-12-11T13:51:15Z",
     "product": "GIGABYTE B860 Gaming X WIFI6E Intel Core Ultra (Series 2) LGA 1851 Scheda madre, ATX, DDR5, 3X M.2, PCIe 5.0, USB-C, WIFI6E, 2.5GbE LAN, EZ-Latch",
+    "image": null
+   },
+   {
+    "shop": "amazon.com",
+    "price": 189.99,
+    "currency": "USD",
+    "url": "https://www.amazon.com/dp/B0DQLLLHYY?tag=fraym-20",
+    "inStock": true,
+    "lastSeen": "2026-12-11T14:00:28Z",
+    "product": "GIGABYTE B860 Gaming X WIFI6E Intel Core Ultra (Series 2) LGA 1851 Motherboard, ATX, DDR5, 3X M.2, PCIe 5.0, USB-C, WIFI6E, 2.5GbE LAN, EZ-Latch : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-10T22:35:21Z"
+  "lastUpdated": "2026-12-11T14:00:28Z"
  },
  {
   "id": "x870e-aorus",
   "name": "Gigabyte X870E Aorus Elite",
   "priceMin": 228.7,
   "prices": [
-   {
-    "shop": "amazon.co.uk",
-    "price": 216.66,
-    "currency": "GBP",
-    "url": "https://www.amazon.co.uk/dp/B0DGVBM73J?tag=fraym0a-21",
-    "inStock": true,
-    "lastSeen": "2026-12-10T02:43:35Z",
-    "product": "GIGABYTE X870E AORUS Elite WIFI7 AMD AM5 LGA 1718 Motherboard, ATX, DDR5, 4X M.2, PCIe 5.0, USB4, WIFI7, 2.5GbE LAN, EZ-Latch, 5-Year Warranty",
-    "image": null
-   },
-   {
-    "shop": "amazon.fr",
-    "price": 248.33,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B0DGVBM73J?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-12-10T02:48:16Z",
-    "product": "GIGABYTE X870E AORUS Elite WIFI7 AM5 LGA 1718, ATX, DDR5, 4X M.2, PCIe 5.0, USB4, Wi-FI 7, 2.5GbE LAN, EZ-Latch, Q-Flash",
-    "image": null
-   },
-   {
-    "shop": "materiel.net",
-    "price": 339.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202409110283.html",
-    "inStock": true,
-    "lastSeen": "2026-12-10T21:54:07Z",
-    "product": "Gigabyte X870E AORUS ELITE WIFI7",
-    "image": "https://media.materiel.net/r250/products/MN0006172063.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 369.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202505060116.html",
-    "inStock": true,
-    "lastSeen": "2026-12-10T21:54:07Z",
-    "product": "Gigabyte X870E AORUS ELITE WIFI7 ICE",
-    "image": "https://media.materiel.net/r250/products/MN0006244566.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 399.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202512050099.html",
-    "inStock": true,
-    "lastSeen": "2026-12-10T21:54:07Z",
-    "product": "Gigabyte X870E AORUS ELITE X3D",
-    "image": "https://media.materiel.net/r250/products/MN0006304241.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 339.95,
@@ -678,12 +608,62 @@
     "image": "https://images.morele.net/i256/15566741_0_i256.jpg"
    },
    {
+    "shop": "materiel.net",
+    "price": 339.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202409110283.html",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:18:48Z",
+    "product": "Gigabyte X870E AORUS ELITE WIFI7",
+    "image": "https://media.materiel.net/r250/products/MN0006172063.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 369.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202505060116.html",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:18:48Z",
+    "product": "Gigabyte X870E AORUS ELITE WIFI7 ICE",
+    "image": "https://media.materiel.net/r250/products/MN0006244566.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 399.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202512050099.html",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:18:48Z",
+    "product": "Gigabyte X870E AORUS ELITE X3D",
+    "image": "https://media.materiel.net/r250/products/MN0006304241.jpg"
+   },
+   {
+    "shop": "amazon.co.uk",
+    "price": 216.66,
+    "currency": "GBP",
+    "url": "https://www.amazon.co.uk/dp/B0DGVBM73J?tag=fraym0a-21",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:46:26Z",
+    "product": "GIGABYTE X870E AORUS Elite WIFI7 AMD AM5 LGA 1718 Motherboard, ATX, DDR5, 4X M.2, PCIe 5.0, USB4, WIFI7, 2.5GbE LAN, EZ-Latch, 5-Year Warranty",
+    "image": null
+   },
+   {
+    "shop": "amazon.fr",
+    "price": 248.33,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B0DGVBM73J?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:48:46Z",
+    "product": "GIGABYTE X870E AORUS Elite WIFI7 AM5 LGA 1718, ATX, DDR5, 4X M.2, PCIe 5.0, USB4, Wi-FI 7, 2.5GbE LAN, EZ-Latch, Q-Flash",
+    "image": null
+   },
+   {
     "shop": "amazon.it",
-    "price": 352.87,
+    "price": 357.96,
     "currency": "EUR",
     "url": "https://www.amazon.it/dp/B0DGVBM73J?tag=fraym06-21",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:36:25Z",
+    "lastSeen": "2026-12-11T13:52:07Z",
     "product": "GIGABYTE X870E AORUS Elite WIFI7 AM5 LGA 1718, ATX, DDR5, 4X M.2, PCIe 5.0, USB4, Wi-Fi 7, 2.5GbE LAN, EZ-Latch, Q-Flash",
     "image": null
    },
@@ -693,7 +673,7 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0DGVBM73J?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:43:20Z",
+    "lastSeen": "2026-12-11T13:55:03Z",
     "product": "GIGABYTE X870E AORUS Elite WiFi 7 AMD AM5 LGA 1718 Motherboard, ATX, DDR5, 4X M.2, PCIe 5.0, USB4, 2.5GbE LAN, EZ-Latch : Electronics",
     "image": null
    },
@@ -703,13 +683,13 @@
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0DGVBM73J?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:46:02Z",
+    "lastSeen": "2026-12-11T13:56:35Z",
     "product": "GIGABYTE X870E AORUS Elite WIFI7 AM5 LGA 1718, ATX, DDR5, 4X M.2, PCIe 5.0, USB4, Wi-Fi 7, LAN de 2.5GbE, EZ-Latch, Q-Flash",
     "image": null
    }
   ],
   "image": "images/mobos-x870e-aorus.jpg",
-  "lastUpdated": "2026-12-10T22:46:02Z"
+  "lastUpdated": "2026-12-11T13:56:35Z"
  },
  {
   "id": "b650-steel",
@@ -718,11 +698,11 @@
   "prices": [
    {
     "shop": "morele.net",
-    "price": 841.99,
+    "price": 844.99,
     "currency": "PLN",
     "url": "https://www.morele.net/plyta-glowna-asrock-b650-steel-legend-wifi-13203104/",
     "inStock": true,
-    "lastSeen": "2026-12-08T23:02:22Z",
+    "lastSeen": "2026-12-11T13:18:48Z",
     "product": "Płyta główna ASRock B650 STEEL LEGEND WIFI",
     "image": "https://images.morele.net/i256/13203104_0_i256.jpg"
    },
@@ -732,29 +712,19 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0CXPXBF2M?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:43:55Z",
+    "lastSeen": "2026-12-11T13:55:45Z",
     "product": "ASRock B650 Steel Legend WiFi 6E AMD Socket AM5 Ryzen 9000 8000 and 7000 Series SATA3 M.2 DDR5 7200+(OC) 256GB SATA3 6.0 Gb/s ATX Motherboard BIOS Flashback : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-10T22:43:55Z"
+  "lastUpdated": "2026-12-11T13:55:45Z"
  },
  {
   "id": "a620m",
   "name": "ASUS Prime A620M-K",
   "priceMin": 69.51,
   "prices": [
-   {
-    "shop": "amazon.fr",
-    "price": 74.96,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B0C6HWSX8C?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-12-10T02:49:00Z",
-    "product": "ASUS Prime A620M-K AMD A620 Emplacement AM5 Micro ATX",
-    "image": null
-   },
    {
     "shop": "morele.net",
     "price": 404.52,
@@ -766,34 +736,34 @@
     "image": "https://images.morele.net/i256/13120480_7_i256.jpg"
    },
    {
+    "shop": "amazon.fr",
+    "price": 74.96,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B0C6HWSX8C?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:49:05Z",
+    "product": "ASUS Prime A620M-K AMD A620 Emplacement AM5 Micro ATX",
+    "image": null
+   },
+   {
     "shop": "amazon.de",
     "price": 69.51,
     "currency": "EUR",
     "url": "https://www.amazon.de/dp/B0C6HWSX8C?tag=fraym03-21",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:42:54Z",
+    "lastSeen": "2026-12-11T13:55:35Z",
     "product": "ASUS Prime A620M-K Mainboard Sockel AMD A620 | Ryzen 7000, Micro-ATX, DDR5 Speicher, PCIe 4.0, BIOS Flashback, USB 3.2 Gen 2, Aura Sync",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-10T22:42:54Z"
+  "lastUpdated": "2026-12-11T13:55:35Z"
  },
  {
   "id": "b550m-pro",
   "name": "MSI B550M Pro-VDH WiFi",
-  "priceMin": 83.32,
+  "priceMin": 84.25,
   "prices": [
-   {
-    "shop": "amazon.fr",
-    "price": 117.06,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B089D1YG11?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-12-10T02:51:09Z",
-    "product": "MSI B550M Pro-VDH WiFi Carte mère Micro-ATX, AM4 | pour AMD Ryzen 3è gén, M.2, USB 3.2 Gen 1, USB Type-C pour Panneau Avant, Wi-FI, HDMI",
-    "image": null
-   },
    {
     "shop": "morele.net",
     "price": 483.92,
@@ -825,28 +795,38 @@
     "image": "https://images.morele.net/i256/6893339_5_i256.jpg"
    },
    {
+    "shop": "amazon.fr",
+    "price": 123.18,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B089D1YG11?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:49:53Z",
+    "product": "MSI B550M Pro-VDH WiFi Carte mère Micro-ATX, AM4 | pour AMD Ryzen 3è gén, M.2, USB 3.2 Gen 1, USB Type-C pour Panneau Avant, Wi-FI, HDMI",
+    "image": null
+   },
+   {
     "shop": "amazon.it",
-    "price": 116.55,
+    "price": 118.95,
     "currency": "EUR",
     "url": "https://www.amazon.it/dp/B089D1YG11?tag=fraym06-21",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:40:53Z",
+    "lastSeen": "2026-12-11T13:53:59Z",
     "product": "MSI B550M Pro-VDH WiFi Scheda Madre Micro-ATX, AM4 | Supporta processori AMD Ryzen 3rd Gen, M.2, USB 3.2 Gen 1, USB Type-C, Wi-Fi, HDMI",
     "image": null
    },
    {
     "shop": "amazon.com",
-    "price": 89.99,
+    "price": 90.99,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B089D1YG11?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:48:03Z",
+    "lastSeen": "2026-12-11T13:59:17Z",
     "product": "MSI B550M PRO-VDH WiFi ProSeries Motherboard (AMD Ryzen 5000, AM4, DDR4, PCIe 4.0, SATA 6Gb/s, M.2, USB 3.2 Gen 1, Wi-Fi, Bluetooth, D-SUB/HDMI/DP, Micro-ATX) : Electronics",
     "image": null
    }
   ],
   "image": "images/mobos-b550m-pro.jpg",
-  "lastUpdated": "2026-12-10T22:48:03Z"
+  "lastUpdated": "2026-12-11T13:59:17Z"
  },
  {
   "id": "z790-aorus",
@@ -904,23 +884,33 @@
     "image": null
    },
    {
+    "shop": "amazon.es",
+    "price": 182.6,
+    "currency": "EUR",
+    "url": "https://www.amazon.es/dp/B0BH28M64J?tag=fraym08-21",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:47:50Z",
+    "product": "GIGABYTE Z790 AORUS Elite AX Placa Base - Soporta CPUs Intel Core de 14ª generación, 16*+2+1 Fases de VRM Digital, hasta 7600MHz DDR5 (OC), 4xPCIe 4.0 M.2, Wi-Fi 6E, LAN de 2.5GbE, USB 3.2 Gen 2x2",
+    "image": null
+   },
+   {
     "shop": "amazon.com",
     "price": 189.99,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0BH28M64J?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:45:49Z",
+    "lastSeen": "2026-12-11T13:57:25Z",
     "product": "GIGABYTE Z790 AORUS Elite AX 1.0 Intel LGA 1700 ATX Motherboard, 4X DDR5~128GB, 3X PCI-E x16, 4X M.2, 6X SATA, 5X USB 3.2, 1x USB-C, 4X USB 2.0 : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-10T22:45:49Z"
+  "lastUpdated": "2026-12-11T13:57:25Z"
  },
  {
   "id": "h610m",
   "name": "ASUS Prime H610M-K",
-  "priceMin": 58.63,
+  "priceMin": 58.83,
   "prices": [
    {
     "shop": "ldlc.com",
@@ -981,16 +971,6 @@
     "lastSeen": "2026-12-10T21:54:07Z",
     "product": "Asus PRIME H610M-K D4 ARGB",
     "image": "https://media.materiel.net/r900/products/MN0006108363.jpg"
-   },
-   {
-    "shop": "amazon.fr",
-    "price": 58.63,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B07ML1XBK3?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-12-10T22:36:42Z",
-    "product": "ASUS Prime H610M-K ARGB Carte mère mATX Intel H610 (LGA 1700), DDR5, PCIe 4.0, Emplacement M.2, Realtek 1 Go Ethernet, HDMI, VGA, USB 3.2 Gen 1, SATA 6 Gbps, Header adressable Gen 2, Aura Sync",
-    "image": null
    }
   ],
   "image": "images/mobos-h610m.jpg",
@@ -1101,26 +1081,6 @@
   "priceMin": 104.12,
   "prices": [
    {
-    "shop": "materiel.net",
-    "price": 124.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202005250069.html",
-    "inStock": true,
-    "lastSeen": "2026-12-10T21:54:07Z",
-    "product": "Asus TUF GAMING B550-PLUS",
-    "image": "https://media.materiel.net/r250/products/MN0005686345_1.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 159.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202111190018.html",
-    "inStock": true,
-    "lastSeen": "2026-12-10T21:54:07Z",
-    "product": "Asus TUF GAMING B550-PLUS Wi-FI II",
-    "image": "https://media.materiel.net/r250/products/MN0005930319_1.jpg"
-   },
-   {
     "shop": "ldlc.com",
     "price": 124.95,
     "currency": "EUR",
@@ -1171,34 +1131,44 @@
     "image": "https://images.morele.net/i256/9515165_0_i256.jpg"
    },
    {
+    "shop": "materiel.net",
+    "price": 124.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202005250069.html",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:18:48Z",
+    "product": "Asus TUF GAMING B550-PLUS",
+    "image": "https://media.materiel.net/r250/products/MN0005686345_1.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 159.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202111190018.html",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:18:48Z",
+    "product": "Asus TUF GAMING B550-PLUS Wi-FI II",
+    "image": "https://media.materiel.net/r250/products/MN0005930319_1.jpg"
+   },
+   {
     "shop": "amazon.fr",
     "price": 104.12,
     "currency": "EUR",
     "url": "https://www.amazon.fr/dp/B089HG351D?tag=fraym-21",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:40:17Z",
+    "lastSeen": "2026-12-11T13:54:23Z",
     "product": "ASUS TUF GAMING B550 PLUS – Carte mère AMD B550 Ryzen AM4, ATX, PCIe 4.0, 2xM.2, 10 phases d'alimentation DrMOS, DDR4 4400, Ethernet Intel 2.5Gb, HDMI, DisplayPort, USB 3.2 G.2 Type-A/C, Aura Sync RGB",
     "image": null
    }
   ],
   "image": "images/mobos-b550-tuf.jpg",
-  "lastUpdated": "2026-12-10T22:40:17Z"
+  "lastUpdated": "2026-12-11T13:54:23Z"
  },
  {
   "id": "b760-tuf",
   "name": "ASUS TUF B760-Plus WiFi",
-  "priceMin": 116.14,
+  "priceMin": 115.02,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 189.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202307180094.html",
-    "inStock": true,
-    "lastSeen": "2026-12-10T21:54:07Z",
-    "product": "Asus TUF GAMING B760-PLUS WIFI",
-    "image": "https://media.materiel.net/r250/products/MN0006055304.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 189.95,
@@ -1220,12 +1190,22 @@
     "image": "https://images.morele.net/i256/12851885_8_i256.jpg"
    },
    {
+    "shop": "materiel.net",
+    "price": 189.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202307180094.html",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:18:48Z",
+    "product": "Asus TUF GAMING B760-PLUS WIFI",
+    "image": "https://media.materiel.net/r250/products/MN0006055304.jpg"
+   },
+   {
     "shop": "amazon.de",
-    "price": 116.14,
+    "price": 115.02,
     "currency": "EUR",
     "url": "https://www.amazon.de/dp/B0BVKYWPFT?tag=fraym03-21",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:35:39Z",
+    "lastSeen": "2026-12-11T13:51:30Z",
     "product": "ASUS TUF Gaming B760-PLUS WiFi Mainboard Sockel Intel LGA 1700 | Intel B760, ATX, DDR5 Speicher, PCIe 5.0, 2x M.2, WiFi6, Thunderbolt 4, Aura Sync",
     "image": null
    },
@@ -1235,17 +1215,17 @@
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0BVKYWPFT?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:37:15Z",
+    "lastSeen": "2026-12-11T13:52:47Z",
     "product": "ASUS TUF Gaming B760-PLUS WiFi - Placa Base ATX Intel B760 (LGA 1700) con DDR5, Ranura PCIe 5.0, 3X PCIe 4.0 M.2, 12+1 DrMOS, 2.5Gb Ethernet, DisplayPort, HDMI, USB 3.2 Gen 2 Tipo C, Aura Sync",
     "image": null
    },
    {
     "shop": "amazon.fr",
-    "price": 129.93,
+    "price": 133.6,
     "currency": "EUR",
     "url": "https://www.amazon.fr/dp/B0BVKYWPFT?tag=fraym-21",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:39:41Z",
+    "lastSeen": "2026-12-11T13:54:12Z",
     "product": "ASUS TUF GAMING B760-PLUS WIFI – Carte mère gaming Intel B760 LGA 1700 ATX (DDR5, PCIe 5.0, 3 x PCIe 4.0 M.2, DisplayPort, HDMI, SATA 6 Gbps, USB 3.2 Gen 2x2, Thunderbolt USB4, Aura Sync RGB)",
     "image": null
    },
@@ -1255,59 +1235,19 @@
     "currency": "EUR",
     "url": "https://www.amazon.it/dp/B0BVKYWPFT?tag=fraym06-21",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:42:58Z",
+    "lastSeen": "2026-12-11T13:54:47Z",
     "product": "ASUS TUF GAMING B760-PLUS WIFI, Scheda Madre Intel ATX, Slot DDR5, Nera | LGA 1700, PCIe 5.0, 3 Slot M.2, WiFi 6E, USB 3.2 Gen 2 Type-C",
     "image": null
    }
   ],
   "image": "images/mobos-b760-tuf.jpg",
-  "lastUpdated": "2026-12-10T22:42:58Z"
+  "lastUpdated": "2026-12-11T13:54:47Z"
  },
  {
   "id": "asus-prime-a520m-k",
   "name": "ASUS Prime A520M-K",
   "priceMin": 47.89,
   "prices": [
-   {
-    "shop": "amazon.de",
-    "price": 50.32,
-    "currency": "EUR",
-    "url": "https://www.amazon.de/dp/B08DQB2GDN?tag=fraym03-21",
-    "inStock": true,
-    "lastSeen": "2026-12-10T02:41:57Z",
-    "product": "ASUS Prime A520M-K Mainboard Sockel AM4 | AMD Ryzen, micro-ATX, M.2, 1Gbit/s-Ethernet, SATA 6Gbit/s, USB 3.2 Gen 2 Typ-A",
-    "image": null
-   },
-   {
-    "shop": "amazon.co.uk",
-    "price": 49.99,
-    "currency": "GBP",
-    "url": "https://www.amazon.co.uk/dp/B08DQB2GDN?tag=fraym0a-21",
-    "inStock": true,
-    "lastSeen": "2026-12-10T02:44:14Z",
-    "product": "ASUS PRIME A520M-K, AMD AM4 Motherboard | AMD Ryzen, Micro-ATX, M.2, 1Gbit/s-Ethernet, SATA 6Gbit/s, USB 3.2 Gen 2 Type-A",
-    "image": null
-   },
-   {
-    "shop": "amazon.fr",
-    "price": 48.16,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B08DQB2GDN?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-12-10T02:48:29Z",
-    "product": "ASUS PRIME A520M-K Carte mère AMD A520 Ryzen AM4 micro ATX (M.2, 1 Gb Ethernet, HDMI/D-Sub, SATA 6 Gbps, USB 3.2 Gen 1 Type-A)",
-    "image": null
-   },
-   {
-    "shop": "materiel.net",
-    "price": 69.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202010120032.html",
-    "inStock": true,
-    "lastSeen": "2026-12-10T21:54:07Z",
-    "product": "Asus PRIME A520M-K",
-    "image": "https://media.materiel.net/r250/products/MN0006136542.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 69.95,
@@ -1329,44 +1269,74 @@
     "image": "https://images.morele.net/i256/7070152_0_i256.jpg"
    },
    {
+    "shop": "materiel.net",
+    "price": 69.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202010120032.html",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:18:48Z",
+    "product": "Asus PRIME A520M-K",
+    "image": "https://media.materiel.net/r250/products/MN0006136542.jpg"
+   },
+   {
+    "shop": "amazon.de",
+    "price": 50.32,
+    "currency": "EUR",
+    "url": "https://www.amazon.de/dp/B08DQB2GDN?tag=fraym03-21",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:45:51Z",
+    "product": "ASUS Prime A520M-K Mainboard Sockel AM4 | AMD Ryzen, micro-ATX, M.2, 1Gbit/s-Ethernet, SATA 6Gbit/s, USB 3.2 Gen 2 Typ-A",
+    "image": null
+   },
+   {
+    "shop": "amazon.co.uk",
+    "price": 49.99,
+    "currency": "GBP",
+    "url": "https://www.amazon.co.uk/dp/B08DQB2GDN?tag=fraym0a-21",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:46:46Z",
+    "product": "ASUS PRIME A520M-K, AMD AM4 Motherboard | AMD Ryzen, Micro-ATX, M.2, 1Gbit/s-Ethernet, SATA 6Gbit/s, USB 3.2 Gen 2 Type-A",
+    "image": null
+   },
+   {
+    "shop": "amazon.fr",
+    "price": 48.16,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B08DQB2GDN?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:48:52Z",
+    "product": "ASUS PRIME A520M-K Carte mère AMD A520 Ryzen AM4 micro ATX (M.2, 1 Gb Ethernet, HDMI/D-Sub, SATA 6 Gbps, USB 3.2 Gen 1 Type-A)",
+    "image": null
+   },
+   {
     "shop": "amazon.es",
     "price": 47.89,
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B08DQB2GDN?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:45:05Z",
+    "lastSeen": "2026-12-11T13:56:11Z",
     "product": "ASUS Prime A520M-K - Placa Base Micro ATX AMD A520 (Ryzen 4000 AM4) con Ranura M.2, 1 GB Ethernet, HDMI/D-Sub, SATA 6 Gbps, USB 3.2 Gen 1 Type-A",
     "image": null
    },
    {
     "shop": "amazon.com",
-    "price": 92.38,
+    "price": 91.37,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B08DQB2GDN?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:45:23Z",
+    "lastSeen": "2026-12-11T13:57:00Z",
     "product": "ASUS Prime A520M-K, AMD AM4, MATX, 64GB DDR4, 2 X DIMM, D-SUB, HDMI, PCIE | AMD Ryzen, Micro-ATX, M.2, 1Gbit/s-Ethernet, SATA 6Gbit/s, USB 3.2 Gen 2 Type-A : Electronics",
     "image": null
    }
   ],
   "image": "images/mobos-asus-prime-a520m-k.jpg",
-  "lastUpdated": "2026-12-10T22:45:23Z"
+  "lastUpdated": "2026-12-11T13:57:00Z"
  },
  {
   "id": "gigabyte-a520m-s2h",
   "name": "Gigabyte A520M S2H",
   "priceMin": 63.89,
   "prices": [
-   {
-    "shop": "amazon.it",
-    "price": 103.18,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B08F7HPJ4F?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-12-10T02:42:42Z",
-    "product": "Gigabyte A520M S2H (AMD Ryzen AM4/MicroATX/4+3 fasi PWM Gaming GbE LAN/NVMe PCIe 3.0 x4 M.2/3 Interfacce Display/Q-Flash Plus/RGB Fusion 2.0/Scheda madre)",
-    "image": null
-   },
    {
     "shop": "morele.net",
     "price": 274.74,
@@ -1398,18 +1368,38 @@
     "image": null
    },
    {
+    "shop": "amazon.it",
+    "price": 100.24,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B08F7HPJ4F?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:46:16Z",
+    "product": "Gigabyte A520M S2H (AMD Ryzen AM4/MicroATX/4+3 fasi PWM Gaming GbE LAN/NVMe PCIe 3.0 x4 M.2/3 Interfacce Display/Q-Flash Plus/RGB Fusion 2.0/Scheda madre)",
+    "image": null
+   },
+   {
+    "shop": "amazon.es",
+    "price": 98.91,
+    "currency": "EUR",
+    "url": "https://www.amazon.es/dp/B08F7HPJ4F?tag=fraym08-21",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:49:27Z",
+    "product": "Gigabyte A520M S2H (AMD Ryzen AM4/MicroATX/4+3 Fases Digital PWM Gaming GbE LAN/NVMe PCIe 3.0 x4 M.2/3 Interfaces de Pantalla/Q-Flash Plus/RGB Fusion 2.0/Motherboard)",
+    "image": null
+   },
+   {
     "shop": "amazon.com",
     "price": 69.99,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B08F7HPJ4F?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:49:03Z",
+    "lastSeen": "2026-12-11T13:59:58Z",
     "product": "Gigabyte A520M S2H (AMD Ryzen AM4/MicroATX/4+3 Phases Digital PWM/Gigabyte Gaming GbE LAN/NVMe PCIe 3.0 x4 M.2/3 Display Interfaces/Q-Flash Plus/RGB Fusion 2.0/Motherboard) : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-10T22:49:03Z"
+  "lastUpdated": "2026-12-11T13:59:58Z"
  },
  {
   "id": "asrock-b450m-pro4",
@@ -1424,26 +1414,6 @@
   "name": "ASUS ROG Strix B550-F Gaming",
   "priceMin": 121.12,
   "prices": [
-   {
-    "shop": "amazon.fr",
-    "price": 128.47,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B089HFR9CX?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-12-10T02:43:29Z",
-    "product": "ROG Strix B550-F Gaming – Carte mère AMD B550 Ryzen AM4, ATX, PCIe 4.0, 14 Phases d'alimentation, Ethernet Intel 2.5Gb, 2xM.2, OptiMem II, Microphone Anti-Bruit avec IA, USB 3.2 Gén. 2, Aura Sync RGB : Asustek",
-    "image": null
-   },
-   {
-    "shop": "materiel.net",
-    "price": 189.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202111190020.html",
-    "inStock": true,
-    "lastSeen": "2026-12-10T21:54:07Z",
-    "product": "Asus ROG STRIX B550-F GAMING WiFi II",
-    "image": "https://media.materiel.net/r250/products/MN0005915083_1.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 189.95,
@@ -1475,23 +1445,33 @@
     "image": "https://images.morele.net/i256/6787911_0_i256.jpg"
    },
    {
+    "shop": "materiel.net",
+    "price": 189.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202111190020.html",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:18:48Z",
+    "product": "Asus ROG STRIX B550-F GAMING WiFi II",
+    "image": "https://media.materiel.net/r250/products/MN0005915083_1.jpg"
+   },
+   {
+    "shop": "amazon.fr",
+    "price": 128.47,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B089HFR9CX?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:46:45Z",
+    "product": "ROG Strix B550-F Gaming – Carte mère AMD B550 Ryzen AM4, ATX, PCIe 4.0, 14 Phases d'alimentation, Ethernet Intel 2.5Gb, 2xM.2, OptiMem II, Microphone Anti-Bruit avec IA, USB 3.2 Gén. 2, Aura Sync RGB : Asustek",
+    "image": null
+   },
+   {
     "shop": "amazon.co.uk",
     "price": 104.16,
     "currency": "GBP",
     "url": "https://www.amazon.co.uk/dp/B089HFR9CX?tag=fraym0a-21",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:36:04Z",
+    "lastSeen": "2026-12-11T13:51:49Z",
     "product": "ASUS ROG Strix B550-F Gaming AMD AM4 ATX Gaming Motherboard | PCIe® 4.0, 12+1 power stages, DDR4, Intel 2.5GB LAN, Dual M.2, ASUS Optimem II, SATA 6 Gbps, USB 3.2 Gen 2, Aura Sync RGB",
-    "image": null
-   },
-   {
-    "shop": "amazon.com",
-    "price": 193.48,
-    "currency": "USD",
-    "url": "https://www.amazon.com/dp/B089HFR9CX?tag=fraym-20",
-    "inStock": true,
-    "lastSeen": "2026-12-10T22:46:50Z",
-    "product": "ASUS ROG Strix B550-F Gaming Motherboard Gaming ATX, AMD B550, Socket AM4, DDR4, PCI 4.0, Intel 2.5GB LAN, 2xM.2, ASUS Optimem II, USB 3.2 Gen 2, Aura Sync RGB, Black : Electronics",
     "image": null
    },
    {
@@ -1500,29 +1480,29 @@
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B089HFR9CX?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:47:03Z",
+    "lastSeen": "2026-12-11T13:57:08Z",
     "product": "ASUS ROG Strix B550-F Gaming - Placa Base ATX AMD AM4 | Socket AM4, DDR4, PCI 4.0, Intel 2.5GB LAN, 2xM.2, ASUS Optimem II, USB 3.2 Gen 2, Aura Sync RGB",
+    "image": null
+   },
+   {
+    "shop": "amazon.com",
+    "price": 191.31,
+    "currency": "USD",
+    "url": "https://www.amazon.com/dp/B089HFR9CX?tag=fraym-20",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:58:14Z",
+    "product": "ASUS ROG Strix B550-F Gaming Motherboard Gaming ATX, AMD B550, Socket AM4, DDR4, PCI 4.0, Intel 2.5GB LAN, 2xM.2, ASUS Optimem II, USB 3.2 Gen 2, Aura Sync RGB, Black : Electronics",
     "image": null
    }
   ],
   "image": "images/mobos-asus-rog-strix-b550-f.jpg",
-  "lastUpdated": "2026-12-10T22:47:03Z"
+  "lastUpdated": "2026-12-11T13:58:14Z"
  },
  {
   "id": "asus-tuf-b650-plus",
   "name": "ASUS TUF Gaming B650-Plus WiFi",
-  "priceMin": 116.85,
+  "priceMin": 120.36,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 184.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202210070067.html",
-    "inStock": true,
-    "lastSeen": "2026-12-10T21:54:07Z",
-    "product": "Asus TUF GAMING B650-PLUS WIFI",
-    "image": "https://media.materiel.net/r250/products/MN0005986140.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 184.95,
@@ -1564,54 +1544,44 @@
     "image": null
    },
    {
+    "shop": "materiel.net",
+    "price": 184.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202210070067.html",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:18:48Z",
+    "product": "Asus TUF GAMING B650-PLUS WIFI",
+    "image": "https://media.materiel.net/r250/products/MN0005986140.jpg"
+   },
+   {
     "shop": "amazon.es",
-    "price": 144.95,
+    "price": 134.67,
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0BHJKR3BV?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:42:21Z",
+    "lastSeen": "2026-12-11T13:54:55Z",
     "product": "ASUS TUF GAMING B650-PLUS WIFI - Placa base AMD AM5 ATX | VRM de 14 fases, PCIe 5.0 M.2, DDR5, WiFi 6, 2.5 Gb Ethernet, USB4, Aura Sync",
     "image": null
    },
    {
     "shop": "amazon.com",
-    "price": 126.2,
+    "price": 129.99,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0BHJKR3BV?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:47:19Z",
+    "lastSeen": "2026-12-11T13:58:38Z",
     "product": "ASUS TUF Gaming B650-PLUS WiFi Motherboard Socket AMD AM5 (Ryzen 7000, ATX, PCIe 5.0, DDR5 Memory, 14 Power Stage, USB 3.1 Gen 2 x 2 Type-C, WiFi6, Aura Sync) : Electronics",
     "image": null
    }
   ],
   "image": "images/mobos-asus-tuf-b650-plus.jpg",
-  "lastUpdated": "2026-12-10T22:47:19Z"
+  "lastUpdated": "2026-12-11T13:58:38Z"
  },
  {
   "id": "asus-rog-strix-b650e-f",
   "name": "ASUS ROG Strix B650E-F Gaming WiFi",
   "priceMin": 212.81,
   "prices": [
-   {
-    "shop": "amazon.de",
-    "price": 212.81,
-    "currency": "EUR",
-    "url": "https://www.amazon.de/dp/B0BHHTJZM9?tag=fraym03-21",
-    "inStock": true,
-    "lastSeen": "2026-12-09T09:54:09Z",
-    "product": "ASUS ROG Strix B650E-F Gaming WiFi Mainboard Sockel AMD AM5 | Ryzen 7000, ATX, DDR5 Speicher, 12+2 Power Stages, USB 3.2 Gen 2x2 Typ-C, PCIe 5.0, Q-Release, WiFi 6E, Aura Sync",
-    "image": null
-   },
-   {
-    "shop": "amazon.it",
-    "price": 221.23,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B0BHHTJZM9?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-12-10T02:43:49Z",
-    "product": "ASUS ROG STRIX B650E-F GAMING WIFI, Scheda Madre AMD ATX, Slot DDR5, Nera | AM5, Ryzen 9000/8000/7000, AMD B650, DDR5, PCI 5.0, WiFi 6E (802.11ax), 2.5Gb Lan, 3xM.2, 4xSATA 6GB/s, Aura Sync RGB",
-    "image": null
-   },
    {
     "shop": "morele.net",
     "price": 1281.0,
@@ -1621,10 +1591,30 @@
     "lastSeen": "2026-12-10T21:54:07Z",
     "product": "Płyta główna Asus ROG STRIX B650E-F GAMING WIFI",
     "image": "https://images.morele.net/i256/11947328_1_i256.jpg"
+   },
+   {
+    "shop": "amazon.de",
+    "price": 212.81,
+    "currency": "EUR",
+    "url": "https://www.amazon.de/dp/B0BHHTJZM9?tag=fraym03-21",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:45:20Z",
+    "product": "ASUS ROG Strix B650E-F Gaming WiFi Mainboard Sockel AMD AM5 | Ryzen 7000, ATX, DDR5 Speicher, 12+2 Power Stages, USB 3.2 Gen 2x2 Typ-C, PCIe 5.0, Q-Release, WiFi 6E, Aura Sync",
+    "image": null
+   },
+   {
+    "shop": "amazon.it",
+    "price": 221.23,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B0BHHTJZM9?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:47:01Z",
+    "product": "ASUS ROG STRIX B650E-F GAMING WIFI, Scheda Madre AMD ATX, Slot DDR5, Nera | AM5, Ryzen 9000/8000/7000, AMD B650, DDR5, PCI 5.0, WiFi 6E (802.11ax), 2.5Gb Lan, 3xM.2, 4xSATA 6GB/s, Aura Sync RGB",
+    "image": null
    }
   ],
   "image": "images/mobos-asus-rog-strix-b650e-f.jpg",
-  "lastUpdated": "2026-12-10T21:54:07Z"
+  "lastUpdated": "2026-12-11T13:47:01Z"
  },
  {
   "id": "msi-mpg-b650-edge",
@@ -1650,26 +1640,6 @@
   "name": "ASUS Prime X870-P WiFi",
   "priceMin": 159.58,
   "prices": [
-   {
-    "shop": "amazon.it",
-    "price": 211.47,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B0DGQ6RGD6?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-12-10T02:41:44Z",
-    "product": "ASUS PRIME X870-P WIFI, Scheda Madre AMD ATX, Slot DDR5, Nera | Socket AM5, PCIe 5.0 x16 per GPU Nuova Generazione, 4 slot M.2, WiFi 7, Q-Antenna, Slot PCIe Q-Release",
-    "image": null
-   },
-   {
-    "shop": "materiel.net",
-    "price": 259.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202409020091.html",
-    "inStock": true,
-    "lastSeen": "2026-12-10T21:54:07Z",
-    "product": "Asus PRIME X870-P WIFI",
-    "image": "https://media.materiel.net/r250/products/MN0006167977.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 279.95,
@@ -1721,12 +1691,32 @@
     "image": "https://images.morele.net/i256/15830233_11_i256.jpg"
    },
    {
+    "shop": "materiel.net",
+    "price": 259.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202409020091.html",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:18:48Z",
+    "product": "Asus PRIME X870-P WIFI",
+    "image": "https://media.materiel.net/r250/products/MN0006167977.jpg"
+   },
+   {
+    "shop": "amazon.it",
+    "price": 211.47,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B0DGQ6RGD6?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:45:33Z",
+    "product": "ASUS PRIME X870-P WIFI, Scheda Madre AMD ATX, Slot DDR5, Nera | Socket AM5, PCIe 5.0 x16 per GPU Nuova Generazione, 4 slot M.2, WiFi 7, Q-Antenna, Slot PCIe Q-Release",
+    "image": null
+   },
+   {
     "shop": "amazon.de",
     "price": 159.58,
     "currency": "EUR",
     "url": "https://www.amazon.de/dp/B0DGQ6RGD6?tag=fraym03-21",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:33:13Z",
+    "lastSeen": "2026-12-11T13:49:18Z",
     "product": "ASUS Prime X870-P WiFi Mainboard Sockel AM5 | AMD, ATX, PCIe 5.0, DDR5, 14+2+1 Power Stages, 4X M.2, WiFi 7, 2,5Gb Ethernet, USB-C 40Gbps",
     "image": null
    },
@@ -1736,7 +1726,7 @@
     "currency": "EUR",
     "url": "https://www.amazon.fr/dp/B0DGQ6RGD6?tag=fraym-21",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:36:01Z",
+    "lastSeen": "2026-12-11T13:52:56Z",
     "product": "ASUS Prime X870-P WiFi – Carte mère Gaming AMD Ryzen AM5 X870 ATX (DDR5, 14+2+1 (80A) DrMOS, PCIe 5.0, 4 x M.2, USB4, HDMI, WiFi 7, Aura Sync RGB)",
     "image": null
    },
@@ -1746,39 +1736,19 @@
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0DGQ6RGD6?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:39:23Z",
+    "lastSeen": "2026-12-11T13:53:38Z",
     "product": "Asus Placa Base Prime x870-p WiFi ATX am5 | Socket AM5, PCIe 5.0 x16 para GPU Nueva Generación, 4 ranuras M.2, WiFi 7, Q-Antenna, Ranura PCIe Q-Release",
     "image": null
    }
   ],
   "image": "images/mobos-asus-prime-x870-p.jpg",
-  "lastUpdated": "2026-12-10T22:39:23Z"
+  "lastUpdated": "2026-12-11T13:53:38Z"
  },
  {
   "id": "msi-mag-x870-tomahawk",
   "name": "MSI MAG X870 Tomahawk WiFi",
   "priceMin": 249.27,
   "prices": [
-   {
-    "shop": "amazon.co.uk",
-    "price": 291.73,
-    "currency": "GBP",
-    "url": "https://www.amazon.co.uk/dp/B0DG3HK897?tag=fraym0a-21",
-    "inStock": true,
-    "lastSeen": "2026-12-10T02:43:04Z",
-    "product": "MSI MAG X870 Tomahawk Gaming WiFi Motherboard AMD Ryzen 9000/8000/7000 Series Processors, AM5, DDR5, PCIe 5.0, M.2 Gen5, SATA 6Gb/s, USB 40Gbps, HDMI/DP, Wi-Fi 7, Bluetooth 5.4, 5Gbps LAN,",
-    "image": null
-   },
-   {
-    "shop": "amazon.es",
-    "price": 313.94,
-    "currency": "EUR",
-    "url": "https://www.amazon.es/dp/B0DG3HK897?tag=fraym08-21",
-    "inStock": true,
-    "lastSeen": "2026-12-10T02:46:24Z",
-    "product": "MSI mag X870 Tomahawk - Placa Base WiFi para Juegos (procesadores AMD Ryzen Serie 9000/8000/7000, AM5, DDR5, PCIe 5.0, M.2 Gen5, SATA 6Gb/s, USB 40Gbps, HDMI/DP, Wi-Fi 7, Bluetooth 5.4, 5Gbps LAN,",
-    "image": null
-   },
    {
     "shop": "morele.net",
     "price": 1071.84,
@@ -1860,81 +1830,41 @@
     "image": "https://images.morele.net/i256/15608707_5_i256.jpg"
    },
    {
+    "shop": "amazon.es",
+    "price": 313.94,
+    "currency": "EUR",
+    "url": "https://www.amazon.es/dp/B0DG3HK897?tag=fraym08-21",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:47:56Z",
+    "product": "MSI mag X870 Tomahawk - Placa Base WiFi para Juegos (procesadores AMD Ryzen Serie 9000/8000/7000, AM5, DDR5, PCIe 5.0, M.2 Gen5, SATA 6Gb/s, USB 40Gbps, HDMI/DP, Wi-Fi 7, Bluetooth 5.4, 5Gbps LAN,",
+    "image": null
+   },
+   {
     "shop": "amazon.it",
     "price": 325.95,
     "currency": "EUR",
     "url": "https://www.amazon.it/dp/B0DG3HK897?tag=fraym06-21",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:35:05Z",
+    "lastSeen": "2026-12-11T13:51:03Z",
     "product": "MSI Mag X870 Tomahawk - Scheda madre WiFi da gioco, processori AMD Ryzen serie 9000/8000/7000, AM5, DDR5, PCIe 5.0, M.2 Gen5, SATA 6Gb/s, USB 40Gbps, HDMI/DP, Wi-Fi 7, Bluetooth 5.4, 5Gbps LAN,",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-10T22:35:05Z"
+  "lastUpdated": "2026-12-11T13:51:03Z"
  },
  {
   "id": "asrock-x870e-taichi",
   "name": "ASRock X870E Taichi",
-  "priceMin": 317.99,
+  "priceMin": 331.31,
   "prices": [
-   {
-    "shop": "morele.net",
-    "price": 1367.37,
-    "currency": "PLN",
-    "url": "https://www.morele.net/plyta-glowna-asrock-x870e-challenger-wifi-600011079/",
-    "inStock": true,
-    "lastSeen": "2026-12-08T23:02:22Z",
-    "product": "Płyta główna ASRock X870E CHALLENGER WIFI",
-    "image": "https://images.morele.net/i256/600011079_0_i256.jpg"
-   },
-   {
-    "shop": "morele.net",
-    "price": 1429.31,
-    "currency": "PLN",
-    "url": "https://www.morele.net/plyta-glowna-asrock-x870e-challenger-wifi-white-600011077/",
-    "inStock": true,
-    "lastSeen": "2026-12-08T23:02:22Z",
-    "product": "Płyta główna ASRock X870E CHALLENGER WIFI WHITE",
-    "image": "https://images.morele.net/i256/600011077_0_i256.jpg"
-   },
-   {
-    "shop": "morele.net",
-    "price": 1499.99,
-    "currency": "PLN",
-    "url": "https://www.morele.net/plyta-glowna-asrock-x870e-nova-wifi-14167137/",
-    "inStock": true,
-    "lastSeen": "2026-12-08T23:02:22Z",
-    "product": "Płyta główna ASRock X870E NOVA WIFI",
-    "image": "https://images.morele.net/i256/14167137_0_i256.jpg"
-   },
-   {
-    "shop": "morele.net",
-    "price": 1685.46,
-    "currency": "PLN",
-    "url": "https://www.morele.net/plyta-glowna-asrock-x870e-taichi-lite-14167135/",
-    "inStock": true,
-    "lastSeen": "2026-12-08T23:02:22Z",
-    "product": "Płyta główna ASRock X870E TAICHI LITE",
-    "image": "https://images.morele.net/i256/14167135_1_i256.jpg"
-   },
-   {
-    "shop": "morele.net",
-    "price": 2099.0,
-    "currency": "PLN",
-    "url": "https://www.morele.net/plyta-glowna-asrock-x870e-taichi-ocf-15724934/",
-    "inStock": true,
-    "lastSeen": "2026-12-08T23:02:22Z",
-    "product": "Płyta główna ASRock X870E TAICHI OCF",
-    "image": "https://images.morele.net/i256/15724934_3_i256.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 499.95,
     "currency": "EUR",
     "url": "https://www.ldlc.com/fiche/PB00649642.html",
     "inStock": true,
-    "lastSeen": "2026-12-09T09:08:41Z",
+    "lastSeen": "2026-12-11T13:18:48Z",
     "product": "ASRock X870E Taichi",
     "image": "https://media.ldlc.com/r150/ld/products/00/06/17/82/LD0006178277.jpg"
    },
@@ -1944,7 +1874,7 @@
     "currency": "EUR",
     "url": "https://www.ldlc.com/fiche/PB00649645.html",
     "inStock": true,
-    "lastSeen": "2026-12-09T09:08:41Z",
+    "lastSeen": "2026-12-11T13:18:48Z",
     "product": "ASRock X870E Taichi Lite",
     "image": "https://media.ldlc.com/r150/ld/products/00/06/17/82/LD0006178299.jpg"
    },
@@ -1954,9 +1884,69 @@
     "currency": "EUR",
     "url": "https://www.ldlc.com/fiche/PB00759506.html",
     "inStock": true,
-    "lastSeen": "2026-12-09T09:08:41Z",
+    "lastSeen": "2026-12-11T13:18:48Z",
     "product": "ASRock X870E Taichi OCF",
     "image": "https://media.ldlc.com/r150/ld/products/00/06/38/69/LD0006386988.jpg"
+   },
+   {
+    "shop": "morele.net",
+    "price": 1424.64,
+    "currency": "PLN",
+    "url": "https://www.morele.net/plyta-glowna-asrock-x870e-challenger-wifi-white-600011077/",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:18:48Z",
+    "product": "Płyta główna ASRock X870E CHALLENGER WIFI WHITE",
+    "image": "https://images.morele.net/i256/600011077_0_i256.jpg"
+   },
+   {
+    "shop": "morele.net",
+    "price": 1458.0,
+    "currency": "PLN",
+    "url": "https://www.morele.net/plyta-glowna-asrock-x870e-challenger-wifi-600011079/",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:18:48Z",
+    "product": "Płyta główna ASRock X870E CHALLENGER WIFI",
+    "image": "https://images.morele.net/i256/600011079_0_i256.jpg"
+   },
+   {
+    "shop": "morele.net",
+    "price": 1525.07,
+    "currency": "PLN",
+    "url": "https://www.morele.net/plyta-glowna-asrock-x870e-nova-wifi-14167137/",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:18:48Z",
+    "product": "Płyta główna ASRock X870E NOVA WIFI",
+    "image": "https://images.morele.net/i256/14167137_0_i256.jpg"
+   },
+   {
+    "shop": "morele.net",
+    "price": 1778.65,
+    "currency": "PLN",
+    "url": "https://www.morele.net/plyta-glowna-asrock-x870e-taichi-lite-14167135/",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:18:48Z",
+    "product": "Płyta główna ASRock X870E TAICHI LITE",
+    "image": "https://images.morele.net/i256/14167135_1_i256.jpg"
+   },
+   {
+    "shop": "morele.net",
+    "price": 1999.0,
+    "currency": "PLN",
+    "url": "https://www.morele.net/plyta-glowna-asrock-x870e-taichi-ocf-15724934/",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:18:48Z",
+    "product": "Płyta główna ASRock X870E TAICHI OCF",
+    "image": "https://images.morele.net/i256/15724934_3_i256.jpg"
+   },
+   {
+    "shop": "morele.net",
+    "price": 2189.66,
+    "currency": "PLN",
+    "url": "https://www.morele.net/plyta-glowna-asrock-x870e-taichi-14167134/",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:18:48Z",
+    "product": "Płyta główna ASRock X870E TAICHI",
+    "image": "https://images.morele.net/i256/14167134_0_i256.jpg"
    },
    {
     "shop": "materiel.net",
@@ -1964,7 +1954,7 @@
     "currency": "EUR",
     "url": "https://www.materiel.net/produit/202410100051.html",
     "inStock": true,
-    "lastSeen": "2026-12-10T21:54:07Z",
+    "lastSeen": "2026-12-11T13:18:48Z",
     "product": "ASRock X870E Taichi",
     "image": "https://media.materiel.net/r250/products/MN0006199882.jpg"
    },
@@ -1974,7 +1964,7 @@
     "currency": "EUR",
     "url": "https://www.materiel.net/produit/202410100052.html",
     "inStock": true,
-    "lastSeen": "2026-12-10T21:54:07Z",
+    "lastSeen": "2026-12-11T13:18:48Z",
     "product": "ASRock X870E Taichi Lite",
     "image": "https://media.materiel.net/r250/products/MN0006199861.jpg"
    },
@@ -1984,119 +1974,19 @@
     "currency": "EUR",
     "url": "https://www.materiel.net/produit/202610010106.html",
     "inStock": true,
-    "lastSeen": "2026-12-10T21:54:07Z",
+    "lastSeen": "2026-12-11T13:18:48Z",
     "product": "ASRock X870E Taichi OCF",
     "image": "https://media.materiel.net/r250/products/MN0006388991.jpg"
    }
   ],
   "image": "images/mobos-asrock-x870e-taichi.jpg",
-  "lastUpdated": "2026-12-10T21:54:07Z"
+  "lastUpdated": "2026-12-11T13:18:48Z"
  },
  {
   "id": "gigabyte-a620m-gaming",
   "name": "Gigabyte A620M Gaming X",
   "priceMin": 73.73,
   "prices": [
-   {
-    "shop": "morele.net",
-    "price": 346.71,
-    "currency": "PLN",
-    "url": "https://www.morele.net/plyta-glowna-gigabyte-a620m-h-13075011/",
-    "inStock": true,
-    "lastSeen": "2026-12-08T23:02:22Z",
-    "product": "Płyta główna Gigabyte A620M H",
-    "image": "https://images.morele.net/i256/13075011_0_i256.jpg"
-   },
-   {
-    "shop": "morele.net",
-    "price": 398.54,
-    "currency": "PLN",
-    "url": "https://www.morele.net/plyta-glowna-gigabyte-a620m-gaming-x-12908412/",
-    "inStock": true,
-    "lastSeen": "2026-12-08T23:02:22Z",
-    "product": "Płyta główna Gigabyte A620M GAMING X",
-    "image": "https://images.morele.net/i256/12908412_7_i256.jpg"
-   },
-   {
-    "shop": "morele.net",
-    "price": 408.24,
-    "currency": "PLN",
-    "url": "https://www.morele.net/plyta-glowna-gigabyte-a620m-s2h-13063700/",
-    "inStock": true,
-    "lastSeen": "2026-12-08T23:02:22Z",
-    "product": "Płyta główna Gigabyte A620M S2H",
-    "image": "https://images.morele.net/i256/13063700_0_i256.jpg"
-   },
-   {
-    "shop": "morele.net",
-    "price": 442.0,
-    "currency": "PLN",
-    "url": "https://www.morele.net/plyta-glowna-gigabyte-a620m-ds3h-13063704/",
-    "inStock": true,
-    "lastSeen": "2026-12-08T23:02:22Z",
-    "product": "Płyta główna Gigabyte A620M DS3H",
-    "image": "https://images.morele.net/i256/13063704_0_i256.jpg"
-   },
-   {
-    "shop": "morele.net",
-    "price": 505.63,
-    "currency": "PLN",
-    "url": "https://www.morele.net/plyta-glowna-asus-a620m-f-gaming-wifi-15850428/",
-    "inStock": true,
-    "lastSeen": "2026-12-08T23:02:22Z",
-    "product": "Płyta główna Asus A620M-F GAMING WIFI",
-    "image": "https://images.morele.net/i256/15850428_6_i256.jpg"
-   },
-   {
-    "shop": "morele.net",
-    "price": 582.57,
-    "currency": "PLN",
-    "url": "https://www.morele.net/plyta-glowna-asus-tuf-gaming-a620m-plus-wifi-12887199/",
-    "inStock": true,
-    "lastSeen": "2026-12-08T23:02:22Z",
-    "product": "Płyta główna Asus TUF GAMING A620M-PLUS WIFI",
-    "image": "https://images.morele.net/i256/12887199_9_i256.jpg"
-   },
-   {
-    "shop": "morele.net",
-    "price": 611.74,
-    "currency": "PLN",
-    "url": "https://www.morele.net/plyta-glowna-asus-tuf-gaming-a620m-plus-12887198/",
-    "inStock": true,
-    "lastSeen": "2026-12-08T23:02:22Z",
-    "product": "Płyta główna Asus TUF GAMING A620M-PLUS",
-    "image": "https://images.morele.net/i256/12887198_7_i256.jpg"
-   },
-   {
-    "shop": "amazon.it",
-    "price": 77.86,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B0C1ZZ57ZW?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-12-10T22:36:41Z",
-    "product": "GIGABYTE A620M GAMING X Scheda Madre - Supporta CPU AMD Ryzen 8000, 8+2+1 Fasi VRM Digitale, fino a 8000MHz DDR5 (OC), 1xPCIe 4.0 M.2, GbE LAN, USB 3.2 Gen 2",
-    "image": null
-   },
-   {
-    "shop": "amazon.de",
-    "price": 73.73,
-    "currency": "EUR",
-    "url": "https://www.amazon.de/dp/B0C1ZZ57ZW?tag=fraym03-21",
-    "inStock": true,
-    "lastSeen": "2026-12-10T22:37:14Z",
-    "product": "GIGABYTE A620M Gaming X Motherboard - Unterstützt AMD Ryzen 8000 CPUs, 8+2+1 Phasen Digital VRM, bis zu 8000MHz DDR5 , 1xPCIe 4.0 M.2, GbE LAN, USB 3.2 Gen 2",
-    "image": null
-   },
-   {
-    "shop": "amazon.es",
-    "price": 78.43,
-    "currency": "EUR",
-    "url": "https://www.amazon.es/dp/B0C1ZZ57ZW?tag=fraym08-21",
-    "inStock": true,
-    "lastSeen": "2026-12-10T22:41:01Z",
-    "product": "GIGABYTE A620M Gaming X Placa Base - Soporta CPUs AMD Ryzen 8000, VRM Digital de 8+2+1 Fases, hasta 8000MHz DDR5 (OC), 1xPCIe 4.0 M.2, LAN GbE, USB 3.2 Gen 2",
-    "image": null
-   },
    {
     "shop": "amazon.co.uk",
     "price": 83.32,
@@ -2116,26 +2006,116 @@
     "lastSeen": "2026-12-10T22:45:00Z",
     "product": "GIGABYTE A620M Gaming X Carte Mère - Prend en Charge Les processeurs AMD Ryzen 8000, VRM numérique 8+2+1 Phases, jusqu'à 8000MHz DDR5 (OC), 1xPCIe 4.0 M.2, LAN GbE, USB 3.2 Gen 2",
     "image": null
+   },
+   {
+    "shop": "morele.net",
+    "price": 344.9,
+    "currency": "PLN",
+    "url": "https://www.morele.net/plyta-glowna-gigabyte-a620m-h-13075011/",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:18:48Z",
+    "product": "Płyta główna Gigabyte A620M H",
+    "image": "https://images.morele.net/i256/13075011_0_i256.jpg"
+   },
+   {
+    "shop": "morele.net",
+    "price": 398.54,
+    "currency": "PLN",
+    "url": "https://www.morele.net/plyta-glowna-gigabyte-a620m-gaming-x-12908412/",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:18:48Z",
+    "product": "Płyta główna Gigabyte A620M GAMING X",
+    "image": "https://images.morele.net/i256/12908412_7_i256.jpg"
+   },
+   {
+    "shop": "morele.net",
+    "price": 414.64,
+    "currency": "PLN",
+    "url": "https://www.morele.net/plyta-glowna-gigabyte-a620m-s2h-13063700/",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:18:48Z",
+    "product": "Płyta główna Gigabyte A620M S2H",
+    "image": "https://images.morele.net/i256/13063700_0_i256.jpg"
+   },
+   {
+    "shop": "morele.net",
+    "price": 442.0,
+    "currency": "PLN",
+    "url": "https://www.morele.net/plyta-glowna-gigabyte-a620m-ds3h-13063704/",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:18:48Z",
+    "product": "Płyta główna Gigabyte A620M DS3H",
+    "image": "https://images.morele.net/i256/13063704_0_i256.jpg"
+   },
+   {
+    "shop": "morele.net",
+    "price": 505.38,
+    "currency": "PLN",
+    "url": "https://www.morele.net/plyta-glowna-asus-a620m-f-gaming-wifi-15850428/",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:18:48Z",
+    "product": "Płyta główna Asus A620M-F GAMING WIFI",
+    "image": "https://images.morele.net/i256/15850428_6_i256.jpg"
+   },
+   {
+    "shop": "morele.net",
+    "price": 535.31,
+    "currency": "PLN",
+    "url": "https://www.morele.net/plyta-glowna-asus-tuf-gaming-a620m-plus-wifi-12887199/",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:18:48Z",
+    "product": "Płyta główna Asus TUF GAMING A620M-PLUS WIFI",
+    "image": "https://images.morele.net/i256/12887199_9_i256.jpg"
+   },
+   {
+    "shop": "morele.net",
+    "price": 546.03,
+    "currency": "PLN",
+    "url": "https://www.morele.net/plyta-glowna-asus-tuf-gaming-a620m-plus-12887198/",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:18:48Z",
+    "product": "Płyta główna Asus TUF GAMING A620M-PLUS",
+    "image": "https://images.morele.net/i256/12887198_7_i256.jpg"
+   },
+   {
+    "shop": "amazon.it",
+    "price": 77.86,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B0C1ZZ57ZW?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:52:19Z",
+    "product": "GIGABYTE A620M GAMING X Scheda Madre - Supporta CPU AMD Ryzen 8000, 8+2+1 Fasi VRM Digitale, fino a 8000MHz DDR5 (OC), 1xPCIe 4.0 M.2, GbE LAN, USB 3.2 Gen 2",
+    "image": null
+   },
+   {
+    "shop": "amazon.de",
+    "price": 73.73,
+    "currency": "EUR",
+    "url": "https://www.amazon.de/dp/B0C1ZZ57ZW?tag=fraym03-21",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:52:46Z",
+    "product": "GIGABYTE A620M Gaming X Motherboard - Unterstützt AMD Ryzen 8000 CPUs, 8+2+1 Phasen Digital VRM, bis zu 8000MHz DDR5 , 1xPCIe 4.0 M.2, GbE LAN, USB 3.2 Gen 2",
+    "image": null
+   },
+   {
+    "shop": "amazon.es",
+    "price": 78.43,
+    "currency": "EUR",
+    "url": "https://www.amazon.es/dp/B0C1ZZ57ZW?tag=fraym08-21",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:54:04Z",
+    "product": "GIGABYTE A620M Gaming X Placa Base - Soporta CPUs AMD Ryzen 8000, VRM Digital de 8+2+1 Fases, hasta 8000MHz DDR5 (OC), 1xPCIe 4.0 M.2, LAN GbE, USB 3.2 Gen 2",
+    "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-10T22:45:00Z"
+  "lastUpdated": "2026-12-11T13:54:04Z"
  },
  {
   "id": "asus-rog-strix-b650e-i",
   "name": "ASUS ROG Strix B650E-I Gaming WiFi",
   "priceMin": 191.66,
   "prices": [
-   {
-    "shop": "amazon.fr",
-    "price": 191.66,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B0BHHVC3BS?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-12-10T02:50:39Z",
-    "product": "ASUS ROG Strix B650E-I Gaming WiFi",
-    "image": null
-   },
    {
     "shop": "morele.net",
     "price": 1292.65,
@@ -2147,74 +2127,34 @@
     "image": "https://images.morele.net/i256/11947330_1_i256.jpg"
    },
    {
+    "shop": "amazon.fr",
+    "price": 191.66,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B0BHHVC3BS?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:49:44Z",
+    "product": "ASUS ROG Strix B650E-I Gaming WiFi",
+    "image": null
+   },
+   {
     "shop": "amazon.de",
     "price": 192.44,
     "currency": "EUR",
     "url": "https://www.amazon.de/dp/B0BHHVC3BS?tag=fraym03-21",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:37:20Z",
+    "lastSeen": "2026-12-11T13:52:51Z",
     "product": "ASUS ROG Strix B650E-I Gaming WiFi Mainboard Sockel AMD AM5 | Ryzen 7000, Mini-ITX, DDR5 Speicher, 10+2 Power Stages, USB 3.2 Gen 2 Typ-C, PCIe 5.0, Q-Release, WiFi 6E, Aura Sync",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-10T22:37:20Z"
+  "lastUpdated": "2026-12-11T13:52:51Z"
  },
  {
   "id": "asus-prime-b860-plus",
   "name": "ASUS Prime B860-Plus WiFi",
   "priceMin": 134.12,
   "prices": [
-   {
-    "shop": "ldlc.com",
-    "price": 229.95,
-    "currency": "EUR",
-    "url": "https://www.ldlc.com/fiche/PB00660755.html",
-    "inStock": true,
-    "lastSeen": "2026-12-09T09:08:41Z",
-    "product": "ASUS PRIME B860-PLUS WIFI",
-    "image": "https://media.ldlc.com/r1600/ld/products/00/06/20/18/LD0006201886.jpg"
-   },
-   {
-    "shop": "amazon.it",
-    "price": 157.94,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B0DPMQHPZM?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-12-10T02:43:00Z",
-    "product": "ASUS PRIME B860-PLUS WIFI, Scheda Madre Intel ATX, Slot DDR5, Nera | 8+1+1+1 Fasi di Alimentazione, PCIe 5.0, 2 Slot M.2, WiFi 6E, Ethernet Realtek 2.5 GB, DisplayPort, HDMI, USB-C 20 Gbps",
-    "image": null
-   },
-   {
-    "shop": "amazon.es",
-    "price": 142.11,
-    "currency": "EUR",
-    "url": "https://www.amazon.es/dp/B0DPMQHPZM?tag=fraym08-21",
-    "inStock": true,
-    "lastSeen": "2026-12-10T02:47:28Z",
-    "product": "ASUS Prime B860-PLUS WiFi - Placa Base Intel ATX | 8+1+1+1 80A DrMOS, DDR5, PCIe 5.0, 2x ranuras M.2, Realtek 2.5Gb Ethernet, Wi-Fi 6E, DisplayPort, HDMI, USB Tipo-C 20Gbps",
-    "image": null
-   },
-   {
-    "shop": "amazon.fr",
-    "price": 134.12,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B0DPMQHPZM?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-12-10T02:48:08Z",
-    "product": "ASUS Prime B860-PLUS WiFi, Carte mère Intel ATX, 8+1+1+1 80A étapes d'alimentation DrMOS, DDR5, PCIe 5.0, 2 emplacements M.2, Realtek 2,5 Go Ethernet, Wi-FI 6E, DisplayPort, HDMI, USB Type-C 20 Gbps",
-    "image": null
-   },
-   {
-    "shop": "materiel.net",
-    "price": 229.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202411280227.html",
-    "inStock": true,
-    "lastSeen": "2026-12-10T21:54:07Z",
-    "product": "Asus PRIME B860-PLUS WIFI",
-    "image": "https://media.materiel.net/r250/products/MN0006203000.jpg"
-   },
    {
     "shop": "morele.net",
     "price": 773.84,
@@ -2244,36 +2184,76 @@
     "lastSeen": "2026-12-10T21:54:07Z",
     "product": "Płyta główna Asus PRIME B860-PLUS-CSM",
     "image": "https://images.morele.net/i256/14456122_2_i256.jpg"
+   },
+   {
+    "shop": "ldlc.com",
+    "price": 229.95,
+    "currency": "EUR",
+    "url": "https://www.ldlc.com/fiche/PB00660755.html",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:18:48Z",
+    "product": "ASUS PRIME B860-PLUS WIFI",
+    "image": "https://media.ldlc.com/r1600/ld/products/00/06/20/18/LD0006201886.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 229.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202411280227.html",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:18:48Z",
+    "product": "Asus PRIME B860-PLUS WIFI",
+    "image": "https://media.materiel.net/r250/products/MN0006203000.jpg"
+   },
+   {
+    "shop": "amazon.it",
+    "price": 157.94,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B0DPMQHPZM?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:46:28Z",
+    "product": "ASUS PRIME B860-PLUS WIFI, Scheda Madre Intel ATX, Slot DDR5, Nera | 8+1+1+1 Fasi di Alimentazione, PCIe 5.0, 2 Slot M.2, WiFi 6E, Ethernet Realtek 2.5 GB, DisplayPort, HDMI, USB-C 20 Gbps",
+    "image": null
+   },
+   {
+    "shop": "amazon.es",
+    "price": 142.11,
+    "currency": "EUR",
+    "url": "https://www.amazon.es/dp/B0DPMQHPZM?tag=fraym08-21",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:48:20Z",
+    "product": "ASUS Prime B860-PLUS WiFi - Placa Base Intel ATX | 8+1+1+1 80A DrMOS, DDR5, PCIe 5.0, 2x ranuras M.2, Realtek 2.5Gb Ethernet, Wi-Fi 6E, DisplayPort, HDMI, USB Tipo-C 20Gbps",
+    "image": null
+   },
+   {
+    "shop": "amazon.fr",
+    "price": 134.12,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B0DPMQHPZM?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:48:41Z",
+    "product": "ASUS Prime B860-PLUS WiFi, Carte mère Intel ATX, 8+1+1+1 80A étapes d'alimentation DrMOS, DDR5, PCIe 5.0, 2 emplacements M.2, Realtek 2,5 Go Ethernet, Wi-FI 6E, DisplayPort, HDMI, USB Type-C 20 Gbps",
+    "image": null
+   },
+   {
+    "shop": "amazon.de",
+    "price": 173.78,
+    "currency": "EUR",
+    "url": "https://www.amazon.de/dp/B0DPMQHPZM?tag=fraym03-21",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:51:39Z",
+    "product": "ASUS Prime B860-PLUS WiFi Gaming Mainboard Sockel Intel LGA 1851 | Intel B860, ATX, DDR5 Speicher, PCIe 5.0, 1x PCIe 4.0 M.2, WiFi 6E, Aura Sync",
+    "image": null
    }
   ],
   "image": "images/mobos-asus-prime-b860-plus.jpg",
-  "lastUpdated": "2026-12-10T21:54:07Z"
+  "lastUpdated": "2026-12-11T13:51:39Z"
  },
  {
   "id": "asus-rog-strix-z890-a",
   "name": "ASUS ROG Strix Z890-A Gaming WiFi",
   "priceMin": 214.3,
   "prices": [
-   {
-    "shop": "amazon.it",
-    "price": 228.69,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B0DJDF92JW?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-12-10T02:43:56Z",
-    "product": "ASUS ROG STRIX Z890-A GAMING WIFI, Scheda Madre Intel ATX, Slot DDR5 Bianca | 16+1+2+2 Fasi di Alimentazione, PCIe 5.0, GPU di Nuova Generazione, 5 Slot M.2, WiFi 7, AI Overclocking, AI Networking II",
-    "image": null
-   },
-   {
-    "shop": "amazon.es",
-    "price": 214.3,
-    "currency": "EUR",
-    "url": "https://www.amazon.es/dp/B0DJDF92JW?tag=fraym08-21",
-    "inStock": true,
-    "lastSeen": "2026-12-10T02:54:27Z",
-    "product": "ASUS ROG Strix Z890-A Gaming WiFi - Placa Base ATX, 16+1+2+2 etapas de Potencia, DDR5, PCIe 5.0 Compatible con GPU de última generación, Cinco Ranuras M.2, WiFi 7, AI Overclocking, AI Networking II",
-    "image": null
-   },
    {
     "shop": "morele.net",
     "price": 1415.37,
@@ -2295,18 +2275,38 @@
     "image": null
    },
    {
+    "shop": "amazon.it",
+    "price": 228.69,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B0DJDF92JW?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:47:07Z",
+    "product": "ASUS ROG STRIX Z890-A GAMING WIFI, Scheda Madre Intel ATX, Slot DDR5 Bianca | 16+1+2+2 Fasi di Alimentazione, PCIe 5.0, GPU di Nuova Generazione, 5 Slot M.2, WiFi 7, AI Overclocking, AI Networking II",
+    "image": null
+   },
+   {
+    "shop": "amazon.es",
+    "price": 214.3,
+    "currency": "EUR",
+    "url": "https://www.amazon.es/dp/B0DJDF92JW?tag=fraym08-21",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:50:17Z",
+    "product": "ASUS ROG Strix Z890-A Gaming WiFi - Placa Base ATX, 16+1+2+2 etapas de Potencia, DDR5, PCIe 5.0 Compatible con GPU de última generación, Cinco Ranuras M.2, WiFi 7, AI Overclocking, AI Networking II",
+    "image": null
+   },
+   {
     "shop": "amazon.com",
     "price": 359.46,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0DJDF92JW?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:49:23Z",
+    "lastSeen": "2026-12-11T14:00:17Z",
     "product": "ASUS Intel ROG Strix Z890-A Gaming WiFi ATX Motherboard, 16+1+2+2 Power Stage, DDR5 Slots, PCIe 5.0 w/Full Support for Next Generation GPUs, Five M.2 Slots, WiFi 7, AI Overclocking, AI : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-10T22:49:23Z"
+  "lastUpdated": "2026-12-11T14:00:17Z"
  },
  {
   "id": "asrock-z890-taichi-ocf",
@@ -2339,13 +2339,13 @@
     "currency": "EUR",
     "url": "https://www.amazon.de/dp/B0DJRPLRJB?tag=fraym03-21",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:42:11Z",
+    "lastSeen": "2026-12-11T13:55:23Z",
     "product": "ASRock Z890 Taichi OCF 90-MXBPM0-A0UAYZ",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-10T22:42:11Z"
+  "lastUpdated": "2026-12-11T13:55:23Z"
  },
  {
   "id": "asus-tuf-x570-plus",
@@ -2358,13 +2358,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B07SXFK1TP?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:43:48Z",
+    "lastSeen": "2026-12-11T13:55:39Z",
     "product": "ASUS AM4 TUF Gaming X570-Plus AM4 Zen 3 Ryzen 5000 & 3rd Gen Ryzen ATX Motherboard with PCIe 4.0, Dual M.2, 12+2 with Dr. MOS Power Stage, HDMI : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-10T22:43:48Z"
+  "lastUpdated": "2026-12-11T13:55:39Z"
  },
  {
   "id": "b650-pg-itx",
@@ -2387,29 +2387,19 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0BK5515B9?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:44:05Z",
+    "lastSeen": "2026-12-11T13:55:53Z",
     "product": "ASRock B650E PG-ITX WiFi AMD Ryzen 7000 Series CPU Compatible (Soket AM5) B650 Mini-ITX Motherboard : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-10T22:44:05Z"
+  "lastUpdated": "2026-12-11T13:55:53Z"
  },
  {
   "id": "b650-tomahawk",
   "name": "MSI B650 Tomahawk WiFi",
   "priceMin": 111.1,
   "prices": [
-   {
-    "shop": "amazon.fr",
-    "price": 244.89,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B0BDS873GF?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-12-10T02:41:27Z",
-    "product": "MSI MAG B650 Tomahawk WiFi Carte mère, ATX - pour Processeurs AMD Ryzen 7000, AM5 - VRM Duet Rail 14 Phases, SPS 80 A - DDR5 Memory Boost 6400+ MHz/OC, 2 x Slots PCIe 4.0 x16, 3 x Slots M.2 Gen4",
-    "image": null
-   },
    {
     "shop": "morele.net",
     "price": 489.0,
@@ -2436,13 +2426,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0BDS873GF?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:45:46Z",
+    "lastSeen": "2026-12-11T13:57:22Z",
     "product": "MSI MAG B650 Tomahawk WiFi AMD B650 Socket AM5 ATX : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-10T22:45:46Z"
+  "lastUpdated": "2026-12-11T13:57:22Z"
  },
  {
   "id": "b650m-mortar",
@@ -2461,7 +2451,7 @@
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-10T21:54:07Z"
+  "lastUpdated": "2026-12-11T13:46:57Z"
  },
  {
   "id": "b760m-itx",
@@ -2482,13 +2472,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0BFNVND8B?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:48:36Z",
+    "lastSeen": "2026-12-11T13:59:38Z",
     "product": "GIGABYTE X670E AORUS Master AMD AM5 ATX Motherboard 4X DDR5~128GB,3X PCIe x16, 4X M.2, 6X SATA 6, 8X USB 3.2, 2X USB-C, 2X USB 2.0 : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-10T22:48:36Z"
+  "lastUpdated": "2026-12-11T13:59:38Z"
  },
  {
   "id": "msi-pro-b860m-a",
@@ -2501,13 +2491,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0BSNBHCK1?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:45:11Z",
+    "lastSeen": "2026-12-11T13:56:50Z",
     "product": "MSI PRO B860M-A WIFI : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-10T22:45:11Z"
+  "lastUpdated": "2026-12-11T13:56:50Z"
  },
  {
   "id": "x670-strix",
@@ -2523,16 +2513,6 @@
   "priceMin": 1277.99,
   "prices": [
    {
-    "shop": "amazon.co.uk",
-    "price": 1099.07,
-    "currency": "GBP",
-    "url": "https://www.amazon.co.uk/dp/B0DGWTXD4L?tag=fraym0a-21",
-    "inStock": true,
-    "lastSeen": "2026-12-10T02:47:20Z",
-    "product": "ASUS ROG STRIX Z890-I GAMING WIFI Mini-ITX Motherboard",
-    "image": null
-   },
-   {
     "shop": "amazon.fr",
     "price": 1313.08,
     "currency": "EUR",
@@ -2541,10 +2521,20 @@
     "lastSeen": "2026-12-10T22:36:10Z",
     "product": "ASUS ROG Strix Z890-I WiFi pour jeux",
     "image": null
+   },
+   {
+    "shop": "amazon.co.uk",
+    "price": 1099.07,
+    "currency": "GBP",
+    "url": "https://www.amazon.co.uk/dp/B0DGWTXD4L?tag=fraym0a-21",
+    "inStock": true,
+    "lastSeen": "2026-12-11T13:48:11Z",
+    "product": "ASUS ROG STRIX Z890-I GAMING WIFI Mini-ITX Motherboard",
+    "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-10T22:36:10Z"
+  "lastUpdated": "2026-12-11T13:48:11Z"
  },
  {
   "id": "asrock-b760m-pro-rs",
@@ -2597,12 +2587,12 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B09J1S3K36?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-10T22:49:21Z",
+    "lastSeen": "2026-12-11T14:00:16Z",
     "product": "ASUS Prime Z690-P WiFi LGA1700(Intel 12th Gen) ATX Motherboard (PCIe 5.0,DDR5,14+1 Power Stages,3X M.2,WiFi 6,BT v5.2,2.5Gb LAN,Front Panel USB 3.2 Gen 1 Type-C,Thunderbolt 4 Support, Arua Sync) : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-10T22:49:21Z"
+  "lastUpdated": "2026-12-11T14:00:16Z"
  }
 ]

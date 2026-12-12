@@ -5,16 +5,6 @@
   "priceMin": 58.13,
   "prices": [
    {
-    "shop": "amazon.es",
-    "price": 61.9,
-    "currency": "EUR",
-    "url": "https://www.amazon.es/dp/B0D2MK6NML?tag=fraym08-21",
-    "inStock": true,
-    "lastSeen": "2026-12-10T02:51:57Z",
-    "product": "NZXT H5 Flow - Caja PC Semitorre ATX Compacta - Negro | Semitorre compacta con 2 ventiladores de 120mm, soporte de radiador frontal de 360mm y vidrio templado. Ideal primer montaje.",
-    "image": null
-   },
-   {
     "shop": "materiel.net",
     "price": 79.95,
     "currency": "EUR",
@@ -53,16 +43,6 @@
     "lastSeen": "2026-12-10T21:54:07Z",
     "product": "NZXT H5 Flow - Noir (2024)",
     "image": "https://media.materiel.net/r250/products/MN0006180533.jpg"
-   },
-   {
-    "shop": "amazon.co.uk",
-    "price": 49.99,
-    "currency": "GBP",
-    "url": "https://www.amazon.co.uk/dp/B0D2MK6NML?tag=fraym0a-21",
-    "inStock": true,
-    "lastSeen": "2026-12-10T22:40:10Z",
-    "product": "NZXT H5 Flow - Compact ATX Mid-Tower PC Case - Black | Compact mid-tower with 2 included 120mm fans, 360mm front radiator support, and tempered glass. A great first airflow build.",
-    "image": null
    },
    {
     "shop": "ldlc.com",
@@ -155,28 +135,48 @@
     "image": "https://images.morele.net/i256/12278970_13_i256.jpg"
    },
    {
+    "shop": "amazon.es",
+    "price": 61.9,
+    "currency": "EUR",
+    "url": "https://www.amazon.es/dp/B0D2MK6NML?tag=fraym08-21",
+    "inStock": true,
+    "lastSeen": "2026-12-12T09:48:27Z",
+    "product": "NZXT H5 Flow - Caja PC Semitorre ATX Compacta - Negro | Semitorre compacta con 2 ventiladores de 120mm, soporte de radiador frontal de 360mm y vidrio templado. Ideal primer montaje.",
+    "image": null
+   },
+   {
+    "shop": "amazon.co.uk",
+    "price": 49.99,
+    "currency": "GBP",
+    "url": "https://www.amazon.co.uk/dp/B0D2MK6NML?tag=fraym0a-21",
+    "inStock": true,
+    "lastSeen": "2026-12-12T09:50:54Z",
+    "product": "NZXT H5 Flow - Compact ATX Mid-Tower PC Case - Black | Compact mid-tower with 2 included 120mm fans, 360mm front radiator support, and tempered glass. A great first airflow build.",
+    "image": null
+   },
+   {
     "shop": "amazon.de",
     "price": 62.0,
     "currency": "EUR",
     "url": "https://www.amazon.de/dp/B0D2MK6NML?tag=fraym03-21",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:48:52Z",
+    "lastSeen": "2026-12-12T09:53:33Z",
     "product": "NZXT H5 Flow - Kompaktes Mid-Tower ATX PC-Gehäuse - Schwarz | Kompakter Midi-Tower mit 2 x 120mm Lüftern, 360mm Front-Radiator und gehärtetem Glas. Ideal für den ersten Airflow-Build.",
     "image": null
    },
    {
     "shop": "amazon.com",
-    "price": 84.99,
+    "price": 84.94,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0D2MK6NML?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:49:55Z",
+    "lastSeen": "2026-12-12T09:54:39Z",
     "product": "NZXT H5 Flow - Compact ATX Mid-Tower PC Case - Black | Compact mid-tower with 2 included 120mm fans, 360mm front radiator support, and tempered glass. A great first airflow build. : Electronics",
     "image": null
    }
   ],
   "image": "images/cases-nzxt-h5-flow.jpg",
-  "lastUpdated": "2026-12-11T13:49:55Z"
+  "lastUpdated": "2026-12-12T09:54:39Z"
  },
  {
   "id": "nzxt-h7-flow",
@@ -222,26 +222,6 @@
     "lastSeen": "2026-12-10T21:54:07Z",
     "product": "NZXT H7 Flow RGB (2024) - Noir",
     "image": "https://media.materiel.net/r250/products/MN0006148687_0006148697.jpg"
-   },
-   {
-    "shop": "amazon.it",
-    "price": 81.89,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B0CV4R1TWS?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-12-10T22:36:57Z",
-    "product": "NZXT H7 Flow - Case PC Mid-Tower ATX Airflow - Nero | Mid-tower ATX orientato al flusso d'aria. Ventole inferiori raffreddano la GPU, radiatore frontale 420mm, cavi ordinati.",
-    "image": null
-   },
-   {
-    "shop": "amazon.de",
-    "price": 71.34,
-    "currency": "EUR",
-    "url": "https://www.amazon.de/dp/B0CV4R1TWS?tag=fraym03-21",
-    "inStock": true,
-    "lastSeen": "2026-12-10T22:38:23Z",
-    "product": "NZXT H7 Flow - Mid-Tower ATX Airflow PC-Gehäuse - Schwarz | ATX-Midi-Tower mit Airflow-Fokus. Bodenlüfter für direkte GPU-Kühlung, 420mm Front-Radiator",
-    "image": null
    },
    {
     "shop": "ldlc.com",
@@ -322,10 +302,30 @@
     "lastSeen": "2026-12-11T13:18:48Z",
     "product": "Obudowa Nzxt H7 Flow czarna (CM-H72FB-01)",
     "image": "https://images.morele.net/i256/13342565_0_i256.jpg"
+   },
+   {
+    "shop": "amazon.it",
+    "price": 81.89,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B0CV4R1TWS?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-12-12T09:49:14Z",
+    "product": "NZXT H7 Flow - Case PC Mid-Tower ATX Airflow - Nero | Mid-tower ATX orientato al flusso d'aria. Ventole inferiori raffreddano la GPU, radiatore frontale 420mm, cavi ordinati.",
+    "image": null
+   },
+   {
+    "shop": "amazon.de",
+    "price": 71.34,
+    "currency": "EUR",
+    "url": "https://www.amazon.de/dp/B0CV4R1TWS?tag=fraym03-21",
+    "inStock": true,
+    "lastSeen": "2026-12-12T09:49:30Z",
+    "product": "NZXT H7 Flow - Mid-Tower ATX Airflow PC-Gehäuse - Schwarz | ATX-Midi-Tower mit Airflow-Fokus. Bodenlüfter für direkte GPU-Kühlung, 420mm Front-Radiator",
+    "image": null
    }
   ],
   "image": "images/cases-nzxt-h7-flow.jpg",
-  "lastUpdated": "2026-12-11T13:18:48Z"
+  "lastUpdated": "2026-12-12T09:49:30Z"
  },
  {
   "id": "nzxt-h9-flow",
@@ -438,7 +438,7 @@
     "currency": "EUR",
     "url": "https://www.amazon.fr/dp/B0DQPPKNSS?tag=fraym-21",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:47:49Z",
+    "lastSeen": "2026-12-12T09:52:37Z",
     "product": "NZXT H9 Flow - Boîtier PC Double Chambre ATX - Noir | Phare ATX double chambre, 4 ventilateurs inclus, support radiateur 420mm haut et avant, verre trempé enveloppant.",
     "image": null
    },
@@ -448,7 +448,7 @@
     "currency": "GBP",
     "url": "https://www.amazon.co.uk/dp/B0DQPPKNSS?tag=fraym0a-21",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:51:33Z",
+    "lastSeen": "2026-12-12T09:55:55Z",
     "product": "NZXT H9 Flow - Dual-Chamber ATX PC Case - Black | Dual-chamber ATX flagship with 4 included fans, 420mm top and front radiator support, and wraparound tempered glass.",
     "image": null
    },
@@ -458,7 +458,7 @@
     "currency": "EUR",
     "url": "https://www.amazon.de/dp/B0DQPPKNSS?tag=fraym03-21",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:54:05Z",
+    "lastSeen": "2026-12-12T09:57:53Z",
     "product": "NZXT H9 Flow - Dual-Kammer ATX PC-Gehäuse - Schwarz | Dual-Kammer-ATX-Flaggschiff mit 4 Lüftern, 420mm-Radiator oben und vorne und umlaufendem gehärtetem Glas.",
     "image": null
    },
@@ -468,7 +468,7 @@
     "currency": "EUR",
     "url": "https://www.amazon.it/dp/B0DQPPKNSS?tag=fraym06-21",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:54:30Z",
+    "lastSeen": "2026-12-12T09:58:11Z",
     "product": "NZXT H9 Flow - Case PC ATX a Doppia Camera - Nero | Flagship ATX a doppia camera con 4 ventole incluse, radiatore 420mm su top e fronte e vetro temperato avvolgente.",
     "image": null
    },
@@ -478,7 +478,7 @@
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0DQPPKNSS?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:54:52Z",
+    "lastSeen": "2026-12-12T09:58:18Z",
     "product": "NZXT H9 Flow - Caja PC ATX Doble Cámara - Negro | Insignia ATX de doble cámara con 4 ventiladores, soporte de radiador de 420mm arriba y frontal, y vidrio templado envolvente.",
     "image": null
    },
@@ -488,13 +488,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0DQPPKNSS?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:57:45Z",
+    "lastSeen": "2026-12-12T10:01:20Z",
     "product": "NZXT H9 Flow - Dual-Chamber ATX PC Case - Black | Dual-chamber ATX flagship with 4 included fans, 420mm top and front radiator support, and wraparound tempered glass. : Electronics",
     "image": null
    }
   ],
   "image": "images/cases-nzxt-h9-flow.jpg",
-  "lastUpdated": "2026-12-11T13:57:45Z"
+  "lastUpdated": "2026-12-12T10:01:20Z"
  },
  {
   "id": "fractal-north",
@@ -707,7 +707,7 @@
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B09V8HNWW9?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:48:22Z",
+    "lastSeen": "2026-12-12T09:53:08Z",
     "product": "Fractal Design North Charcoal Black Tempered Glass Dark - Frente de Madera de Nogal - Panel Lateral de Vidrio - Incluye Dos Ventiladores Aspect PWM de 140 mm - Puerto USB Tipo C",
     "image": null
    },
@@ -717,7 +717,7 @@
     "currency": "EUR",
     "url": "https://www.amazon.fr/dp/B09V8HNWW9?tag=fraym-21",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:51:05Z",
+    "lastSeen": "2026-12-12T09:55:31Z",
     "product": "Fractal Design North Charcoal Black Tempered Glass Dark - Façade en Bois de Noyer – Panneau latéral en Verre – Deux Ventilateurs Aspect PWM de 140 mm Inclus – USB Type-C",
     "image": null
    },
@@ -727,13 +727,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B09V8HNWW9?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-11T14:00:34Z",
+    "lastSeen": "2026-12-12T10:04:17Z",
     "product": "Fractal Design North Charcoal Black Tempered Glass Dark - Genuine Walnut Wood Front - Glass Side Panel - Two 140mm Aspect PWM Fans Included - Type C USB - ATX Airflow Mid Tower PC Gaming Case : Electronics",
     "image": null
    }
   ],
   "image": "images/cases-fractal-north.jpg",
-  "lastUpdated": "2026-12-11T14:00:34Z"
+  "lastUpdated": "2026-12-12T10:04:17Z"
  },
  {
   "id": "fractal-pop-air",
@@ -769,16 +769,6 @@
     "lastSeen": "2026-12-10T21:54:07Z",
     "product": "Fractal Design Pop Air RGB TG - Noir",
     "image": "https://media.materiel.net/r250/products/MN0005964006_0006268973.jpg"
-   },
-   {
-    "shop": "amazon.co.uk",
-    "price": 66.66,
-    "currency": "GBP",
-    "url": "https://www.amazon.co.uk/dp/B08SR7LPCD?tag=fraym0a-21",
-    "inStock": true,
-    "lastSeen": "2026-12-10T22:37:07Z",
-    "product": "Fractal Design Pop Air Black - Tempered Glass Clear Tint - Honeycomb Mesh Front – TG side panel - Three 120 mm Aspect 12 fans included – ATX High Airflow Mid Tower PC Gaming Case",
-    "image": null
    },
    {
     "shop": "ldlc.com",
@@ -881,12 +871,22 @@
     "image": "https://images.morele.net/i256/11005528_11_i256.jpg"
    },
    {
+    "shop": "amazon.co.uk",
+    "price": 66.66,
+    "currency": "GBP",
+    "url": "https://www.amazon.co.uk/dp/B08SR7LPCD?tag=fraym0a-21",
+    "inStock": true,
+    "lastSeen": "2026-12-12T09:49:27Z",
+    "product": "Fractal Design Pop Air Black - Tempered Glass Clear Tint - Honeycomb Mesh Front – TG side panel - Three 120 mm Aspect 12 fans included – ATX High Airflow Mid Tower PC Gaming Case",
+    "image": null
+   },
+   {
     "shop": "amazon.it",
     "price": 77.04,
     "currency": "EUR",
     "url": "https://www.amazon.it/dp/B08SR7LPCD?tag=fraym06-21",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:46:37Z",
+    "lastSeen": "2026-12-12T09:51:42Z",
     "product": "Fractal Design Pop Air Black - Tempered Glass Clear Tint - Honeycomb Mesh Front – TG side panel - Three 120 mm Aspect 12 fans included – ATX High Airflow Mid Tower PC Gaming Case",
     "image": null
    },
@@ -896,7 +896,7 @@
     "currency": "EUR",
     "url": "https://www.amazon.fr/dp/B08SR7LPCD?tag=fraym-21",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:48:29Z",
+    "lastSeen": "2026-12-12T09:53:11Z",
     "product": "Fractal Design Pop Air Black - Boîtier PC Gaming ATX Mid Tower, Façade Mesh Hexagonale, Verre Trempé, 3 Ventilateurs Aspect 12 Inclus, Haute Ventilation",
     "image": null
    },
@@ -906,23 +906,33 @@
     "currency": "EUR",
     "url": "https://www.amazon.de/dp/B08SR7LPCD?tag=fraym03-21",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:49:47Z",
+    "lastSeen": "2026-12-12T09:54:23Z",
     "product": "Fractal Design Pop Air Black - ATX PC Gehäuse mit Tempered Glass, Honeycomb-Mesh-Front, 3X 120 mm Lüfter, High Airflow Mid Tower Gaming Case",
     "image": null
    },
    {
     "shop": "amazon.es",
-    "price": 67.76,
+    "price": 76.82,
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B08SR7LPCD?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:56:51Z",
+    "lastSeen": "2026-12-12T10:00:19Z",
     "product": "Fractal Design Pop Air Negro, Vidrio Templado, Tinte Claro",
+    "image": null
+   },
+   {
+    "shop": "amazon.com",
+    "price": 89.99,
+    "currency": "USD",
+    "url": "https://www.amazon.com/dp/B08SR7LPCD?tag=fraym-20",
+    "inStock": true,
+    "lastSeen": "2026-12-12T10:03:47Z",
+    "product": "Fractal Design Pop Air Black Tempered Glass Clear Tint : Electronics",
     "image": null
    }
   ],
   "image": "images/cases-fractal-pop-air.jpg",
-  "lastUpdated": "2026-12-11T13:56:51Z"
+  "lastUpdated": "2026-12-12T10:03:47Z"
  },
  {
   "id": "fractal-meshify-2",
@@ -975,7 +985,7 @@
     "currency": "EUR",
     "url": "https://www.amazon.fr/dp/B0822Y6H34?tag=fraym-21",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:54:26Z",
+    "lastSeen": "2026-12-12T09:58:12Z",
     "product": "Fractal Design Meshify 2 Black ATX Flexible Mid Tower Computer Case",
     "image": null
    },
@@ -985,13 +995,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0822Y6H34?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:56:35Z",
+    "lastSeen": "2026-12-12T10:00:09Z",
     "product": "Fractal Design Meshify 2 Black ATX Flexible Mid Tower Computer Case : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-11T13:56:35Z"
+  "lastUpdated": "2026-12-12T10:00:09Z"
  },
  {
   "id": "fractal-torrent",
@@ -1054,13 +1064,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B08699NR75?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:59:08Z",
+    "lastSeen": "2026-12-12T10:02:46Z",
     "product": "Fractal Design Torrent RGB Black - Light Tint Tempered Glass Panels - Open Grille for Maximum air Intake - Two 180mm RGB PWM and Three 140mm RGB Fans Included - ATX Airflow Mid Tower PC Gaming Case : Electronics",
     "image": null
    }
   ],
   "image": "images/cases-fractal-torrent.jpg",
-  "lastUpdated": "2026-12-11T13:59:08Z"
+  "lastUpdated": "2026-12-12T10:02:46Z"
  },
  {
   "id": "fractal-ridge-itx",
@@ -1522,7 +1532,7 @@
    }
   ],
   "image": "images/cases-lian-li-lancool-216.jpg",
-  "lastUpdated": "2026-12-11T13:58:34Z"
+  "lastUpdated": "2026-12-12T10:02:09Z"
  },
  {
   "id": "lian-li-lancool-iii",
@@ -1633,13 +1643,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B09HCHC9WH?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:53:16Z",
+    "lastSeen": "2026-12-12T09:57:24Z",
     "product": "Cooler Master HAF 500 PC Case: Mid-Tower, 2 x 200mm Pre-Installed ARGB Fans for High-Volume Airflow, Rotatable 120mm GPU Fan, Versatile Cooling Options, Tempered Glass Side Panel, Removeable Top : Electronics",
     "image": null
    }
   ],
   "image": "images/cases-cooler-master-haf-500.jpg",
-  "lastUpdated": "2026-12-11T13:53:16Z"
+  "lastUpdated": "2026-12-12T09:57:24Z"
  },
  {
   "id": "be-quiet-silent-base-802",
@@ -1712,13 +1722,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B08NW5741Z?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:58:32Z",
+    "lastSeen": "2026-12-12T10:02:07Z",
     "product": "be quiet! Silent Base 802 Black ATX Midi Tower PC Case, 3 Installed Fans | Computer Case with I/O-Panel, Fan Controller, USB 3.2 Gen. 2 Type C, up to 420mm Water Coolings, Extra Thick Insulation Mats : Electronics",
     "image": null
    }
   ],
   "image": "images/cases-be-quiet-silent-base-802.jpg",
-  "lastUpdated": "2026-12-11T13:58:32Z"
+  "lastUpdated": "2026-12-12T10:02:07Z"
  },
  {
   "id": "phanteks-evolv-x2",
@@ -1896,7 +1906,7 @@
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-11T13:56:47Z"
+  "lastUpdated": "2026-12-12T10:00:22Z"
  },
  {
   "id": "montech-sky-two",
@@ -2214,7 +2224,7 @@
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0C89G9QDK?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:54:43Z",
+    "lastSeen": "2026-12-12T09:58:07Z",
     "product": "NZXT H6 Flow - Caja PC ATX Compacta Doble Cámara - Blanco | Caja ATX de doble cámara con vidrio panorámico y 3 ventiladores de 120mm. Optimizada para montajes limpios y frescos.",
     "image": null
    },
@@ -2224,13 +2234,13 @@
     "currency": "EUR",
     "url": "https://www.amazon.fr/dp/B0C89G9QDK?tag=fraym-21",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:54:57Z",
+    "lastSeen": "2026-12-12T09:58:35Z",
     "product": "NZXT H6 Flow - Boîtier PC Compact Double Chambre ATX - Blanc | Boîtier ATX compact double chambre, verre panoramique et 3 ventilateurs 120mm inclus. Optimisé flux d'air, builds propres.",
     "image": null
    }
   ],
   "image": "images/cases-nzxt-h6-flow.jpg",
-  "lastUpdated": "2026-12-11T13:54:57Z"
+  "lastUpdated": "2026-12-12T09:58:35Z"
  },
  {
   "id": "nzxt-h7-elite",
@@ -2456,16 +2466,6 @@
     "image": null
    },
    {
-    "shop": "amazon.it",
-    "price": 135.49,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B0CJCK95ZC?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-12-11T13:51:58Z",
-    "product": "Fractal Design North XL Charcoal Black Mesh- Tre ventole PWM Aspect da 140 mm incluse - USB di tipo C - Case EATX Full Tower con flusso d’aria per PC da gaming",
-    "image": null
-   },
-   {
     "shop": "amazon.es",
     "price": 149.58,
     "currency": "EUR",
@@ -2476,34 +2476,34 @@
     "image": null
    },
    {
+    "shop": "amazon.it",
+    "price": 135.49,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B0CJCK95ZC?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-12-12T09:56:15Z",
+    "product": "Fractal Design North XL Charcoal Black Mesh- Tre ventole PWM Aspect da 140 mm incluse - USB di tipo C - Case EATX Full Tower con flusso d’aria per PC da gaming",
+    "image": null
+   },
+   {
     "shop": "amazon.com",
     "price": 194.99,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0CJCK95ZC?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:59:05Z",
+    "lastSeen": "2026-12-12T10:02:42Z",
     "product": "Fractal Design North XL Charcoal Black : Electronics",
     "image": null
    }
   ],
   "image": "images/cases-fractal-north-xl.jpg",
-  "lastUpdated": "2026-12-11T13:59:05Z"
+  "lastUpdated": "2026-12-12T10:02:42Z"
  },
  {
   "id": "fractal-meshify-2-compact",
   "name": "Fractal Meshify 2 Compact",
   "priceMin": 123.98,
   "prices": [
-   {
-    "shop": "amazon.it",
-    "price": 141.74,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B08X7B7LQ2?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-12-10T22:43:37Z",
-    "product": "Fractal Design Meshify 2 Compact Black TG Light Tint Midi Tower Case Gaming Case",
-    "image": null
-   },
    {
     "shop": "morele.net",
     "price": 533.12,
@@ -2545,18 +2545,18 @@
     "image": "https://images.morele.net/i256/11813637_0_i256.jpg"
    },
    {
-    "shop": "amazon.com",
-    "price": 293.49,
-    "currency": "USD",
-    "url": "https://www.amazon.com/dp/B08X7B7LQ2?tag=fraym-20",
+    "shop": "amazon.it",
+    "price": 142.16,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B08X7B7LQ2?tag=fraym06-21",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:55:44Z",
-    "product": "Fractal Design Meshify 2 Compact Black ATX Flexible High-Airflow Light Tinted Tempered Glass Window Mid Tower Computer Case : Electronics",
+    "lastSeen": "2026-12-12T09:49:52Z",
+    "product": "Fractal Design Meshify 2 Compact Black TG Light Tint Midi Tower Case Gaming Case",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-11T13:55:44Z"
+  "lastUpdated": "2026-12-12T09:49:52Z"
  },
  {
   "id": "fractal-define-7",
@@ -2599,7 +2599,7 @@
     "currency": "EUR",
     "url": "https://www.amazon.fr/dp/B08146JLXK?tag=fraym-21",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:47:08Z",
+    "lastSeen": "2026-12-12T09:52:05Z",
     "product": "Fractal Design Define 7 Black Brushed Aluminum/Steel E-ATX Silent Modular Mid Tower Computer Case",
     "image": null
    },
@@ -2609,7 +2609,7 @@
     "currency": "EUR",
     "url": "https://www.amazon.it/dp/B08146JLXK?tag=fraym06-21",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:50:38Z",
+    "lastSeen": "2026-12-12T09:55:08Z",
     "product": "Fractal Design Define 7 Black Solid Brushed Aluminum/Steel E-ATX Silent Modular Mid Tower Computer Case : Fractal-Design",
     "image": null
    },
@@ -2619,13 +2619,13 @@
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B08146JLXK?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:55:30Z",
+    "lastSeen": "2026-12-12T09:58:58Z",
     "product": "Fractal Design Define 7 Caja de Computadora Mid Tower Silenciosa y Modular E-ATX de Aluminio/Acero Negro",
     "image": null
    }
   ],
   "image": "images/cases-fractal-define-7.jpg",
-  "lastUpdated": "2026-12-11T13:55:30Z"
+  "lastUpdated": "2026-12-12T09:58:58Z"
  },
  {
   "id": "fractal-pop-xl-air",
@@ -2698,13 +2698,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B08KTMWY5H?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:59:31Z",
+    "lastSeen": "2026-12-12T10:03:05Z",
     "product": "Fractal Design Pop XL Air RGB White Core Tempered Glass Clear Tint : Electronics",
     "image": null
    }
   ],
   "image": "images/cases-fractal-pop-xl-air.jpg",
-  "lastUpdated": "2026-12-11T13:59:31Z"
+  "lastUpdated": "2026-12-12T10:03:05Z"
  },
  {
   "id": "fractal-terra-itx",
@@ -3063,13 +3063,13 @@
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0FJ2Y9GK1?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:55:36Z",
+    "lastSeen": "2026-12-12T09:59:05Z",
     "product": "CORSAIR 3500X RS-R ARGB Caja de PC Semitorre con Panel de Cristal Panorámico – 3X RS120-R ARGB Incluidos, Puede Incluir hasta 10 Ventiladores de 120mm, Compatible con Placas Base Inversas – Blanco",
     "image": null
    }
   ],
   "image": "images/cases-corsair-3500x.jpg",
-  "lastUpdated": "2026-12-11T13:55:36Z"
+  "lastUpdated": "2026-12-12T09:59:05Z"
  },
  {
   "id": "corsair-2500x",
@@ -3152,13 +3152,13 @@
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0CQ5DH88N?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:50:04Z",
+    "lastSeen": "2026-12-12T09:54:43Z",
     "product": "CORSAIR 2500X Pequeña-Torre mATX Caja de PC de Doble Cámara - Cristal Templado Panorámico - Conexión Inversa Compatible con Placa Base - Sin Ventiladores Incluidos - Negro",
     "image": null
    }
   ],
   "image": "images/cases-corsair-2500x.jpg",
-  "lastUpdated": "2026-12-11T13:50:04Z"
+  "lastUpdated": "2026-12-12T09:54:43Z"
  },
  {
   "id": "be-quiet-shadow-base-800-fx",
@@ -3251,13 +3251,13 @@
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0C597FL85?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:54:03Z",
+    "lastSeen": "2026-12-12T09:57:40Z",
     "product": "be quiet! Shadow Base 800 FX White ATX Midi Tower Gaming Caja PC, ARGB | 4 Ventiladores ARGB preinstalados, Diseño Mesh de Alto Flujo de Aire, Hub PWM y ARGB Integrado, Panel I/O Moderno",
     "image": null
    }
   ],
   "image": "images/cases-be-quiet-shadow-base-800-fx.jpg",
-  "lastUpdated": "2026-12-11T13:54:03Z"
+  "lastUpdated": "2026-12-12T09:57:40Z"
  },
  {
   "id": "be-quiet-light-base-600-lx",
@@ -3310,13 +3310,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0D73R2CGN?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:57:08Z",
+    "lastSeen": "2026-12-12T10:00:41Z",
     "product": "be quiet! Light Base 600 LX Black PC Case, Fully Windowed Front and Side | Dual Chamber, ARGB LED Strip, Mid Tower, 4 Light Wings LX 120mm PWM Fans, Inverted and Horizontal Layout Customizable : Electronics",
     "image": null
    }
   ],
   "image": "images/cases-be-quiet-light-base-600-lx.jpg",
-  "lastUpdated": "2026-12-11T13:57:08Z"
+  "lastUpdated": "2026-12-12T10:00:41Z"
  },
  {
   "id": "montech-king-95",
@@ -3413,11 +3413,11 @@
    },
    {
     "shop": "amazon.it",
-    "price": 67.2,
+    "price": 67.1,
     "currency": "EUR",
     "url": "https://www.amazon.it/dp/B0B7F8C35R?tag=fraym06-21",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:47:34Z",
+    "lastSeen": "2026-12-12T09:52:28Z",
     "product": "ASUS PRIME AP201 CASE MESH, Case MicroATX Nero, Pannelli Laterali Mesh | 33 Litri, Montaggio Tool-Free e Mesh quasi Filtrante, Supporto per Dissipatori fino a 360mm e Schede Grafiche fino a 338 mm",
     "image": null
    },
@@ -3427,7 +3427,7 @@
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0B7F8C35R?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:49:11Z",
+    "lastSeen": "2026-12-12T09:53:53Z",
     "product": "ASUS Prime AP201 - Caja para PC Micro-ATX - Negra",
     "image": null
    },
@@ -3437,7 +3437,7 @@
     "currency": "EUR",
     "url": "https://www.amazon.fr/dp/B0B7F8C35R?tag=fraym-21",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:52:50Z",
+    "lastSeen": "2026-12-12T09:57:00Z",
     "product": "Boîtier ASUS Prime AP201 - MicroATX, Support radiateur 360 mm, Carte Graphique 338 mm, Panneaux Mesh Quasi-filtrants, Panneaux latéraux sans Outil, USB 3.2 Gen 2 Type-C Avant",
     "image": null
    },
@@ -3447,13 +3447,13 @@
     "currency": "EUR",
     "url": "https://www.amazon.de/dp/B0B7F8C35R?tag=fraym03-21",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:55:08Z",
+    "lastSeen": "2026-12-12T09:58:46Z",
     "product": "ASUS Prime AP201 MicroATX Gehäuse schwarz | 33 Liter, unterstützt 280- & 360-mm-Kühler, Grafikkarten bis 338 mm Länge und Standard-ATX-Netzteile",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-11T13:55:08Z"
+  "lastUpdated": "2026-12-12T09:58:46Z"
  },
  {
   "id": "hyte-y70",
@@ -3800,17 +3800,17 @@
    },
    {
     "shop": "amazon.com",
-    "price": 184.0,
+    "price": 183.0,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B086YSG1RW?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:49:26Z",
+    "lastSeen": "2026-12-12T09:54:10Z",
     "product": "Phanteks Eclipse G400A DRGB White 4 Fans PH-EC400GA_DMW01 : Clothing, Shoes & Jewelry",
     "image": null
    }
   ],
   "image": "images/cases-phanteks-g400a.jpg",
-  "lastUpdated": "2026-12-11T13:49:26Z"
+  "lastUpdated": "2026-12-12T09:54:10Z"
  },
  {
   "id": "cooler-master-td500-mesh",
@@ -4075,13 +4075,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0CQ5CHKRB?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-11T13:57:47Z",
+    "lastSeen": "2026-12-12T10:01:22Z",
     "product": "CORSAIR 6500D Airflow Mid-Tower ATX Dual Chamber PC Case – Tempered Glass – Reverse Connection Motherboard Compatible – No Fans Included – White : CDs & Vinyl",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-11T13:57:47Z"
+  "lastUpdated": "2026-12-12T10:01:22Z"
  },
  {
   "id": "antec-df700-flux",

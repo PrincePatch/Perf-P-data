@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T13:01:16Z",
+ "generated": "2026-12-15T10:34:21Z",
  "markets": [
   "amazon.fr",
   "amazon.de",
@@ -9,8 +9,8 @@
   "amazon.com",
   "amazon.com.au"
  ],
- "nativeLinks": 2190,
- "onelinkLinks": 1275,
+ "nativeLinks": 2184,
+ "onelinkLinks": 1281,
  "note": "Liens d'affiliation Amazon pre-calcules vers la FICHE PRODUIT (/dp/<ASIN>), utilises par l'app quand aucune offre Amazon verifiee n'est disponible. ASIN valides sur la fiche Amazon elle-meme ; les marketplaces sans fiche recoivent le lien d'une marketplace voisine, OneLink redirigeant l'acheteur.",
  "items": {
   "gpus": {
@@ -1463,7 +1463,6 @@
     "asin": "B07JBTS8HR",
     "product": "Gigabyte Carte Graphique GeForce RTX 2070 Windforce 8G, 3 Ventilateurs Windforce, 8 Go GDDR6, GV-N2070WF3-8GC",
     "native": [
-     "amazon.fr",
      "amazon.de",
      "amazon.es",
      "amazon.co.uk",
@@ -1471,7 +1470,7 @@
      "amazon.com.au"
     ],
     "links": {
-     "amazon.fr": "https://www.amazon.fr/dp/B07JBTS8HR?tag=fraym-21",
+     "amazon.fr": "https://www.amazon.de/dp/B07JBTS8HR?tag=fraym03-21",
      "amazon.de": "https://www.amazon.de/dp/B07JBTS8HR?tag=fraym03-21",
      "amazon.es": "https://www.amazon.es/dp/B07JBTS8HR?tag=fraym08-21",
      "amazon.it": "https://www.amazon.de/dp/B07JBTS8HR?tag=fraym03-21",
@@ -7009,16 +7008,15 @@
     "product": "Carte Mère ASRock B450M Pro4 R2.0 Socket AM4 AMD B450 AMD AMD AM4 LGA 1151",
     "native": [
      "amazon.fr",
-     "amazon.de",
      "amazon.it",
      "amazon.com"
     ],
     "links": {
      "amazon.fr": "https://www.amazon.fr/dp/B09JM6QYG1?tag=fraym-21",
-     "amazon.de": "https://www.amazon.de/dp/B09JM6QYG1?tag=fraym03-21",
+     "amazon.de": "https://www.amazon.fr/dp/B09JM6QYG1?tag=fraym-21",
      "amazon.es": "https://www.amazon.fr/dp/B09JM6QYG1?tag=fraym-21",
      "amazon.it": "https://www.amazon.it/dp/B09JM6QYG1?tag=fraym06-21",
-     "amazon.co.uk": "https://www.amazon.de/dp/B09JM6QYG1?tag=fraym03-21",
+     "amazon.co.uk": "https://www.amazon.fr/dp/B09JM6QYG1?tag=fraym-21",
      "amazon.com": "https://www.amazon.com/dp/B09JM6QYG1?tag=fraym-20",
      "amazon.com.au": "https://www.amazon.com/dp/B09JM6QYG1?tag=fraym-20"
     }
@@ -7462,18 +7460,14 @@
     "asin": "B0991W1HKT",
     "product": "MSI MAG A550BN Alimentation ATX, 80 Plus Bronze | 550W, rail unique 12V, circuit DC vers DC, ventilateur 120mm, garantie 5 ans",
     "native": [
-     "amazon.fr",
-     "amazon.de",
-     "amazon.es",
-     "amazon.co.uk",
      "amazon.com.au"
     ],
     "links": {
-     "amazon.fr": "https://www.amazon.fr/dp/B0991W1HKT?tag=fraym-21",
-     "amazon.de": "https://www.amazon.de/dp/B0991W1HKT?tag=fraym03-21",
-     "amazon.es": "https://www.amazon.es/dp/B0991W1HKT?tag=fraym08-21",
-     "amazon.it": "https://www.amazon.de/dp/B0991W1HKT?tag=fraym03-21",
-     "amazon.co.uk": "https://www.amazon.co.uk/dp/B0991W1HKT?tag=fraym0a-21",
+     "amazon.fr": "https://www.amazon.com.au/dp/B0991W1HKT?tag=fraym-22",
+     "amazon.de": "https://www.amazon.com.au/dp/B0991W1HKT?tag=fraym-22",
+     "amazon.es": "https://www.amazon.com.au/dp/B0991W1HKT?tag=fraym-22",
+     "amazon.it": "https://www.amazon.com.au/dp/B0991W1HKT?tag=fraym-22",
+     "amazon.co.uk": "https://www.amazon.com.au/dp/B0991W1HKT?tag=fraym-22",
      "amazon.com": "https://www.amazon.com.au/dp/B0991W1HKT?tag=fraym-22",
      "amazon.com.au": "https://www.amazon.com.au/dp/B0991W1HKT?tag=fraym-22"
     }

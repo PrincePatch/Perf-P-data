@@ -5,26 +5,6 @@
   "priceMin": 470.82,
   "prices": [
    {
-    "shop": "materiel.net",
-    "price": 779.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202503040049.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "AMD Ryzen 9 9950X3D - Version tray",
-    "image": "https://media.materiel.net/r250/products/MN0006225919.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 799.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202502050080.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "AMD Ryzen 9 9950X3D",
-    "image": "https://media.materiel.net/r250/products/MN0006225208.jpg"
-   },
-   {
     "shop": "ldlc.com",
     "price": 779.95,
     "currency": "EUR",
@@ -95,12 +75,32 @@
     "image": null
    },
    {
+    "shop": "materiel.net",
+    "price": 779.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202503040049.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 9 9950X3D - Version tray",
+    "image": "https://media.materiel.net/r250/products/MN0006225919.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 799.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202502050080.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 9 9950X3D",
+    "image": "https://media.materiel.net/r250/products/MN0006225208.jpg"
+   },
+   {
     "shop": "amazon.es",
     "price": 513.18,
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0DVZSG8D5?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:16:34Z",
+    "lastSeen": "2026-12-20T06:10:20Z",
     "product": "AMD Ryzen 9 9950X3D Procesador con tecnología 3D V-Cache, 16 núcleos/32 subprocesos, caché de 144 MB, TDP de 170 W, zócalo AM5, frecuencia de Impulso de hasta 5,7 GHz, DDR5 y PCIe 5.0",
     "image": null
    },
@@ -110,39 +110,19 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0DVZSG8D5?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:18:32Z",
+    "lastSeen": "2026-12-20T06:12:34Z",
     "product": "AMD Ryzen 9 9950X3D 16-Core Processor : Electronics",
     "image": null
    }
   ],
   "image": "images/cpus-r9_9950x3d.jpg",
-  "lastUpdated": "2026-12-19T22:18:32Z"
+  "lastUpdated": "2026-12-20T06:12:34Z"
  },
  {
   "id": "r7_9800x3d",
   "name": "Ryzen 7 9800X3D",
   "priceMin": 309.88,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 479.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202412180020.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "AMD Ryzen 7 9800X3D (4.7 GHz / 5.2 GHz) - Version tray",
-    "image": "https://media.materiel.net/r250/products/MN0006208789.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 519.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202410210084.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "AMD Ryzen 7 9800X3D (4.7 GHz / 5.2 GHz)",
-    "image": "https://media.materiel.net/r250/products/MN0006182562.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 479.95,
@@ -192,36 +172,36 @@
     "lastSeen": "2026-12-19T22:15:58Z",
     "product": "Processore - Amd - Ryzen 7 9800x3d - 4,7 Ghz, 8 Core, 104 Mb L2 E L3, Am5",
     "image": null
+   },
+   {
+    "shop": "materiel.net",
+    "price": 479.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202412180020.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 7 9800X3D (4.7 GHz / 5.2 GHz) - Version tray",
+    "image": "https://media.materiel.net/r250/products/MN0006208789.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 519.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202410210084.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 7 9800X3D (4.7 GHz / 5.2 GHz)",
+    "image": "https://media.materiel.net/r250/products/MN0006182562.jpg"
    }
   ],
   "image": "images/cpus-r7_9800x3d.jpg",
-  "lastUpdated": "2026-12-19T22:15:58Z"
+  "lastUpdated": "2026-12-20T05:28:45Z"
  },
  {
   "id": "r7_7800x3d",
   "name": "Ryzen 7 7800X3D",
   "priceMin": 231.28,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 389.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202408130101.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "AMD Ryzen 7 7800X3D (4.2 GHz) - Version tray",
-    "image": "https://media.materiel.net/r250/products/MN0006259774.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 449.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202302060094.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "AMD Ryzen 7 7800X3D (4.2 GHz)",
-    "image": "https://media.materiel.net/r250/products/MN0006027856.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 389.95,
@@ -291,36 +271,46 @@
     "lastSeen": "2026-12-19T22:11:22Z",
     "product": "AMD Ryzen 7 7800X3D Prozessor with 3D V Cache technology",
     "image": null
+   },
+   {
+    "shop": "materiel.net",
+    "price": 389.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202408130101.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 7 7800X3D (4.2 GHz) - Version tray",
+    "image": "https://media.materiel.net/r250/products/MN0006259774.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 449.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202302060094.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 7 7800X3D (4.2 GHz)",
+    "image": "https://media.materiel.net/r250/products/MN0006027856.jpg"
+   },
+   {
+    "shop": "amazon.fr",
+    "price": 241.66,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B0BTZB7F88?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:58:41Z",
+    "product": "AMD Ryzen 7 7800X3D Processeur avec La Technologie 3D V-Cache (Radeon Graphique Intégré, 8 Cœurs/16 Threads, 120W TDP, Socket AM5, Cache 104 Mo, Jusqu'à 5,0 GHz Fréquence Boost, sans Ventilateur)",
+    "image": null
    }
   ],
   "image": "images/cpus-r7_7800x3d.jpg",
-  "lastUpdated": "2026-12-19T22:11:22Z"
+  "lastUpdated": "2026-12-20T05:58:41Z"
  },
  {
   "id": "r7_7700x",
   "name": "Ryzen 7 7700X",
   "priceMin": 197.5,
   "prices": [
-   {
-    "shop": "amazon.fr",
-    "price": 197.5,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B0BBHHT8LY?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-12-19T06:14:09Z",
-    "product": "AMD Ryzen 7 7700X Processeur (Radeon Graphique Intégré, 8 Coeurs/16 Threads, 105W DTP, Socket AM5, Cache 40MB, jusqu'à 5.4 GHz Fréquence Boost, Pas de Ventilateur)",
-    "image": null
-   },
-   {
-    "shop": "materiel.net",
-    "price": 349.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202208250050.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "AMD Ryzen 7 7700X",
-    "image": "https://media.materiel.net/r250/products/MN0005997287.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 349.95,
@@ -342,16 +332,6 @@
     "image": "https://images.morele.net/i256/11788490_4_i256.jpg"
    },
    {
-    "shop": "amazon.it",
-    "price": 241.61,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B0BBHHT8LY?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-12-19T22:06:26Z",
-    "product": "Processore AMD Ryzen 7 7700X (scheda grafica integrata Radeon, 8 cores/16 threads, 105W DTP, AM5 Socket, 40MB cache, Boost di Frequenza fino a 5.4 GHz max, senza ventole)",
-    "image": null
-   },
-   {
     "shop": "amazon.de",
     "price": 388.69,
     "currency": "EUR",
@@ -370,10 +350,40 @@
     "lastSeen": "2026-12-19T22:16:09Z",
     "product": "AMD Ryzen 7 7700X Procesador (tarjeta gráfica Radeon integrada, 8 núcleos/16 threads, 105W DTP, Socket AM5, 40MB Caché, Reloj de aumento máx. hasta 5.4 GHz, sin ventilador)",
     "image": null
+   },
+   {
+    "shop": "materiel.net",
+    "price": 349.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202208250050.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 7 7700X",
+    "image": "https://media.materiel.net/r250/products/MN0005997287.jpg"
+   },
+   {
+    "shop": "amazon.fr",
+    "price": 197.5,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B0BBHHT8LY?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:59:20Z",
+    "product": "AMD Ryzen 7 7700X Processeur (Radeon Graphique Intégré, 8 Coeurs/16 Threads, 105W DTP, Socket AM5, Cache 40MB, jusqu'à 5.4 GHz Fréquence Boost, Pas de Ventilateur)",
+    "image": null
+   },
+   {
+    "shop": "amazon.it",
+    "price": 242.43,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B0BBHHT8LY?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-12-20T06:04:58Z",
+    "product": "Processore AMD Ryzen 7 7700X (scheda grafica integrata Radeon, 8 cores/16 threads, 105W DTP, AM5 Socket, 40MB cache, Boost di Frequenza fino a 5.4 GHz max, senza ventole)",
+    "image": null
    }
   ],
   "image": "images/cpus-r7_7700x.jpg",
-  "lastUpdated": "2026-12-19T22:16:09Z"
+  "lastUpdated": "2026-12-20T06:04:58Z"
  },
  {
   "id": "r5_7600x",
@@ -389,16 +399,6 @@
     "lastSeen": "2026-12-19T13:14:31Z",
     "product": "AMD Ryzensets 5 7600X Processor (integrated radeon graphics, 6 cores/12 threads, 105W TDP, AM5 socket, 38MB cache, up to 5.3 GHz max boost, no cooler)",
     "image": null
-   },
-   {
-    "shop": "materiel.net",
-    "price": 259.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202208250049.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T21:36:29Z",
-    "product": "AMD Ryzen 5 7600X",
-    "image": "https://media.materiel.net/r900/products/MN0005997285.jpg"
    },
    {
     "shop": "ldlc.com",
@@ -439,26 +439,26 @@
     "lastSeen": "2026-12-19T22:05:19Z",
     "product": "Processore AMD Ryzen 5 7600X (scheda grafica integrata Radeon, 6 cores/12 threads, 105W TDP,AM5 socket, 38MB cache, Boost di Frequenza fino a 5.3 GHz max, senza ventole)",
     "image": null
+   },
+   {
+    "shop": "materiel.net",
+    "price": 259.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202208250049.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 5 7600X",
+    "image": "https://media.materiel.net/r900/products/MN0005997285.jpg"
    }
   ],
   "image": "images/cpus-r5_7600x.jpg",
-  "lastUpdated": "2026-12-19T22:05:19Z"
+  "lastUpdated": "2026-12-20T05:28:45Z"
  },
  {
   "id": "r7_5800x",
   "name": "Ryzen 7 5800X",
-  "priceMin": 193.79,
+  "priceMin": 157.76,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 299.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202010120128.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "AMD Ryzen 7 5800X",
-    "image": "https://media.materiel.net/r250/products/MN0005744801_1.jpg"
-   },
    {
     "shop": "amazon.co.uk",
     "price": 166.66,
@@ -508,36 +508,36 @@
     "lastSeen": "2026-12-19T22:06:05Z",
     "product": "Processore AMD Ryzen 7 5800X (8 Cores/16 threads, 105W DTP, AM4 socket, 36 MB Cache, Boost di Frequenza fino a 4,7Ghz max, senza ventole)",
     "image": null
+   },
+   {
+    "shop": "materiel.net",
+    "price": 299.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202010120128.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 7 5800X",
+    "image": "https://media.materiel.net/r250/products/MN0005744801_1.jpg"
+   },
+   {
+    "shop": "amazon.es",
+    "price": 157.76,
+    "currency": "EUR",
+    "url": "https://www.amazon.es/dp/B0815XFSGK?tag=fraym08-21",
+    "inStock": true,
+    "lastSeen": "2026-12-20T06:00:09Z",
+    "product": "AMD Ryzen 7 5800X Procesador (8 núcleos/16 threads, 105W DTP, Socket AM4, 36 MB Caché, Reloj de aumento máx. hasta 4,7Ghz, no cooler)",
+    "image": null
    }
   ],
   "image": "images/cpus-r7_5800x.jpg",
-  "lastUpdated": "2026-12-19T22:06:05Z"
+  "lastUpdated": "2026-12-20T06:00:09Z"
  },
  {
   "id": "r7_5800x3d",
   "name": "Ryzen 7 5800X3D",
   "priceMin": 290.69,
   "prices": [
-   {
-    "shop": "amazon.fr",
-    "price": 294.17,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B0H41D4KFT?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-12-19T06:12:51Z",
-    "product": "AMD Ryzen 7 5800X3D Processeur 10E Anniversaire (8 Coeurs/16 Threads, Socket AM4, 105W TDP, 100 Mo Cache, jusqu'à 4.5 GHz Fréquence Boost, Pas de Ventilateur)",
-    "image": null
-   },
-   {
-    "shop": "materiel.net",
-    "price": 429.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202606190036.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "AMD Ryzen 7 5800X3D 10th Anniversary Edition",
-    "image": "https://media.materiel.net/r250/products/MN0006355599.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 429.95,
@@ -567,46 +567,36 @@
     "lastSeen": "2026-12-19T22:08:14Z",
     "product": "AMD Ryzen 7 5800X3D Processeur 10TH ANNIVERSARY (8 Cores/16 Threads, Socket AM4, 105W TDP, 100 Mo Cache, up to 4.5 GHz Frequency Boost, no heatsink)",
     "image": null
+   },
+   {
+    "shop": "materiel.net",
+    "price": 429.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202606190036.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 7 5800X3D 10th Anniversary Edition",
+    "image": "https://media.materiel.net/r250/products/MN0006355599.jpg"
+   },
+   {
+    "shop": "amazon.fr",
+    "price": 294.17,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B0H41D4KFT?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:59:00Z",
+    "product": "AMD Ryzen 7 5800X3D Processeur 10E Anniversaire (8 Coeurs/16 Threads, Socket AM4, 105W TDP, 100 Mo Cache, jusqu'à 4.5 GHz Fréquence Boost, Pas de Ventilateur)",
+    "image": null
    }
   ],
   "image": "images/cpus-r7_5800x3d.jpg",
-  "lastUpdated": "2026-12-19T22:08:14Z"
+  "lastUpdated": "2026-12-20T05:59:00Z"
  },
  {
   "id": "r5_5600x",
   "name": "Ryzen 5 5600X",
   "priceMin": 122.75,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 187.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202010120110.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "AMD Ryzen 5 5600X",
-    "image": "https://media.materiel.net/r250/products/MN0005744799_1.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 189.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202610130071.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "AMD Ryzen 5 5600XT Wraith Stealth (3.7 GHz / 4.7 GHz) - Version bulk",
-    "image": "https://media.materiel.net/r250/products/MN0006389770.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 199.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202410150123.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "AMD Ryzen 5 5600XT",
-    "image": "https://media.materiel.net/r250/products/MN0006182620.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 187.95,
@@ -666,26 +656,46 @@
     "lastSeen": "2026-12-19T22:10:54Z",
     "product": "AMD Ryzensets 5 5600X Processor (6 Cores/12Threads, 65W TDP, AM4 Socket, 35MB Cache, up to 4.6 GHz Max Boost, Wraith Stealth Cooler)",
     "image": null
+   },
+   {
+    "shop": "materiel.net",
+    "price": 187.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202010120110.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 5 5600X",
+    "image": "https://media.materiel.net/r250/products/MN0005744799_1.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 189.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202610130071.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 5 5600XT Wraith Stealth (3.7 GHz / 4.7 GHz) - Version bulk",
+    "image": "https://media.materiel.net/r250/products/MN0006389770.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 199.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202410150123.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 5 5600XT",
+    "image": "https://media.materiel.net/r250/products/MN0006182620.jpg"
    }
   ],
   "image": "images/cpus-r5_5600x.jpg",
-  "lastUpdated": "2026-12-19T22:10:54Z"
+  "lastUpdated": "2026-12-20T05:28:45Z"
  },
  {
   "id": "r5_5600",
   "name": "Ryzen 5 5600",
   "priceMin": 116.03,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 132.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202507220043.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "AMD Ryzen 5 5600 - Version tray",
-    "image": "https://media.materiel.net/r250/products/MN0006264378.jpg"
-   },
    {
     "shop": "amazon.de",
     "price": 223.87,
@@ -727,18 +737,28 @@
     "image": "https://images.morele.net/i256/10120243_0_i256.jpg"
    },
    {
+    "shop": "materiel.net",
+    "price": 132.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202507220043.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 5 5600 - Version tray",
+    "image": "https://media.materiel.net/r250/products/MN0006264378.jpg"
+   },
+   {
     "shop": "amazon.it",
     "price": 170.4,
     "currency": "EUR",
     "url": "https://www.amazon.it/dp/B09VCHR1VH?tag=fraym06-21",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:11:16Z",
+    "lastSeen": "2026-12-20T06:08:03Z",
     "product": "Processore AMD Ryzen 5 5600 ( 6 Cores/12 Threads, 65W, AM4 Socket, Boost di Frequenza fino a 4.4 Ghz max, dissipatore ad aria\"Wraith stealth cooler\")",
     "image": null
    }
   ],
   "image": "images/cpus-r5_5600.jpg",
-  "lastUpdated": "2026-12-19T22:11:16Z"
+  "lastUpdated": "2026-12-20T06:08:03Z"
  },
  {
   "id": "r5_3600",
@@ -776,12 +796,22 @@
     "image": "https://media.ldlc.com/r150/ld/products/00/03/19/09/LD0003190951_2_0003191072_0003446197_0003446278_0003446318_0003446418_0005467318.jpg"
    },
    {
+    "shop": "morele.net",
+    "price": 372.37,
+    "currency": "PLN",
+    "url": "https://www.morele.net/procesor-amd-ryzen-5-3600-3-6-ghz-32-mb-oem-100-000000031-5945158/",
+    "inStock": true,
+    "lastSeen": "2026-12-19T21:36:29Z",
+    "product": "Procesor AMD Ryzen 5 3600, 3.6 GHz, 32 MB, OEM (100-000000031)",
+    "image": "https://images.morele.net/i256/5945158_0_i256.jpg"
+   },
+   {
     "shop": "alternate.fr",
     "price": 87.9,
     "currency": "EUR",
     "url": "https://www.alternate.fr/ASUS/RT-BE50-BE3600-routeur-sans-fil-2-5-Gigabit-Ethernet-Bi-bande-2-4-GHz-5-GHz-Noir/html/product/100127917",
     "inStock": true,
-    "lastSeen": "2026-12-19T21:36:29Z",
+    "lastSeen": "2026-12-20T05:28:45Z",
     "product": "ASUS RT-BE50 BE3600 routeur sans fil 2.5 Gigabit Ethernet Bi-bande (2,4 GHz / 5 GHz) Noir",
     "image": "https://www.alternate.fr/p/200x200/7/1/ASUS_RT_BE50_BE3600_routeur_sans_fil_2_5_Gigabit_Ethernet_Bi_bande__2_4_GHz___5_GHz__Noir@@100127917.jpg"
    },
@@ -791,7 +821,7 @@
     "currency": "EUR",
     "url": "https://www.alternate.fr/TP-Link/Archer-BE230-BE3600-bi-bande-Wi-Fi-7-Routeur/html/product/100103392",
     "inStock": true,
-    "lastSeen": "2026-12-19T21:36:29Z",
+    "lastSeen": "2026-12-20T05:28:45Z",
     "product": "TP-Link Archer BE230 BE3600 bi-bande Wi-Fi 7, Routeur",
     "image": "https://www.alternate.fr/p/200x200/2/9/TP_Link_Archer_BE230_BE3600_bi_bande_Wi_Fi_7__Routeur@@100103392.jpg"
    },
@@ -801,7 +831,7 @@
     "currency": "EUR",
     "url": "https://www.alternate.fr/ASUS/TUF-Gaming-BE3600-Routeur-maillé/html/product/100068306",
     "inStock": true,
-    "lastSeen": "2026-12-19T21:36:29Z",
+    "lastSeen": "2026-12-20T05:28:45Z",
     "product": "ASUS TUF Gaming BE3600, Routeur maillé",
     "image": "https://www.alternate.fr/p/200x200/6/0/ASUS_TUF_Gaming_BE3600__Routeur_maill_@@100068306_30.jpg"
    },
@@ -811,7 +841,7 @@
     "currency": "EUR",
     "url": "https://www.alternate.fr/ASUS/TUF-BE3600-V2-Routeur-maillé/html/product/100186663",
     "inStock": true,
-    "lastSeen": "2026-12-19T21:36:29Z",
+    "lastSeen": "2026-12-20T05:28:45Z",
     "product": "ASUS TUF-BE3600 V2, Routeur maillé",
     "image": "https://www.alternate.fr/p/200x200/3/6/ASUS_TUF_BE3600_V2__Routeur_maill_@@100186663.jpg"
    },
@@ -821,49 +851,19 @@
     "currency": "EUR",
     "url": "https://www.alternate.fr/D-Link/BE3600-Wi-Fi-7-Routeur-C36/html/product/100218506",
     "inStock": false,
-    "lastSeen": "2026-12-19T21:36:29Z",
+    "lastSeen": "2026-12-20T05:28:45Z",
     "product": "D-Link BE3600 Wi-Fi 7 Routeur C36",
     "image": "https://www.alternate.fr/p/200x200/6/0/D_Link_BE3600_Wi_Fi_7_Routeur_C36@@100218506.jpg"
-   },
-   {
-    "shop": "morele.net",
-    "price": 372.37,
-    "currency": "PLN",
-    "url": "https://www.morele.net/procesor-amd-ryzen-5-3600-3-6-ghz-32-mb-oem-100-000000031-5945158/",
-    "inStock": true,
-    "lastSeen": "2026-12-19T21:36:29Z",
-    "product": "Procesor AMD Ryzen 5 3600, 3.6 GHz, 32 MB, OEM (100-000000031)",
-    "image": "https://images.morele.net/i256/5945158_0_i256.jpg"
    }
   ],
   "image": "images/cpus-r5_3600.jpg",
-  "lastUpdated": "2026-12-19T21:36:29Z"
+  "lastUpdated": "2026-12-20T05:28:45Z"
  },
  {
   "id": "i9_14900k",
   "name": "Core i9-14900K",
   "priceMin": 476.37,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 569.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202611250013.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "Intel Core i9-14900K - Version tray",
-    "image": "https://media.materiel.net/r250/products/MN0006403429.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 599.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202309200090.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "Intel Core i9-14900K",
-    "image": "https://media.materiel.net/r250/products/MN0006075046.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 569.95,
@@ -903,36 +903,36 @@
     "lastSeen": "2026-12-19T21:36:29Z",
     "product": "Procesor Intel Core i9-14900K, 3.2 GHz, 36 MB, OEM (CM8071505094017)",
     "image": "https://images.morele.net/i256/13133238_1_i256.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 569.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202611250013.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel Core i9-14900K - Version tray",
+    "image": "https://media.materiel.net/r250/products/MN0006403429.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 599.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202309200090.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel Core i9-14900K",
+    "image": "https://media.materiel.net/r250/products/MN0006075046.jpg"
    }
   ],
   "image": "images/cpus-i9_14900k.jpg",
-  "lastUpdated": "2026-12-19T21:36:29Z"
+  "lastUpdated": "2026-12-20T05:28:45Z"
  },
  {
   "id": "i7_14700k",
   "name": "Core i7-14700K",
   "priceMin": 371.86,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 419.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202611250014.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "Intel Core i7-14700K - Version tray",
-    "image": "https://media.materiel.net/r250/products/MN0006403396.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 439.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202309200087.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "Intel Core i7-14700K",
-    "image": "https://media.materiel.net/r250/products/MN0006075044.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 419.95,
@@ -972,36 +972,36 @@
     "lastSeen": "2026-12-19T21:36:29Z",
     "product": "Procesor Intel Core i7-14700K, 3.4 GHz, 33 MB, OEM (CM8071504820721)",
     "image": "https://images.morele.net/i256/13133372_1_i256.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 419.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202611250014.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel Core i7-14700K - Version tray",
+    "image": "https://media.materiel.net/r250/products/MN0006403396.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 439.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202309200087.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel Core i7-14700K",
+    "image": "https://media.materiel.net/r250/products/MN0006075044.jpg"
    }
   ],
   "image": "images/cpus-i7_14700k.jpg",
-  "lastUpdated": "2026-12-19T21:36:29Z"
+  "lastUpdated": "2026-12-20T05:28:45Z"
  },
  {
   "id": "i5_14600k",
   "name": "Core i5-14600K",
   "priceMin": 266.63,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 329.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202309200092.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "Intel Core i5-14600K",
-    "image": "https://media.materiel.net/r250/products/MN0006075013.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 309.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202512080059.html",
-    "inStock": false,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "Intel Core i5-14600K - Version tray",
-    "image": "https://media.materiel.net/r250/products/MN0006342010.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 329.95,
@@ -1041,26 +1041,36 @@
     "lastSeen": "2026-12-19T21:36:29Z",
     "product": "Procesor Intel Core i5-14600K, 3.5 GHz, 24 MB, OEM (CM8071504821015)",
     "image": "https://images.morele.net/i256/13133234_1_i256.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 329.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202309200092.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel Core i5-14600K",
+    "image": "https://media.materiel.net/r250/products/MN0006075013.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 309.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202512080059.html",
+    "inStock": false,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel Core i5-14600K - Version tray",
+    "image": "https://media.materiel.net/r250/products/MN0006342010.jpg"
    }
   ],
   "image": "images/cpus-i5_14600k.jpg",
-  "lastUpdated": "2026-12-19T21:36:29Z"
+  "lastUpdated": "2026-12-20T05:28:45Z"
  },
  {
   "id": "i9_12900k",
   "name": "Core i9-12900K",
   "priceMin": 367.72,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 499.0,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202108310037.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T21:36:29Z",
-    "product": "Intel Core i9 12900K",
-    "image": "https://media.materiel.net/r900/products/MN0005902114_1.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 499.0,
@@ -1092,18 +1102,28 @@
     "image": "https://images.morele.net/i256/9496655_0_i256.jpg"
    },
    {
+    "shop": "materiel.net",
+    "price": 499.0,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202108310037.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel Core i9 12900K",
+    "image": "https://media.materiel.net/r900/products/MN0005902114_1.jpg"
+   },
+   {
     "shop": "amazon.com",
     "price": 397.14,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B09ZPV5CFM?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:19:28Z",
+    "lastSeen": "2026-12-20T06:13:34Z",
     "product": "Intel Core i9-12900K 12th Gen Alder Lake 16-Core 3.2 GHz LGA 1700 Processor-BX8071512900K : Electronics",
     "image": null
    }
   ],
   "image": "images/cpus-i9_12900k.jpg",
-  "lastUpdated": "2026-12-19T22:19:28Z"
+  "lastUpdated": "2026-12-20T06:13:34Z"
  },
  {
   "id": "i7_12700k",
@@ -1139,26 +1159,6 @@
   "name": "Core i5-12600K",
   "priceMin": 208.95,
   "prices": [
-   {
-    "shop": "amazon.it",
-    "price": 399.97,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B09LMQLQJ3?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-12-19T06:15:59Z",
-    "product": "Intel i5-12600K 4.90GHz LGA1700 Vassoio",
-    "image": null
-   },
-   {
-    "shop": "materiel.net",
-    "price": 264.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202108310033.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "Intel Core i5 12600K",
-    "image": "https://media.materiel.net/r250/products/MN0005902110_1.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 264.95,
@@ -1200,44 +1200,44 @@
     "image": null
    },
    {
+    "shop": "materiel.net",
+    "price": 264.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202108310033.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel Core i5 12600K",
+    "image": "https://media.materiel.net/r250/products/MN0005902110_1.jpg"
+   },
+   {
+    "shop": "amazon.it",
+    "price": 399.97,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B09LMQLQJ3?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:58:53Z",
+    "product": "Intel i5-12600K 4.90GHz LGA1700 Vassoio",
+    "image": null
+   },
+   {
     "shop": "amazon.com",
     "price": 389.95,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B09LMQLQJ3?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:17:16Z",
+    "lastSeen": "2026-12-20T06:11:10Z",
     "product": "Intel Core i5 [12th Gen] i5-12600K Deca-core [10 Core] 3.70 GHz Processor - OEM Pack : Electronics",
     "image": null
    }
   ],
   "image": "images/cpus-i5_12600k.jpg",
-  "lastUpdated": "2026-12-19T22:17:16Z"
+  "lastUpdated": "2026-12-20T06:11:10Z"
  },
  {
   "id": "i5_12400f",
   "name": "Core i5-12400F",
   "priceMin": 124.21,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 159.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202512080061.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "Intel Core i5 12400F - Version tray",
-    "image": "https://media.materiel.net/r250/products/MN0006342051.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 169.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202112030055.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "Intel Core i5 12400F",
-    "image": "https://media.materiel.net/r250/products/MN0005918124_1.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 159.95,
@@ -1279,44 +1279,44 @@
     "image": "https://images.morele.net/i256/9643517_4_i256.jpg"
    },
    {
+    "shop": "materiel.net",
+    "price": 159.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202512080061.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel Core i5 12400F - Version tray",
+    "image": "https://media.materiel.net/r250/products/MN0006342051.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 169.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202112030055.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel Core i5 12400F",
+    "image": "https://media.materiel.net/r250/products/MN0005918124_1.jpg"
+   },
+   {
     "shop": "amazon.com",
     "price": 135.18,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B09NPJRDGD?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:22:05Z",
+    "lastSeen": "2026-12-20T06:16:27Z",
     "product": "INTEL CPU Core i5-12400F / 6/12 / 2.5GHz / 6xxChipset / BX8071512400F : Electronics",
     "image": null
    }
   ],
   "image": "images/cpus-i5_12400f.jpg",
-  "lastUpdated": "2026-12-19T22:22:05Z"
+  "lastUpdated": "2026-12-20T06:16:27Z"
  },
  {
   "id": "ultra9_285k",
   "name": "Core Ultra 9 285K",
   "priceMin": 569.3,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 719.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202409200033.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "Intel Core Ultra 9 285K",
-    "image": "https://media.materiel.net/r250/products/MN0006176538.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 749.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202410150116.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "Intel Core Ultra 9 285K - Version tray",
-    "image": "https://media.materiel.net/r250/products/MN0006181744.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 719.95,
@@ -1356,36 +1356,36 @@
     "lastSeen": "2026-12-19T21:36:29Z",
     "product": "Procesor Intel Core Ultra 9 285K, 3.2 GHz, 36 MB, OEM (AT8076806419)",
     "image": "https://images.morele.net/i256/14201768_0_i256.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 719.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202409200033.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel Core Ultra 9 285K",
+    "image": "https://media.materiel.net/r250/products/MN0006176538.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 749.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202410150116.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel Core Ultra 9 285K - Version tray",
+    "image": "https://media.materiel.net/r250/products/MN0006181744.jpg"
    }
   ],
   "image": "images/cpus-ultra9_285k.jpg",
-  "lastUpdated": "2026-12-19T21:36:29Z"
+  "lastUpdated": "2026-12-20T05:28:45Z"
  },
  {
   "id": "ultra5_245k",
   "name": "Core Ultra 5 245K",
   "priceMin": 208.52,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 269.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202409200037.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "Intel Core Ultra 5 245K",
-    "image": "https://media.materiel.net/r250/products/MN0006176541.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 269.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202410150117.html",
-    "inStock": false,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "Intel Core Ultra 5 245K - Version tray",
-    "image": "https://media.materiel.net/r250/products/MN0006181745.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 269.95,
@@ -1407,16 +1407,6 @@
     "image": "https://media.ldlc.com/r150/ld/products/00/06/17/94/LD0006179404.jpg"
    },
    {
-    "shop": "alternate.fr",
-    "price": 215.9,
-    "currency": "EUR",
-    "url": "https://www.alternate.fr/Intel/Core-Ultra-5-245K-3-6-GHz-5-2-GHz-Turbo-Boost-socket-1851-processeur/html/product/100077071",
-    "inStock": true,
-    "lastSeen": "2026-12-19T21:36:29Z",
-    "product": "Intel® Core Ultra 5 245K, 3,6 GHz (5,2 GHz Turbo Boost) socket 1851 processeur",
-    "image": "https://www.alternate.fr/p/200x200/1/7/Intel__Core_Ultra_5_245K__3_6_GHz__5_2_GHz_Turbo_Boost__socket_1851_processeur@@100077071.jpg"
-   },
-   {
     "shop": "morele.net",
     "price": 896.65,
     "currency": "PLN",
@@ -1435,36 +1425,46 @@
     "lastSeen": "2026-12-19T21:36:29Z",
     "product": "Procesor Intel Core Ultra 5 245K, 3.6 GHz, 24 MB, BOX (BX80768245K)",
     "image": "https://images.morele.net/i256/14201782_5_i256.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 269.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202409200037.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel Core Ultra 5 245K",
+    "image": "https://media.materiel.net/r250/products/MN0006176541.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 269.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202410150117.html",
+    "inStock": false,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel Core Ultra 5 245K - Version tray",
+    "image": "https://media.materiel.net/r250/products/MN0006181745.jpg"
+   },
+   {
+    "shop": "alternate.fr",
+    "price": 215.9,
+    "currency": "EUR",
+    "url": "https://www.alternate.fr/Intel/Core-Ultra-5-245K-3-6-GHz-5-2-GHz-Turbo-Boost-socket-1851-processeur/html/product/100077071",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel® Core Ultra 5 245K, 3,6 GHz (5,2 GHz Turbo Boost) socket 1851 processeur",
+    "image": "https://www.alternate.fr/p/200x200/1/7/Intel__Core_Ultra_5_245K__3_6_GHz__5_2_GHz_Turbo_Boost__socket_1851_processeur@@100077071.jpg"
    }
   ],
   "image": "images/cpus-ultra5_245k.jpg",
-  "lastUpdated": "2026-12-19T22:05:29Z"
+  "lastUpdated": "2026-12-20T05:28:45Z"
  },
  {
   "id": "r5_9600x",
   "name": "Ryzen 5 9600X",
   "priceMin": 134.45,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 244.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202601070048.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "AMD Ryzen 5 9600X - Version tray",
-    "image": "https://media.materiel.net/r250/products/MN0006309987.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 259.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202406100066.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "AMD Ryzen 5 9600X",
-    "image": "https://media.materiel.net/r250/products/MN0006158007.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 244.95,
@@ -1514,46 +1514,36 @@
     "lastSeen": "2026-12-19T22:08:26Z",
     "product": "AMD Ryzen 5 9600X Procesador (Tarjeta gráfica Radeon integrada, 6 núcleos/12 Threads, 65W DTP, Socket AM5, 38MB Caché, Reloj de Aumento máx. hasta 5.4 GHz, sin Ventilador)",
     "image": null
+   },
+   {
+    "shop": "materiel.net",
+    "price": 244.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202601070048.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 5 9600X - Version tray",
+    "image": "https://media.materiel.net/r250/products/MN0006309987.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 259.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202406100066.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 5 9600X",
+    "image": "https://media.materiel.net/r250/products/MN0006158007.jpg"
    }
   ],
   "image": "images/cpus-r5_9600x.jpg",
-  "lastUpdated": "2026-12-19T22:08:26Z"
+  "lastUpdated": "2026-12-20T05:28:45Z"
  },
  {
   "id": "r7_9700x",
   "name": "Ryzen 7 9700X",
   "priceMin": 206.71,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 339.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202601080095.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "AMD Ryzen 7 9700X - Version tray",
-    "image": "https://media.materiel.net/r250/products/MN0006309914.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 369.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202406100065.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "AMD Ryzen 7 9700X",
-    "image": "https://media.materiel.net/r250/products/MN0006158025.jpg"
-   },
-   {
-    "shop": "amazon.it",
-    "price": 228.68,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B0D6NMDNNX?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-12-19T13:09:49Z",
-    "product": "AMD Ryzen 7 9700X (8 Cores/16 Threads) 65W DTP, AM5 socket, 40MB Cache, Boost di Frequenza fino a 5.5 GHz max, senza ventole)",
-    "image": null
-   },
    {
     "shop": "amazon.de",
     "price": 206.71,
@@ -1613,36 +1603,46 @@
     "lastSeen": "2026-12-19T22:07:30Z",
     "product": "AMD Ryzen 7 9700X Procesador (8 núcleos/16 Threads) 65W DTP, Socket AM5, 40MB Caché, Reloj de Aumento máx. hasta 5.5 GHz, sin Ventilador",
     "image": null
+   },
+   {
+    "shop": "materiel.net",
+    "price": 339.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202601080095.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 7 9700X - Version tray",
+    "image": "https://media.materiel.net/r250/products/MN0006309914.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 369.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202406100065.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 7 9700X",
+    "image": "https://media.materiel.net/r250/products/MN0006158025.jpg"
+   },
+   {
+    "shop": "amazon.it",
+    "price": 228.68,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B0D6NMDNNX?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:59:02Z",
+    "product": "AMD Ryzen 7 9700X (8 Cores/16 Threads) 65W DTP, AM5 socket, 40MB Cache, Boost di Frequenza fino a 5.5 GHz max, senza ventole)",
+    "image": null
    }
   ],
   "image": "images/cpus-r7_9700x.jpg",
-  "lastUpdated": "2026-12-19T22:07:30Z"
+  "lastUpdated": "2026-12-20T05:59:02Z"
  },
  {
   "id": "r9_9900x3d",
   "name": "Ryzen 9 9900X3D",
   "priceMin": 394.37,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 659.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202502050081.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "AMD Ryzen 9 9900X3D",
-    "image": "https://media.materiel.net/r250/products/MN0006225195.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 659.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202601070011.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "AMD Ryzen 9 9900X3D - Version tray",
-    "image": "https://media.materiel.net/r250/products/MN0006309669.jpg"
-   },
    {
     "shop": "amazon.it",
     "price": 617.97,
@@ -1694,18 +1694,38 @@
     "image": null
    },
    {
+    "shop": "materiel.net",
+    "price": 659.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202502050081.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 9 9900X3D",
+    "image": "https://media.materiel.net/r250/products/MN0006225195.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 659.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202601070011.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 9 9900X3D - Version tray",
+    "image": "https://media.materiel.net/r250/products/MN0006309669.jpg"
+   },
+   {
     "shop": "amazon.com",
     "price": 479.95,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0DWGWN8GY?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:18:23Z",
+    "lastSeen": "2026-12-20T06:12:24Z",
     "product": "AMD Ryzen 9 9900X3D 12-Core Processor : Electronics",
     "image": null
    }
   ],
   "image": "images/cpus-r9_9900x3d.jpg",
-  "lastUpdated": "2026-12-19T22:18:23Z"
+  "lastUpdated": "2026-12-20T06:12:24Z"
  },
  {
   "id": "r5_7600",
@@ -1751,46 +1771,6 @@
   "name": "Ryzen 7 7700",
   "priceMin": 183.68,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 339.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202601080096.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "AMD Ryzen 7 7700 - Version tray",
-    "image": "https://media.materiel.net/r250/products/MN0006309893.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 369.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202212130165.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "AMD Ryzen 7 7700",
-    "image": "https://media.materiel.net/r250/products/MN0006005617.jpg"
-   },
-   {
-    "shop": "amazon.it",
-    "price": 334.34,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B0C3T39N6P?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-12-19T13:10:57Z",
-    "product": "AMD Ryzen 7 7700 processore 3,8 GHz 32 MB L3",
-    "image": null
-   },
-   {
-    "shop": "amazon.fr",
-    "price": 225.09,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B0C3T39N6P?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-12-19T13:12:02Z",
-    "product": "AMD Ryzen 7 7700 processeur 3,8 GHz 32 Mo L3",
-    "image": null
-   },
    {
     "shop": "ldlc.com",
     "price": 339.95,
@@ -1842,34 +1822,64 @@
     "image": null
    },
    {
+    "shop": "materiel.net",
+    "price": 339.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202601080096.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 7 7700 - Version tray",
+    "image": "https://media.materiel.net/r250/products/MN0006309893.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 369.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202212130165.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 7 7700",
+    "image": "https://media.materiel.net/r250/products/MN0006005617.jpg"
+   },
+   {
+    "shop": "amazon.it",
+    "price": 334.34,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B0C3T39N6P?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-12-20T06:00:00Z",
+    "product": "AMD Ryzen 7 7700 processore 3,8 GHz 32 MB L3",
+    "image": null
+   },
+   {
+    "shop": "amazon.fr",
+    "price": 225.09,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B0C3T39N6P?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-12-20T06:01:04Z",
+    "product": "AMD Ryzen 7 7700 processeur 3,8 GHz 32 Mo L3",
+    "image": null
+   },
+   {
     "shop": "amazon.com",
     "price": 217.0,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0C3T39N6P?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:21:19Z",
+    "lastSeen": "2026-12-20T06:15:37Z",
     "product": "AMD Ryzen 7 7700 Processor 3.8 GHz 32 MB L3 : Electronics",
     "image": null
    }
   ],
   "image": "images/cpus-r7_7700.jpg",
-  "lastUpdated": "2026-12-19T22:21:19Z"
+  "lastUpdated": "2026-12-20T06:15:37Z"
  },
  {
   "id": "r5_5500",
   "name": "Ryzen 5 5500",
   "priceMin": 98.14,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 119.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202411190046.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "AMD Ryzen 5 5500 - Version tray",
-    "image": "https://media.materiel.net/r250/products/MN0006200436.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 119.95,
@@ -1909,36 +1919,26 @@
     "lastSeen": "2026-12-19T21:36:29Z",
     "product": "Procesor AMD Ryzen 5 5500, 3.6 GHz, 16 MB, MPK (100-100000457MPK)",
     "image": "https://images.morele.net/i256/10120241_2_i256.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 119.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202411190046.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 5 5500 - Version tray",
+    "image": "https://media.materiel.net/r250/products/MN0006200436.jpg"
    }
   ],
   "image": "images/cpus-r5_5500.jpg",
-  "lastUpdated": "2026-12-19T22:19:47Z"
+  "lastUpdated": "2026-12-20T06:13:56Z"
  },
  {
   "id": "i5_14400f",
   "name": "Core i5-14400F",
   "priceMin": 138.88,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 179.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202601050070.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "Intel Core i5-14400F - Version tray",
-    "image": "https://media.materiel.net/r250/products/MN0006342008.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 189.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202312050183.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "Intel Core i5-14400F",
-    "image": "https://media.materiel.net/r250/products/MN0006096887.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 179.95,
@@ -1990,34 +1990,44 @@
     "image": "https://images.morele.net/i256/13155885_0_i256.jpg"
    },
    {
+    "shop": "materiel.net",
+    "price": 179.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202601050070.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel Core i5-14400F - Version tray",
+    "image": "https://media.materiel.net/r250/products/MN0006342008.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 189.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202312050183.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel Core i5-14400F",
+    "image": "https://media.materiel.net/r250/products/MN0006096887.jpg"
+   },
+   {
     "shop": "amazon.com",
     "price": 149.99,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0CQ3142LB?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:21:39Z",
+    "lastSeen": "2026-12-20T06:15:59Z",
     "product": "Intel Core i5-14400F LGA 1700 Processor BX8071514400F : Electronics",
     "image": null
    }
   ],
   "image": "images/cpus-i5_14400f.jpg",
-  "lastUpdated": "2026-12-19T22:21:39Z"
+  "lastUpdated": "2026-12-20T06:15:59Z"
  },
  {
   "id": "i3_14100f",
   "name": "Core i3-14100F",
   "priceMin": 85.53,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 119.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202312050184.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T21:36:29Z",
-    "product": "Intel Core i3-14100F",
-    "image": "https://media.materiel.net/r900/products/MN0006096883.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 119.95,
@@ -2047,26 +2057,26 @@
     "lastSeen": "2026-12-19T21:36:29Z",
     "product": "Procesor Intel Core i3-14100F, 3.5 GHz, 12 MB, BOX (BX8071514100F)",
     "image": "https://images.morele.net/i256/13155886_0_i256.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 119.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202312050184.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel Core i3-14100F",
+    "image": "https://media.materiel.net/r900/products/MN0006096883.jpg"
    }
   ],
   "image": "images/cpus-i3_14100f.jpg",
-  "lastUpdated": "2026-12-19T21:36:29Z"
+  "lastUpdated": "2026-12-20T05:28:45Z"
  },
  {
   "id": "ultra7_265k",
   "name": "Core Ultra 7 265K",
   "priceMin": 308.83,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 389.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202410040010.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "Intel Core Ultra 7 265K - Version tray",
-    "image": "https://media.materiel.net/r250/products/MN0006181739.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 389.95,
@@ -2096,36 +2106,26 @@
     "lastSeen": "2026-12-19T21:36:29Z",
     "product": "Procesor Intel Core Ultra 7 265K, 3.3 GHz, 30 MB, BOX (BX80768265K)",
     "image": "https://images.morele.net/i256/14201780_0_i256.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 389.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202410040010.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel Core Ultra 7 265K - Version tray",
+    "image": "https://media.materiel.net/r250/products/MN0006181739.jpg"
    }
   ],
   "image": "images/cpus-ultra7_265k.jpg",
-  "lastUpdated": "2026-12-19T21:36:29Z"
+  "lastUpdated": "2026-12-20T05:28:45Z"
  },
  {
   "id": "amd-ryzen-9-9950x",
   "name": "Ryzen 9 9950X",
   "priceMin": 599.95,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 599.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202601070010.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "AMD Ryzen 9 9950X - Version tray",
-    "image": "https://media.materiel.net/r250/products/MN0006309663.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 699.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202406100062.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "AMD Ryzen 9 9950X",
-    "image": "https://media.materiel.net/r250/products/MN0006159392.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 599.95,
@@ -2155,36 +2155,36 @@
     "lastSeen": "2026-12-19T22:04:39Z",
     "product": "AMD Ryzen 9 9950X Tray",
     "image": null
+   },
+   {
+    "shop": "materiel.net",
+    "price": 599.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202601070010.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 9 9950X - Version tray",
+    "image": "https://media.materiel.net/r250/products/MN0006309663.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 699.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202406100062.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 9 9950X",
+    "image": "https://media.materiel.net/r250/products/MN0006159392.jpg"
    }
   ],
   "image": "images/cpus-amd-ryzen-9-9950x.jpg",
-  "lastUpdated": "2026-12-19T22:04:39Z"
+  "lastUpdated": "2026-12-20T05:28:45Z"
  },
  {
   "id": "amd-ryzen-9-9900x",
   "name": "Ryzen 9 9900X",
   "priceMin": 263.53,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 449.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202406100063.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "AMD Ryzen 9 9900X",
-    "image": "https://media.materiel.net/r250/products/MN0006159390.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 459.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202502200069.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "AMD Ryzen 9 9900X - Version tray",
-    "image": "https://media.materiel.net/r250/products/MN0006231813.jpg"
-   },
    {
     "shop": "amazon.de",
     "price": 277.3,
@@ -2193,26 +2193,6 @@
     "inStock": true,
     "lastSeen": "2026-12-19T13:13:06Z",
     "product": "AMD Ryzen 9 9900X Prozessor",
-    "image": null
-   },
-   {
-    "shop": "amazon.es",
-    "price": 272.67,
-    "currency": "EUR",
-    "url": "https://www.amazon.es/dp/B0D6NN87T8?tag=fraym08-21",
-    "inStock": true,
-    "lastSeen": "2026-12-19T13:15:59Z",
-    "product": "AMD Ryzen 9 9900X Procesador (Tarjeta gráfica Radeon integrada, 12 núcleos/24 Threads, 120W TDP, Socket AM5, 76MB Caché, Reloj de Aumento máx. hasta 5.6 GHz, sin Ventilador)",
-    "image": null
-   },
-   {
-    "shop": "amazon.fr",
-    "price": 287.49,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B0D6NN87T8?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-12-19T13:19:05Z",
-    "product": "AMD Ryzen 9 9900X Processeur (Radeon Graphique Intégré, 12 Coeurs/24 Threads, 120W TDP, Socket AM5, Cache 76Mo, jusqu'à 5.6 GHz Fréquence Boost, Pas de Ventilateur)",
     "image": null
    },
    {
@@ -2246,34 +2226,64 @@
     "image": null
    },
    {
+    "shop": "materiel.net",
+    "price": 449.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202406100063.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 9 9900X",
+    "image": "https://media.materiel.net/r250/products/MN0006159390.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 459.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202502200069.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 9 9900X - Version tray",
+    "image": "https://media.materiel.net/r250/products/MN0006231813.jpg"
+   },
+   {
+    "shop": "amazon.es",
+    "price": 272.67,
+    "currency": "EUR",
+    "url": "https://www.amazon.es/dp/B0D6NN87T8?tag=fraym08-21",
+    "inStock": true,
+    "lastSeen": "2026-12-20T06:02:14Z",
+    "product": "AMD Ryzen 9 9900X Procesador (Tarjeta gráfica Radeon integrada, 12 núcleos/24 Threads, 120W TDP, Socket AM5, 76MB Caché, Reloj de Aumento máx. hasta 5.6 GHz, sin Ventilador)",
+    "image": null
+   },
+   {
+    "shop": "amazon.fr",
+    "price": 287.49,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B0D6NN87T8?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-12-20T06:03:08Z",
+    "product": "AMD Ryzen 9 9900X Processeur (Radeon Graphique Intégré, 12 Coeurs/24 Threads, 120W TDP, Socket AM5, Cache 76Mo, jusqu'à 5.6 GHz Fréquence Boost, Pas de Ventilateur)",
+    "image": null
+   },
+   {
     "shop": "amazon.it",
     "price": 335.99,
     "currency": "EUR",
     "url": "https://www.amazon.it/dp/B0D6NN87T8?tag=fraym06-21",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:05:50Z",
+    "lastSeen": "2026-12-20T06:04:28Z",
     "product": "AMD Ryzen 9 9900X (scheda grafica integrata Radeon, 12 Cores/24 Threads, 120W TDP, AM5 Socket, 76MB Cache, Boost di Frequenza fino a 5.6 GHz max, senza ventole)",
     "image": null
    }
   ],
   "image": "images/cpus-amd-ryzen-9-9900x.jpg",
-  "lastUpdated": "2026-12-19T22:15:14Z"
+  "lastUpdated": "2026-12-20T06:09:21Z"
  },
  {
   "id": "amd-ryzen-5-9600",
   "name": "Ryzen 5 9600",
   "priceMin": 234.65,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 274.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202501240072.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "AMD Ryzen 5 9600",
-    "image": "https://media.materiel.net/r250/products/MN0006212661.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 274.95,
@@ -2303,10 +2313,20 @@
     "lastSeen": "2026-12-19T21:36:29Z",
     "product": "Procesor AMD Ryzen 5 9600, 3.8 GHz, 32 MB, BOX (100-100000718BOX)",
     "image": "https://images.morele.net/i256/14729910_1_i256.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 274.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202501240072.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 5 9600",
+    "image": "https://media.materiel.net/r250/products/MN0006212661.jpg"
    }
   ],
   "image": "images/cpus-amd-ryzen-5-9600.jpg",
-  "lastUpdated": "2026-12-19T21:36:29Z"
+  "lastUpdated": "2026-12-20T05:28:45Z"
  },
  {
   "id": "amd-ryzen-9-7900x",
@@ -2393,36 +2413,6 @@
     "image": null
    },
    {
-    "shop": "amazon.it",
-    "price": 347.64,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B0BMQK718H?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-12-19T06:10:11Z",
-    "product": "Processore AMD Ryzen 9 7900 (scheda grafica integrata Radeon, 12 cores/24 threads, 65W DTP, AM5 Socket, Cache 76MB, Boost di Frequenza fino a 5.4 GHz max, dissipatore ad aria \"Wraith prism Cooler\")",
-    "image": null
-   },
-   {
-    "shop": "materiel.net",
-    "price": 439.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202212130164.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "AMD Ryzen 9 7900",
-    "image": "https://media.materiel.net/r250/products/MN0006005625.jpg"
-   },
-   {
-    "shop": "amazon.fr",
-    "price": 283.31,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B0BMQK718H?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-12-19T13:11:08Z",
-    "product": "AMD Ryzen 9 7900 Processeur (Radeon Graphique Intégré, 12 Cœurs/24 Threads, 65W TDP, Socket AM5, Cache 76Mo, jusqu'à 5,4 GHz Fréquence Boost, avec Ventilateur wraith Prism",
-    "image": null
-   },
-   {
     "shop": "ldlc.com",
     "price": 439.95,
     "currency": "EUR",
@@ -2463,44 +2453,54 @@
     "image": "https://images.morele.net/i256/13113444_1_i256.jpg"
    },
    {
+    "shop": "materiel.net",
+    "price": 439.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202212130164.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 9 7900",
+    "image": "https://media.materiel.net/r250/products/MN0006005625.jpg"
+   },
+   {
+    "shop": "amazon.it",
+    "price": 345.52,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B0BMQK718H?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:58:28Z",
+    "product": "Processore AMD Ryzen 9 7900 (scheda grafica integrata Radeon, 12 cores/24 threads, 65W DTP, AM5 Socket, Cache 76MB, Boost di Frequenza fino a 5.4 GHz max, dissipatore ad aria \"Wraith prism Cooler\")",
+    "image": null
+   },
+   {
+    "shop": "amazon.fr",
+    "price": 283.31,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B0BMQK718H?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-12-20T06:00:39Z",
+    "product": "AMD Ryzen 9 7900 Processeur (Radeon Graphique Intégré, 12 Cœurs/24 Threads, 65W TDP, Socket AM5, Cache 76Mo, jusqu'à 5,4 GHz Fréquence Boost, avec Ventilateur wraith Prism",
+    "image": null
+   },
+   {
     "shop": "amazon.es",
     "price": 295.79,
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0BMQK718H?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:13:30Z",
+    "lastSeen": "2026-12-20T06:08:48Z",
     "product": "AMD Ryzen 9 7900 Procesador (tarjeta gráfica Radeon integrada, 12 núcleos/24 threads, 65W DTP, Socket AM5, 76MB Caché, Reloj de aumento máx. hasta 5.4 GHz, con ventilador Wraith Prism)",
     "image": null
    }
   ],
   "image": "images/cpus-amd-ryzen-9-7900.jpg",
-  "lastUpdated": "2026-12-19T22:13:30Z"
+  "lastUpdated": "2026-12-20T06:08:48Z"
  },
  {
   "id": "amd-ryzen-5-7500f",
   "name": "Ryzen 5 7500F",
   "priceMin": 133.58,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 189.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202503100082.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "AMD Ryzen 5 7500F - Version tray",
-    "image": "https://media.materiel.net/r250/products/MN0006224839.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 199.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202307260005.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "AMD Ryzen 5 7500F",
-    "image": "https://media.materiel.net/r250/products/MN0006137968.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 189.95,
@@ -2532,18 +2532,38 @@
     "image": "https://images.morele.net/i256/13113437_2_i256.jpg"
    },
    {
+    "shop": "materiel.net",
+    "price": 189.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202503100082.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 5 7500F - Version tray",
+    "image": "https://media.materiel.net/r250/products/MN0006224839.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 199.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202307260005.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 5 7500F",
+    "image": "https://media.materiel.net/r250/products/MN0006137968.jpg"
+   },
+   {
     "shop": "amazon.com",
     "price": 153.15,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0D1CK42PV?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:20:18Z",
+    "lastSeen": "2026-12-20T06:14:30Z",
     "product": "AMD Ryzen 5 7500F - 3.7GHz - 6 Cores - 12 Threads - 32MB Cache Memory - Socket AM5 - OEM : Electronics",
     "image": null
    }
   ],
   "image": "images/cpus-amd-ryzen-5-7500f.jpg",
-  "lastUpdated": "2026-12-19T22:20:18Z"
+  "lastUpdated": "2026-12-20T06:14:30Z"
  },
  {
   "id": "amd-ryzen-7-5700x",
@@ -2559,36 +2579,6 @@
     "lastSeen": "2026-12-18T13:46:16Z",
     "product": "AMD Ryzensets 7 5700X Processor (8 cores/16 threads, 65W DTP, Socket AM4, 36 MB cache, up to 4.6 GHz max boost, no cooler)",
     "image": null
-   },
-   {
-    "shop": "materiel.net",
-    "price": 207.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202510290050.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "AMD Ryzen 7 5700X - Version tray",
-    "image": "https://media.materiel.net/r250/products/MN0006294181.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 219.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202601070030.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "AMD Ryzen 7 5700X - Version Bulk",
-    "image": "https://media.materiel.net/r250/products/MN0006368475.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 249.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202203230059.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "AMD Ryzen 7 5700X",
-    "image": "https://media.materiel.net/r250/products/MN0005947435.jpg"
    },
    {
     "shop": "ldlc.com",
@@ -2639,36 +2629,46 @@
     "lastSeen": "2026-12-19T21:36:29Z",
     "product": "Procesor AMD Ryzen 7 5700X, 3.4 GHz, 32 MB, BOX (100-100000926WOF)",
     "image": "https://images.morele.net/i256/10120245_0_i256.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 207.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202510290050.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 7 5700X - Version tray",
+    "image": "https://media.materiel.net/r250/products/MN0006294181.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 219.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202601070030.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 7 5700X - Version Bulk",
+    "image": "https://media.materiel.net/r250/products/MN0006368475.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 249.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202203230059.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 7 5700X",
+    "image": "https://media.materiel.net/r250/products/MN0005947435.jpg"
    }
   ],
   "image": "images/cpus-amd-ryzen-7-5700x.jpg",
-  "lastUpdated": "2026-12-19T21:36:29Z"
+  "lastUpdated": "2026-12-20T05:28:45Z"
  },
  {
   "id": "amd-ryzen-7-5700g",
   "name": "Ryzen 7 5700G",
   "priceMin": 225.57,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 259.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202107130020.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "AMD Ryzen 7 5700G",
-    "image": "https://media.materiel.net/r250/products/MN0005870138_1.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 259.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202601080097.html",
-    "inStock": false,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "AMD Ryzen 7 5700G - Version tray",
-    "image": "https://media.materiel.net/r250/products/MN0006310071.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 259.95,
@@ -2708,10 +2708,30 @@
     "lastSeen": "2026-12-19T21:36:29Z",
     "product": "Procesor AMD Ryzen 7 5700G, 3.8 GHz, 16 MB, BOX (100-100000263BOX)",
     "image": "https://images.morele.net/i256/8536076_0_i256.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 259.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202107130020.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 7 5700G",
+    "image": "https://media.materiel.net/r250/products/MN0005870138_1.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 259.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202601080097.html",
+    "inStock": false,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen 7 5700G - Version tray",
+    "image": "https://media.materiel.net/r250/products/MN0006310071.jpg"
    }
   ],
   "image": "images/cpus-amd-ryzen-7-5700g.jpg",
-  "lastUpdated": "2026-12-19T22:20:43Z"
+  "lastUpdated": "2026-12-20T06:14:57Z"
  },
  {
   "id": "amd-ryzen-5-3600x",
@@ -2758,16 +2778,6 @@
   "priceMin": 89.47,
   "prices": [
    {
-    "shop": "amazon.es",
-    "price": 89.97,
-    "currency": "EUR",
-    "url": "https://www.amazon.es/dp/B08G1MTSKR?tag=fraym08-21",
-    "inStock": true,
-    "lastSeen": "2026-12-19T13:10:32Z",
-    "product": "AMD Ryzen 5 2600 3.9GHz 6Core AM4",
-    "image": null
-   },
-   {
     "shop": "amazon.de",
     "price": 89.97,
     "currency": "EUR",
@@ -2796,10 +2806,20 @@
     "lastSeen": "2026-12-19T22:12:40Z",
     "product": "AMD Ryzen 5 2600 3.9GHz 6Core AM4",
     "image": null
+   },
+   {
+    "shop": "amazon.es",
+    "price": 89.97,
+    "currency": "EUR",
+    "url": "https://www.amazon.es/dp/B08G1MTSKR?tag=fraym08-21",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:59:36Z",
+    "product": "AMD Ryzen 5 2600 3.9GHz 6Core AM4",
+    "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-19T22:12:40Z"
+  "lastUpdated": "2026-12-20T05:59:36Z"
  },
  {
   "id": "amd-ryzen-7-1700",
@@ -2842,7 +2862,7 @@
     "currency": "EUR",
     "url": "https://www.amazon.it/dp/B06WP5YCX6?tag=fraym06-21",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:07:48Z",
+    "lastSeen": "2026-12-20T06:06:17Z",
     "product": "AMD Ryzen 7 1700 - Processore 3.0 GHz (3.7 GHz Turbo) - Socket AM4",
     "image": null
    },
@@ -2852,29 +2872,19 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B06WP5YCX6?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:15:45Z",
+    "lastSeen": "2026-12-20T06:09:39Z",
     "product": "AMD YD1700BBAEBOX Ryzen 7 1700 Processor with Wraith Spire LED Cooler : Electronics",
     "image": null
    }
   ],
   "image": "images/cpus-amd-ryzen-7-1700.jpg",
-  "lastUpdated": "2026-12-19T22:15:45Z"
+  "lastUpdated": "2026-12-20T06:09:39Z"
  },
  {
   "id": "amd-ryzen-5-1600",
   "name": "Ryzen 5 1600",
   "priceMin": 89.97,
   "prices": [
-   {
-    "shop": "amazon.fr",
-    "price": 230.2,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B06XNRQHG4?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-12-19T13:11:43Z",
-    "product": "AMD Ryzen 5 1600 - Processeur 3,2 GHz - Socket AM4 - Ventilateur Wraith Spire 65W Inclus Argenté",
-    "image": null
-   },
    {
     "shop": "amazon.de",
     "price": 89.97,
@@ -2916,44 +2926,34 @@
     "image": null
    },
    {
+    "shop": "amazon.fr",
+    "price": 230.2,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B06XNRQHG4?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-12-20T06:00:50Z",
+    "product": "AMD Ryzen 5 1600 - Processeur 3,2 GHz - Socket AM4 - Ventilateur Wraith Spire 65W Inclus Argenté",
+    "image": null
+   },
+   {
     "shop": "amazon.com",
     "price": 189.0,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B06XNRQHG4?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:19:17Z",
+    "lastSeen": "2026-12-20T06:13:22Z",
     "product": "AMD Ryzen 5 1600 Processor with Wraith Spire Cooler (YD1600BBAEBOX) : Electronics",
     "image": null
    }
   ],
   "image": "images/cpus-amd-ryzen-5-1600.jpg",
-  "lastUpdated": "2026-12-19T22:19:17Z"
+  "lastUpdated": "2026-12-20T06:13:22Z"
  },
  {
   "id": "intel-core-i9-14900ks",
   "name": "Core i9-14900KS",
   "priceMin": 520.92,
   "prices": [
-   {
-    "shop": "amazon.it",
-    "price": 620.1,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B0CXHMTHWP?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-12-19T06:15:21Z",
-    "product": "CPU Intel Core i9-14900KS / LGA1700 / Box 24 Cores / 32 Threads / 36M Cache",
-    "image": null
-   },
-   {
-    "shop": "amazon.es",
-    "price": 655.33,
-    "currency": "EUR",
-    "url": "https://www.amazon.es/dp/B0CXHMTHWP?tag=fraym08-21",
-    "inStock": true,
-    "lastSeen": "2026-12-19T13:10:40Z",
-    "product": "CPU Intel Core i9-14900KS / LGA1700 / Box 24 Cores / 32 Threads / 36M Cache",
-    "image": null
-   },
    {
     "shop": "amazon.de",
     "price": 520.92,
@@ -2963,16 +2963,6 @@
     "lastSeen": "2026-12-19T13:12:43Z",
     "product": "CPU Intel Core i9-14900KS / LGA1700 / Box 24 Cores / 32 Threads / 36M Cache",
     "image": null
-   },
-   {
-    "shop": "materiel.net",
-    "price": 799.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202402220041.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T21:36:29Z",
-    "product": "Intel Core i9-14900KS",
-    "image": "https://media.materiel.net/r900/products/MN0006118118.jpg"
    },
    {
     "shop": "ldlc.com",
@@ -2995,16 +2985,6 @@
     "image": "https://images.morele.net/i256/13183308_4_i256.jpg"
    },
    {
-    "shop": "amazon.fr",
-    "price": 619.82,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B0CXHMTHWP?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-12-19T22:06:28Z",
-    "product": "CPU Intel Core i9-14900KS / LGA1700 / Box 24 Cores / 32 Threads / 36M Cache",
-    "image": null
-   },
-   {
     "shop": "amazon.co.uk",
     "price": 540.78,
     "currency": "GBP",
@@ -3013,10 +2993,50 @@
     "lastSeen": "2026-12-19T22:07:05Z",
     "product": "Intel Core i9-14900KS 3.2GHz LGA 1700 With Cooling Raptor Lake 24 Core Processor",
     "image": null
+   },
+   {
+    "shop": "materiel.net",
+    "price": 799.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202402220041.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel Core i9-14900KS",
+    "image": "https://media.materiel.net/r900/products/MN0006118118.jpg"
+   },
+   {
+    "shop": "amazon.it",
+    "price": 622.32,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B0CXHMTHWP?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:58:47Z",
+    "product": "CPU Intel Core i9-14900KS / LGA1700 / Box 24 Cores / 32 Threads / 36M Cache",
+    "image": null
+   },
+   {
+    "shop": "amazon.es",
+    "price": 655.33,
+    "currency": "EUR",
+    "url": "https://www.amazon.es/dp/B0CXHMTHWP?tag=fraym08-21",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:59:44Z",
+    "product": "CPU Intel Core i9-14900KS / LGA1700 / Box 24 Cores / 32 Threads / 36M Cache",
+    "image": null
+   },
+   {
+    "shop": "amazon.fr",
+    "price": 619.82,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B0CXHMTHWP?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-12-20T06:05:15Z",
+    "product": "CPU Intel Core i9-14900KS / LGA1700 / Box 24 Cores / 32 Threads / 36M Cache",
+    "image": null
    }
   ],
   "image": "images/cpus-intel-core-i9-14900ks.jpg",
-  "lastUpdated": "2026-12-19T22:07:05Z"
+  "lastUpdated": "2026-12-20T06:05:15Z"
  },
  {
   "id": "intel-core-i9-14900kf",
@@ -3042,26 +3062,6 @@
     "lastSeen": "2026-12-19T21:36:29Z",
     "product": "Intel Core i9-14900KF (3.2 GHz / 5.8 GHz)",
     "image": "https://media.ldlc.com/r150/ld/products/00/06/07/49/LD0006074924.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 549.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202611250012.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T21:36:29Z",
-    "product": "Intel Core i9-14900KF - Version tray",
-    "image": "https://media.materiel.net/r250/products/MN0006403444.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 589.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202309200085.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T21:36:29Z",
-    "product": "Intel Core i9-14900KF",
-    "image": "https://media.materiel.net/r250/products/MN0006075048.jpg"
    },
    {
     "shop": "morele.net",
@@ -3092,36 +3092,36 @@
     "lastSeen": "2026-12-19T22:09:15Z",
     "product": "Intel 24 Core i9 14900KF Raptor Lake Refresh CPU/Processor",
     "image": null
+   },
+   {
+    "shop": "materiel.net",
+    "price": 549.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202611250012.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel Core i9-14900KF - Version tray",
+    "image": "https://media.materiel.net/r250/products/MN0006403444.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 589.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202309200085.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel Core i9-14900KF",
+    "image": "https://media.materiel.net/r250/products/MN0006075048.jpg"
    }
   ],
   "image": "images/cpus-intel-core-i9-14900kf.jpg",
-  "lastUpdated": "2026-12-19T22:09:15Z"
+  "lastUpdated": "2026-12-20T05:28:45Z"
  },
  {
   "id": "intel-core-i7-14700kf",
   "name": "Core i7-14700KF",
   "priceMin": 328.32,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 419.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202602250029.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "Intel Core i7-14700KF - Version tray",
-    "image": "https://media.materiel.net/r250/products/MN0006342006.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 419.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202309200086.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "Intel Core i7-14700KF",
-    "image": "https://media.materiel.net/r250/products/MN0006075045.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 419.95,
@@ -3161,36 +3161,36 @@
     "lastSeen": "2026-12-19T21:36:29Z",
     "product": "Procesor Intel Core i7-14700KF, 3.4 GHz, 33 MB, OEM (CM8071504820722)",
     "image": "https://images.morele.net/i256/13133237_1_i256.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 419.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202602250029.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel Core i7-14700KF - Version tray",
+    "image": "https://media.materiel.net/r250/products/MN0006342006.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 419.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202309200086.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel Core i7-14700KF",
+    "image": "https://media.materiel.net/r250/products/MN0006075045.jpg"
    }
   ],
   "image": "images/cpus-intel-core-i7-14700kf.jpg",
-  "lastUpdated": "2026-12-19T21:36:29Z"
+  "lastUpdated": "2026-12-20T05:28:45Z"
  },
  {
   "id": "intel-core-i5-14600kf",
   "name": "Core i5-14600KF",
   "priceMin": 255.12,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 279.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202604070050.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "Intel Core i5-14600KF - Version tray",
-    "image": "https://media.materiel.net/r250/products/MN0006342005.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 299.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202309200089.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "Intel Core i5-14600KF",
-    "image": "https://media.materiel.net/r250/products/MN0006075018.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 279.95,
@@ -3230,26 +3230,36 @@
     "lastSeen": "2026-12-19T21:36:29Z",
     "product": "Procesor Intel Core i5-14600KF, 3.5 GHz, 24 MB, BOX (BX8071514600KF)",
     "image": "https://images.morele.net/i256/13123072_0_i256.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 279.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202604070050.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel Core i5-14600KF - Version tray",
+    "image": "https://media.materiel.net/r250/products/MN0006342005.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 299.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202309200089.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel Core i5-14600KF",
+    "image": "https://media.materiel.net/r250/products/MN0006075018.jpg"
    }
   ],
   "image": "images/cpus-intel-core-i5-14600kf.jpg",
-  "lastUpdated": "2026-12-19T21:36:29Z"
+  "lastUpdated": "2026-12-20T05:28:45Z"
  },
  {
   "id": "intel-core-i5-14500",
   "name": "Core i5-14500",
   "priceMin": 258.85,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 319.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202312050177.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "Intel Core i5-14500",
-    "image": "https://media.materiel.net/r250/products/MN0006096933.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 319.95,
@@ -3279,26 +3289,26 @@
     "lastSeen": "2026-12-19T21:36:29Z",
     "product": "Procesor Intel Core i5-14500, 2.6 GHz, 24 MB, BOX (BX8071514500)",
     "image": "https://images.morele.net/i256/13155880_0_i256.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 319.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202312050177.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel Core i5-14500",
+    "image": "https://media.materiel.net/r250/products/MN0006096933.jpg"
    }
   ],
   "image": "images/cpus-intel-core-i5-14500.jpg",
-  "lastUpdated": "2026-12-19T21:36:29Z"
+  "lastUpdated": "2026-12-20T05:28:45Z"
  },
  {
   "id": "intel-core-i9-13900kf",
   "name": "Core i9-13900KF",
   "priceMin": 519.95,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 519.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202208310015.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T21:36:29Z",
-    "product": "Intel Core i9 13900KF",
-    "image": "https://media.materiel.net/r900/products/MN0005983036.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 519.95,
@@ -3320,18 +3330,28 @@
     "image": "https://images.morele.net/i256/11789723_0_i256.jpg"
    },
    {
+    "shop": "materiel.net",
+    "price": 519.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202208310015.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel Core i9 13900KF",
+    "image": "https://media.materiel.net/r900/products/MN0005983036.jpg"
+   },
+   {
     "shop": "amazon.com",
     "price": 689.95,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0BG66JH7Q?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:23:24Z",
+    "lastSeen": "2026-12-20T06:17:54Z",
     "product": "Intel Core i9-13900KF Processor 36 MB Smart Cache Box : Electronics",
     "image": null
    }
   ],
   "image": "images/cpus-intel-core-i9-13900kf.jpg",
-  "lastUpdated": "2026-12-19T22:23:24Z"
+  "lastUpdated": "2026-12-20T06:17:54Z"
  },
  {
   "id": "intel-core-i7-13700f",
@@ -3394,7 +3414,7 @@
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0BQ6CSY9C?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:05:40Z",
+    "lastSeen": "2026-12-20T06:04:21Z",
     "product": "Core I7-13700F 2.10GHZ Chip",
     "image": null
    },
@@ -3404,13 +3424,13 @@
     "currency": "EUR",
     "url": "https://www.amazon.it/dp/B0BQ6CSY9C?tag=fraym06-21",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:06:16Z",
+    "lastSeen": "2026-12-20T06:04:50Z",
     "product": "Core I7-13700F 2.10GHZ Chip",
     "image": null
    }
   ],
   "image": "images/cpus-intel-core-i7-13700f.jpg",
-  "lastUpdated": "2026-12-19T22:06:16Z"
+  "lastUpdated": "2026-12-20T06:04:50Z"
  },
  {
   "id": "intel-core-i5-13500",
@@ -3456,26 +3476,6 @@
   "name": "Core i5-12400",
   "priceMin": 150.35,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 189.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202512100111.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "Intel Core i5 12400  - Version tray",
-    "image": "https://media.materiel.net/r250/products/MN0006342057.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 199.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202111260005.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "Intel Core i5 12400",
-    "image": "https://media.materiel.net/r250/products/MN0005918132_1.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 189.95,
@@ -3525,10 +3525,30 @@
     "lastSeen": "2026-12-19T21:36:29Z",
     "product": "Procesor Intel Core i5-12400T, 1.8 GHz, 18 MB, OEM (CM8071504650506)",
     "image": "https://images.morele.net/i256/9800000_0_i256.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 189.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202512100111.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel Core i5 12400  - Version tray",
+    "image": "https://media.materiel.net/r250/products/MN0006342057.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 199.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202111260005.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel Core i5 12400",
+    "image": "https://media.materiel.net/r250/products/MN0005918132_1.jpg"
    }
   ],
   "image": "images/cpus-intel-core-i5-12400.jpg",
-  "lastUpdated": "2026-12-19T21:36:29Z"
+  "lastUpdated": "2026-12-20T05:28:45Z"
  },
  {
   "id": "intel-core-i3-12100f",
@@ -3556,16 +3576,6 @@
     "image": "https://media.ldlc.com/r150/ld/products/00/05/91/49/LD0005914916_1.jpg"
    },
    {
-    "shop": "materiel.net",
-    "price": 109.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202112030059.html",
-    "inStock": false,
-    "lastSeen": "2026-12-19T21:36:29Z",
-    "product": "Intel Core i3 12100F",
-    "image": "https://media.materiel.net/r900/products/MN0005918118_1.jpg"
-   },
-   {
     "shop": "morele.net",
     "price": 405.28,
     "currency": "PLN",
@@ -3584,46 +3594,26 @@
     "lastSeen": "2026-12-19T21:36:29Z",
     "product": "Procesor Intel Core i3-12100F, 3.3 GHz, 12 MB, BOX (BX8071512100F)",
     "image": "https://images.morele.net/i256/9643936_1_i256.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 109.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202112030059.html",
+    "inStock": false,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel Core i3 12100F",
+    "image": "https://media.materiel.net/r900/products/MN0005918118_1.jpg"
    }
   ],
   "image": "images/cpus-intel-core-i3-12100f.jpg",
-  "lastUpdated": "2026-12-19T21:36:29Z"
+  "lastUpdated": "2026-12-20T05:28:45Z"
  },
  {
   "id": "intel-core-ultra-7-265kf",
   "name": "Core Ultra 7 265KF",
-  "priceMin": 318.1,
+  "priceMin": 318.14,
   "prices": [
-   {
-    "shop": "morele.net",
-    "price": 1367.85,
-    "currency": "PLN",
-    "url": "https://www.morele.net/procesor-intel-core-ultra-7-265kf-3-3-ghz-30-mb-box-bx80768265kf-14201779/",
-    "inStock": true,
-    "lastSeen": "2026-12-18T22:19:26Z",
-    "product": "Procesor Intel Core Ultra 7 265KF, 3.3 GHz, 30 MB, BOX (BX80768265KF)",
-    "image": "https://images.morele.net/i256/14201779_0_i256.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 349.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202410150119.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "Intel Core Ultra 7 265KF - Version tray",
-    "image": "https://media.materiel.net/r250/products/MN0006181747.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 379.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202409200036.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "Intel Core Ultra 7 265KF",
-    "image": "https://media.materiel.net/r250/products/MN0006176540.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 349.95,
@@ -3643,56 +3633,46 @@
     "lastSeen": "2026-12-19T21:36:29Z",
     "product": "Intel Core Ultra 7 265KF (3.9 GHz / 5.5 GHz)",
     "image": "https://media.ldlc.com/r150/ld/products/00/06/17/52/LD0006175258.jpg"
+   },
+   {
+    "shop": "morele.net",
+    "price": 1368.01,
+    "currency": "PLN",
+    "url": "https://www.morele.net/procesor-intel-core-ultra-7-265kf-3-3-ghz-30-mb-box-bx80768265kf-14201779/",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Procesor Intel Core Ultra 7 265KF, 3.3 GHz, 30 MB, BOX (BX80768265KF)",
+    "image": "https://images.morele.net/i256/14201779_0_i256.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 349.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202410150119.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel Core Ultra 7 265KF - Version tray",
+    "image": "https://media.materiel.net/r250/products/MN0006181747.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 379.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202409200036.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel Core Ultra 7 265KF",
+    "image": "https://media.materiel.net/r250/products/MN0006176540.jpg"
    }
   ],
   "image": "images/cpus-intel-core-ultra-7-265kf.jpg",
-  "lastUpdated": "2026-12-19T22:16:36Z"
+  "lastUpdated": "2026-12-20T06:10:26Z"
  },
  {
   "id": "intel-core-ultra-5-245kf",
   "name": "Core Ultra 5 245KF",
-  "priceMin": 182.78,
+  "priceMin": 182.88,
   "prices": [
-   {
-    "shop": "morele.net",
-    "price": 785.95,
-    "currency": "PLN",
-    "url": "https://www.morele.net/procesor-intel-core-ultra-5-245kf-3-6-ghz-24-mb-box-bx80768245kf-14201770/",
-    "inStock": true,
-    "lastSeen": "2026-12-18T22:19:26Z",
-    "product": "Procesor Intel Core Ultra 5 245KF, 3.6 GHz, 24 MB, BOX (BX80768245KF)",
-    "image": "https://images.morele.net/i256/14201770_3_i256.jpg"
-   },
-   {
-    "shop": "morele.net",
-    "price": 859.66,
-    "currency": "PLN",
-    "url": "https://www.morele.net/procesor-intel-core-ultra-5-245kf-3-6-ghz-24-mb-oem-at8076806414-14415023/",
-    "inStock": true,
-    "lastSeen": "2026-12-18T22:19:26Z",
-    "product": "Procesor Intel Core Ultra 5 245KF, 3.6 GHz, 24 MB, OEM (AT8076806414)",
-    "image": "https://images.morele.net/i256/14415023_1_i256.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 259.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202409200038.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "Intel Core Ultra 5 245KF",
-    "image": "https://media.materiel.net/r250/products/MN0006176547.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 239.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202410150118.html",
-    "inStock": false,
-    "lastSeen": "2026-12-19T12:40:53Z",
-    "product": "Intel Core Ultra 5 245KF - Version tray",
-    "image": "https://media.materiel.net/r250/products/MN0006181746.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 259.95,
@@ -3712,10 +3692,50 @@
     "lastSeen": "2026-12-19T21:36:29Z",
     "product": "Intel Core Ultra 5 245KF (4.2 GHz / 5.2 GHz) - Version tray",
     "image": "https://media.ldlc.com/r150/ld/products/00/06/17/94/LD0006179405.jpg"
+   },
+   {
+    "shop": "morele.net",
+    "price": 786.38,
+    "currency": "PLN",
+    "url": "https://www.morele.net/procesor-intel-core-ultra-5-245kf-3-6-ghz-24-mb-box-bx80768245kf-14201770/",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Procesor Intel Core Ultra 5 245KF, 3.6 GHz, 24 MB, BOX (BX80768245KF)",
+    "image": "https://images.morele.net/i256/14201770_3_i256.jpg"
+   },
+   {
+    "shop": "morele.net",
+    "price": 867.58,
+    "currency": "PLN",
+    "url": "https://www.morele.net/procesor-intel-core-ultra-5-245kf-3-6-ghz-24-mb-oem-at8076806414-14415023/",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Procesor Intel Core Ultra 5 245KF, 3.6 GHz, 24 MB, OEM (AT8076806414)",
+    "image": "https://images.morele.net/i256/14415023_1_i256.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 259.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202409200038.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel Core Ultra 5 245KF",
+    "image": "https://media.materiel.net/r250/products/MN0006176547.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 239.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202410150118.html",
+    "inStock": false,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel Core Ultra 5 245KF - Version tray",
+    "image": "https://media.materiel.net/r250/products/MN0006181746.jpg"
    }
   ],
   "image": "images/cpus-intel-core-ultra-5-245kf.jpg",
-  "lastUpdated": "2026-12-19T22:14:14Z"
+  "lastUpdated": "2026-12-20T05:28:45Z"
  },
  {
   "id": "xeonw93495x",
@@ -3732,11 +3752,11 @@
   "prices": [
    {
     "shop": "morele.net",
-    "price": 15060.99,
+    "price": 14948.99,
     "currency": "PLN",
     "url": "https://www.morele.net/procesor-serwerowy-intel-intel-xeon-w7-2495x-procesor-2-5-ghz-45-mb-smart-cache-13113532/",
     "inStock": true,
-    "lastSeen": "2026-12-18T22:19:26Z",
+    "lastSeen": "2026-12-20T05:28:45Z",
     "product": "Procesor serwerowy Intel Intel Xeon w7-2495X procesor 2,5 GHz 45 MB Smart Cache",
     "image": "https://images.morele.net/i256/13113532_0_i256.jpg"
    },
@@ -3746,13 +3766,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0CRG5CQ7R?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:18:28Z",
+    "lastSeen": "2026-12-20T06:12:30Z",
     "product": "Intel Xeon w7-2495X 24C/48T 2.50-4.80GHz Tray - PK8071305126600 : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-19T22:18:28Z"
+  "lastUpdated": "2026-12-20T06:12:30Z"
  },
  {
   "id": "xeonw52455x",
@@ -3768,36 +3788,6 @@
   "priceMin": 2062.25,
   "prices": [
    {
-    "shop": "morele.net",
-    "price": 21570.99,
-    "currency": "PLN",
-    "url": "https://www.morele.net/procesor-amd-ryzen-threadripper-7980x-3-2-ghz-256-mb-box-100-100001350wof-13145979/",
-    "inStock": true,
-    "lastSeen": "2026-12-18T22:19:26Z",
-    "product": "Procesor AMD Ryzen Threadripper 7980X, 3.2 GHz, 256 MB, BOX (100-100001350WOF)",
-    "image": "https://images.morele.net/i256/13145979_2_i256.jpg"
-   },
-   {
-    "shop": "morele.net",
-    "price": 25633.69,
-    "currency": "PLN",
-    "url": "https://www.morele.net/procesor-amd-ryzen-threadripper-7980x-3-2-ghz-256-mb-oem-100-000001350-13145952/",
-    "inStock": true,
-    "lastSeen": "2026-12-18T22:19:26Z",
-    "product": "Procesor AMD Ryzen Threadripper 7980X, 3.2 GHz, 256 MB, OEM (100-000001350)",
-    "image": "https://images.morele.net/i256/13145952_0_i256.jpg"
-   },
-   {
-    "shop": "amazon.fr",
-    "price": 3578.48,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B0CK2R6DVS?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-12-19T13:09:45Z",
-    "product": "AMD Ryzen Threadrippe 7980X Processeur (64 Coeurs/128 Threads, 350W TDP, Socket SP6, Cache 320 MO, jusqu'à 5.1Ghz Fréquence Boost, Pas de Ventilateur)",
-    "image": null
-   },
-   {
     "shop": "amazon.de",
     "price": 3352.1,
     "currency": "EUR",
@@ -3806,16 +3796,6 @@
     "lastSeen": "2026-12-19T13:14:57Z",
     "product": "AMD Ryzen Threadripper 7980X",
     "image": null
-   },
-   {
-    "shop": "materiel.net",
-    "price": 5199.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202310180054.html",
-    "inStock": false,
-    "lastSeen": "2026-12-19T21:36:29Z",
-    "product": "AMD Ryzen Threadripper 7980X",
-    "image": "https://media.materiel.net/r900/products/MN0006085180.jpg"
    },
    {
     "shop": "ldlc.com",
@@ -3848,12 +3828,52 @@
     "image": null
    },
    {
+    "shop": "morele.net",
+    "price": 21572.99,
+    "currency": "PLN",
+    "url": "https://www.morele.net/procesor-amd-ryzen-threadripper-7980x-3-2-ghz-256-mb-box-100-100001350wof-13145979/",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Procesor AMD Ryzen Threadripper 7980X, 3.2 GHz, 256 MB, BOX (100-100001350WOF)",
+    "image": "https://images.morele.net/i256/13145979_2_i256.jpg"
+   },
+   {
+    "shop": "morele.net",
+    "price": 26048.98,
+    "currency": "PLN",
+    "url": "https://www.morele.net/procesor-amd-ryzen-threadripper-7980x-3-2-ghz-256-mb-oem-100-000001350-13145952/",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Procesor AMD Ryzen Threadripper 7980X, 3.2 GHz, 256 MB, OEM (100-000001350)",
+    "image": "https://images.morele.net/i256/13145952_0_i256.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 5199.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202310180054.html",
+    "inStock": false,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen Threadripper 7980X",
+    "image": "https://media.materiel.net/r900/products/MN0006085180.jpg"
+   },
+   {
+    "shop": "amazon.fr",
+    "price": 3512.25,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B0CK2R6DVS?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:59:45Z",
+    "product": "AMD Ryzen Threadrippe 7980X Processeur (64 Coeurs/128 Threads, 350W TDP, Socket SP6, Cache 320 MO, jusqu'à 5.1Ghz Fréquence Boost, Pas de Ventilateur)",
+    "image": null
+   },
+   {
     "shop": "amazon.es",
     "price": 2062.25,
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0CK2R6DVS?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:06:11Z",
+    "lastSeen": "2026-12-20T06:04:46Z",
     "product": "AMD Ryzen Threadripper 7980X Procesador (64 núcleos/128 threads, 350W TDP, Socket SP6, 320MB Caché, Reloj de aumento máx. hasta 5,1 Ghz, sin ventilador)",
     "image": null
    },
@@ -3863,49 +3883,19 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0CK2R6DVS?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:20:07Z",
+    "lastSeen": "2026-12-20T06:14:18Z",
     "product": "AMD Ryzen™ Threadripper™ 7980X 64-Core, 128-Thread Processor : Electronics",
     "image": null
    }
   ],
   "image": "images/cpus-tr7980x.jpg",
-  "lastUpdated": "2026-12-19T22:20:07Z"
+  "lastUpdated": "2026-12-20T06:14:18Z"
  },
  {
   "id": "tr7970x",
   "name": "Ryzen Threadripper 7970X",
   "priceMin": 1446.07,
   "prices": [
-   {
-    "shop": "morele.net",
-    "price": 9900.13,
-    "currency": "PLN",
-    "url": "https://www.morele.net/procesor-amd-ryzen-threadripper-7970x-4-0-ghz-128-mb-box-100-100001351wof-13145978/",
-    "inStock": true,
-    "lastSeen": "2026-12-18T22:19:26Z",
-    "product": "Procesor AMD Ryzen Threadripper 7970X, 4.0 GHz, 128 MB, BOX (100-100001351WOF)",
-    "image": "https://images.morele.net/i256/13145978_2_i256.jpg"
-   },
-   {
-    "shop": "morele.net",
-    "price": 12753.11,
-    "currency": "PLN",
-    "url": "https://www.morele.net/procesor-amd-ryzen-threadripper-7970x-4-0-ghz-128-mb-oem-100-000001351-13145950/",
-    "inStock": true,
-    "lastSeen": "2026-12-18T22:19:26Z",
-    "product": "Procesor AMD Ryzen Threadripper 7970X, 4.0 GHz, 128 MB, OEM (100-000001351)",
-    "image": "https://images.morele.net/i256/13145950_0_i256.jpg"
-   },
-   {
-    "shop": "amazon.it",
-    "price": 2172.43,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B0CK2W3WFP?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-12-19T13:10:15Z",
-    "product": "Processore AMD Ryzen Threadripper 7970X (32 cores/64 threads, 350W TDP, SP6 Socket, 160MB cache, Boost di Frequenza fino a 5,3 Ghz max, senza ventole)",
-    "image": null
-   },
    {
     "shop": "amazon.de",
     "price": 2119.35,
@@ -3915,16 +3905,6 @@
     "lastSeen": "2026-12-19T13:14:39Z",
     "product": "AMD Ryzen Threadripper 7970X",
     "image": null
-   },
-   {
-    "shop": "materiel.net",
-    "price": 2499.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202310180053.html",
-    "inStock": false,
-    "lastSeen": "2026-12-19T21:36:29Z",
-    "product": "AMD Ryzen Threadripper 7970X",
-    "image": "https://media.materiel.net/r900/products/MN0006085176.jpg"
    },
    {
     "shop": "ldlc.com",
@@ -3937,16 +3917,6 @@
     "image": "https://media.ldlc.com/r1600/ld/products/00/06/08/12/LD0006081293_0006081346.jpg"
    },
    {
-    "shop": "amazon.es",
-    "price": 2159.46,
-    "currency": "EUR",
-    "url": "https://www.amazon.es/dp/B0CK2W3WFP?tag=fraym08-21",
-    "inStock": true,
-    "lastSeen": "2026-12-19T22:08:20Z",
-    "product": "AMD Ryzen Threadripper 7970X Procesador (32 núcleos/64 threads, 350W TDP, Socket SP6, 160MB Caché, Reloj de aumento máx. hasta 5,3 Ghz, sin ventilador)",
-    "image": null
-   },
-   {
     "shop": "amazon.co.uk",
     "price": 1243.62,
     "currency": "GBP",
@@ -3957,44 +3927,74 @@
     "image": null
    },
    {
+    "shop": "morele.net",
+    "price": 9898.24,
+    "currency": "PLN",
+    "url": "https://www.morele.net/procesor-amd-ryzen-threadripper-7970x-4-0-ghz-128-mb-box-100-100001351wof-13145978/",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Procesor AMD Ryzen Threadripper 7970X, 4.0 GHz, 128 MB, BOX (100-100001351WOF)",
+    "image": "https://images.morele.net/i256/13145978_2_i256.jpg"
+   },
+   {
+    "shop": "morele.net",
+    "price": 12709.76,
+    "currency": "PLN",
+    "url": "https://www.morele.net/procesor-amd-ryzen-threadripper-7970x-4-0-ghz-128-mb-oem-100-000001351-13145950/",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Procesor AMD Ryzen Threadripper 7970X, 4.0 GHz, 128 MB, OEM (100-000001351)",
+    "image": "https://images.morele.net/i256/13145950_0_i256.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 2499.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202310180053.html",
+    "inStock": false,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "AMD Ryzen Threadripper 7970X",
+    "image": "https://media.materiel.net/r900/products/MN0006085176.jpg"
+   },
+   {
+    "shop": "amazon.it",
+    "price": 2157.63,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B0CK2W3WFP?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:59:23Z",
+    "product": "Processore AMD Ryzen Threadripper 7970X (32 cores/64 threads, 350W TDP, SP6 Socket, 160MB cache, Boost di Frequenza fino a 5,3 Ghz max, senza ventole)",
+    "image": null
+   },
+   {
+    "shop": "amazon.es",
+    "price": 2148.0,
+    "currency": "EUR",
+    "url": "https://www.amazon.es/dp/B0CK2W3WFP?tag=fraym08-21",
+    "inStock": true,
+    "lastSeen": "2026-12-20T06:06:40Z",
+    "product": "AMD Ryzen Threadripper 7970X Procesador (32 núcleos/64 threads, 350W TDP, Socket SP6, 160MB Caché, Reloj de aumento máx. hasta 5,3 Ghz, sin ventilador)",
+    "image": null
+   },
+   {
     "shop": "amazon.com",
-    "price": 1891.74,
+    "price": 1879.8,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0CK2W3WFP?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:18:04Z",
+    "lastSeen": "2026-12-20T06:12:03Z",
     "product": "AMD Ryzen™ Threadripper™ 7970X 32-Core, 64-Thread Processor : Electronics",
     "image": null
    }
   ],
   "image": "images/cpus-tr7970x.jpg",
-  "lastUpdated": "2026-12-19T22:18:04Z"
+  "lastUpdated": "2026-12-20T06:12:03Z"
  },
  {
   "id": "tr7960x",
   "name": "Ryzen Threadripper 7960X",
   "priceMin": 976.59,
   "prices": [
-   {
-    "shop": "morele.net",
-    "price": 6371.26,
-    "currency": "PLN",
-    "url": "https://www.morele.net/procesor-amd-ryzen-threadripper-7960x-4-2-ghz-128-mb-box-100-100001352wof-13145848/",
-    "inStock": true,
-    "lastSeen": "2026-12-18T22:19:26Z",
-    "product": "Procesor AMD Ryzen Threadripper 7960X, 4.2 GHz, 128 MB, BOX (100-100001352WOF)",
-    "image": "https://images.morele.net/i256/13145848_3_i256.jpg"
-   },
-   {
-    "shop": "morele.net",
-    "price": 6595.99,
-    "currency": "PLN",
-    "url": "https://www.morele.net/procesor-amd-ryzen-threadripper-7960x-4-2-ghz-128-mb-oem-100-000001352-13145947/",
-    "inStock": true,
-    "lastSeen": "2026-12-18T22:19:26Z",
-    "product": "Procesor AMD Ryzen Threadripper 7960X, 4.2 GHz, 128 MB, OEM (100-000001352)",
-    "image": "https://images.morele.net/i256/13145947_0_i256.jpg"
-   },
    {
     "shop": "amazon.it",
     "price": 1476.78,
@@ -4006,44 +4006,44 @@
     "image": null
    },
    {
+    "shop": "morele.net",
+    "price": 6352.86,
+    "currency": "PLN",
+    "url": "https://www.morele.net/procesor-amd-ryzen-threadripper-7960x-4-2-ghz-128-mb-box-100-100001352wof-13145848/",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Procesor AMD Ryzen Threadripper 7960X, 4.2 GHz, 128 MB, BOX (100-100001352WOF)",
+    "image": "https://images.morele.net/i256/13145848_3_i256.jpg"
+   },
+   {
+    "shop": "morele.net",
+    "price": 6736.53,
+    "currency": "PLN",
+    "url": "https://www.morele.net/procesor-amd-ryzen-threadripper-7960x-4-2-ghz-128-mb-oem-100-000001352-13145947/",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Procesor AMD Ryzen Threadripper 7960X, 4.2 GHz, 128 MB, OEM (100-000001352)",
+    "image": "https://images.morele.net/i256/13145947_0_i256.jpg"
+   },
+   {
     "shop": "amazon.com",
     "price": 1054.72,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0CK2VGBSQ?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:16:32Z",
+    "lastSeen": "2026-12-20T06:10:22Z",
     "product": "AMD Ryzen™ Threadripper™ 7960X 24-Core, 48-Thread Processor : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-19T22:16:32Z"
+  "lastUpdated": "2026-12-20T06:10:22Z"
  },
  {
   "id": "trpro7995wx",
   "name": "Ryzen Threadripper PRO 7995WX",
   "priceMin": 7037.03,
   "prices": [
-   {
-    "shop": "morele.net",
-    "price": 52860.36,
-    "currency": "PLN",
-    "url": "https://www.morele.net/procesor-amd-ryzen-threadripper-pro-7995wx-2-5-ghz-384-mb-box-100-100000884wof-13145948/",
-    "inStock": true,
-    "lastSeen": "2026-12-18T22:19:26Z",
-    "product": "Procesor AMD Ryzen Threadripper Pro 7995WX, 2.5 GHz, 384 MB, BOX (100-100000884WOF)",
-    "image": "https://images.morele.net/i256/13145948_1_i256.jpg"
-   },
-   {
-    "shop": "morele.net",
-    "price": 54425.43,
-    "currency": "PLN",
-    "url": "https://www.morele.net/procesor-amd-ryzen-threadripper-pro-7995wx-2-5-ghz-384-mb-oem-100-000000884-13180348/",
-    "inStock": true,
-    "lastSeen": "2026-12-18T22:19:26Z",
-    "product": "Procesor AMD Ryzen Threadripper Pro 7995WX, 2.5 GHz, 384 MB, OEM (100-000000884)",
-    "image": "https://images.morele.net/i256/13180348_0_i256.jpg"
-   },
    {
     "shop": "amazon.fr",
     "price": 11253.79,
@@ -4055,18 +4055,38 @@
     "image": null
    },
    {
+    "shop": "morele.net",
+    "price": 53083.06,
+    "currency": "PLN",
+    "url": "https://www.morele.net/procesor-amd-ryzen-threadripper-pro-7995wx-2-5-ghz-384-mb-box-100-100000884wof-13145948/",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Procesor AMD Ryzen Threadripper Pro 7995WX, 2.5 GHz, 384 MB, BOX (100-100000884WOF)",
+    "image": "https://images.morele.net/i256/13145948_1_i256.jpg"
+   },
+   {
+    "shop": "morele.net",
+    "price": 53641.76,
+    "currency": "PLN",
+    "url": "https://www.morele.net/procesor-amd-ryzen-threadripper-pro-7995wx-2-5-ghz-384-mb-oem-100-000000884-13180348/",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Procesor AMD Ryzen Threadripper Pro 7995WX, 2.5 GHz, 384 MB, OEM (100-000000884)",
+    "image": "https://images.morele.net/i256/13180348_0_i256.jpg"
+   },
+   {
     "shop": "amazon.com",
     "price": 7599.99,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0CK2ZQJZ6?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:18:43Z",
+    "lastSeen": "2026-12-20T06:12:46Z",
     "product": "AMD Ryzen™ Threadripper™ PRO 7995WX 96-Core, 192-Thread Processor : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-19T22:18:43Z"
+  "lastUpdated": "2026-12-20T06:12:46Z"
  },
  {
   "id": "amd-ryzen-3-3100",
@@ -4094,16 +4114,6 @@
     "image": null
    },
    {
-    "shop": "amazon.it",
-    "price": 99.97,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B0876Y2TMZ?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-12-19T13:12:53Z",
-    "product": "AMD Ryzen 3 3100 Processore (4C/8T, 18 MB Cache, 3.9 GHz Max Boost)",
-    "image": null
-   },
-   {
     "shop": "amazon.es",
     "price": 99.97,
     "currency": "EUR",
@@ -4112,10 +4122,20 @@
     "lastSeen": "2026-12-19T22:09:49Z",
     "product": "AMD Ryzen 3 3100 - Procesador (4C/8T, 18MB Cache, 3.9 GHz MAX Boost)",
     "image": null
+   },
+   {
+    "shop": "amazon.it",
+    "price": 99.97,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B0876Y2TMZ?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-12-20T06:01:25Z",
+    "product": "AMD Ryzen 3 3100 Processore (4C/8T, 18 MB Cache, 3.9 GHz Max Boost)",
+    "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-19T22:09:49Z"
+  "lastUpdated": "2026-12-20T06:01:25Z"
  },
  {
   "id": "amd-ryzen-3-3300x",
@@ -4158,13 +4178,13 @@
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0876YS2T4?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:13:41Z",
+    "lastSeen": "2026-12-20T06:08:51Z",
     "product": "AMD Ryzen 3 3300X - Procesador (4C/8T, 18 MB Cache, 4.3 GHz MAX Boost)",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-19T22:13:41Z"
+  "lastUpdated": "2026-12-20T06:08:51Z"
  },
  {
   "id": "amd-ryzen-5-5600g",
@@ -4277,16 +4297,6 @@
   "priceMin": 194.97,
   "prices": [
    {
-    "shop": "amazon.es",
-    "price": 204.97,
-    "currency": "EUR",
-    "url": "https://www.amazon.es/dp/B08669ZRP7?tag=fraym08-21",
-    "inStock": true,
-    "lastSeen": "2026-12-19T13:17:30Z",
-    "product": "AMD Ryzen 7 3800X - 3.9 GHz - 8 c(16 roscas - 32 MB caché - Socket AM4)",
-    "image": null
-   },
-   {
     "shop": "amazon.de",
     "price": 194.97,
     "currency": "EUR",
@@ -4295,10 +4305,20 @@
     "lastSeen": "2026-12-19T22:11:13Z",
     "product": "AMD Ryzen 7 3800X – 3,9 GHz – 8 Kerne – 16 Gewinde – 32 MB Cache – Sockel AM4 – Box",
     "image": null
+   },
+   {
+    "shop": "amazon.es",
+    "price": 204.97,
+    "currency": "EUR",
+    "url": "https://www.amazon.es/dp/B08669ZRP7?tag=fraym08-21",
+    "inStock": true,
+    "lastSeen": "2026-12-20T06:02:33Z",
+    "product": "AMD Ryzen 7 3800X - 3.9 GHz - 8 c(16 roscas - 32 MB caché - Socket AM4)",
+    "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-19T22:11:13Z"
+  "lastUpdated": "2026-12-20T06:02:33Z"
  },
  {
   "id": "amd-ryzen-9-7900x3d",
@@ -4354,16 +4374,6 @@
   "priceMin": 127.87,
   "prices": [
    {
-    "shop": "amazon.it",
-    "price": 149.97,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B0BXGZHCK2?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-12-19T13:10:29Z",
-    "product": "Intel S1200 Core i5 10400F VASSOIO 6x2,9 65W GEN10",
-    "image": null
-   },
-   {
     "shop": "amazon.de",
     "price": 139.97,
     "currency": "EUR",
@@ -4384,18 +4394,28 @@
     "image": null
    },
    {
+    "shop": "amazon.it",
+    "price": 149.97,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B0BXGZHCK2?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:59:36Z",
+    "product": "Intel S1200 Core i5 10400F VASSOIO 6x2,9 65W GEN10",
+    "image": null
+   },
+   {
     "shop": "amazon.es",
     "price": 149.97,
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0BXGZHCK2?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:13:17Z",
+    "lastSeen": "2026-12-20T06:08:42Z",
     "product": "Intel Bandeja S1200 Core i5 10400F 6x2,9 65W GEN10",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-19T22:13:17Z"
+  "lastUpdated": "2026-12-20T06:08:42Z"
  },
  {
   "id": "i5_13400f",
@@ -4438,13 +4458,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0BQ6BRL4T?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:18:51Z",
+    "lastSeen": "2026-12-20T06:12:54Z",
     "product": "Boxed INTEL I5-13400F 20M Cache, UP to 4.60GHZ : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-19T22:18:51Z"
+  "lastUpdated": "2026-12-20T06:12:54Z"
  },
  {
   "id": "i7_10700k",
@@ -4477,13 +4497,13 @@
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B086ML4XSB?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:13:02Z",
+    "lastSeen": "2026-12-20T06:08:35Z",
     "product": "Intel Core i7-10700K - Procesador de sobremesa (8 núcleos hasta 5,1 GHz Desbloqueado LGA1200 (Intel 400 Series Chipset) 125W (BX8070110700K)",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-19T22:13:02Z"
+  "lastUpdated": "2026-12-20T06:08:35Z"
  },
  {
   "id": "i7_11700k",
@@ -4516,18 +4536,18 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B08TX5KL5T?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:17:46Z",
+    "lastSeen": "2026-12-20T06:11:44Z",
     "product": "Intel CORE Processor I7-11700K 3.6GHZ (TURBE 5.00GHZ) Cache 16MB 8 NUCLEOS 16 Threads 11th GER LGA 1200 BX8070811700K : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-19T22:17:46Z"
+  "lastUpdated": "2026-12-20T06:11:44Z"
  },
  {
   "id": "i9_13900k",
   "name": "Core i9-13900K",
-  "priceMin": 555.55,
+  "priceMin": 369.44,
   "prices": [
    {
     "shop": "morele.net",
@@ -4541,33 +4561,23 @@
    },
    {
     "shop": "amazon.com",
-    "price": 599.99,
+    "price": 399.0,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0BG67ZG5R?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:20:38Z",
+    "lastSeen": "2026-12-20T06:14:51Z",
     "product": "Intel Core i9 13900K CPU 4.3GHz (5.8GHz Turbo) 13th Gen LGA1700 24-Cores 32-Threads 36MB 125W UHD Graphic 770 Unlocked Retail Raptor Lake no Fan : Electronics",
     "image": null
    }
   ],
   "image": "images/cpus-i9_13900k.jpg",
-  "lastUpdated": "2026-12-19T22:20:38Z"
+  "lastUpdated": "2026-12-20T06:14:51Z"
  },
  {
   "id": "intel-core-i3-10100f",
   "name": "Core i3-10100F",
   "priceMin": 74.88,
   "prices": [
-   {
-    "shop": "morele.net",
-    "price": 322.0,
-    "currency": "PLN",
-    "url": "https://www.morele.net/procesor-intel-core-i3-10100f-3-6-ghz-6-mb-box-bx8070110100f-5944564/",
-    "inStock": true,
-    "lastSeen": "2026-12-18T22:19:26Z",
-    "product": "Procesor Intel Core i3-10100F, 3.6 GHz, 6 MB, BOX (BX8070110100F)",
-    "image": "https://images.morele.net/i256/5944564_2_i256.jpg"
-   },
    {
     "shop": "amazon.fr",
     "price": 183.01,
@@ -4609,18 +4619,28 @@
     "image": null
    },
    {
+    "shop": "morele.net",
+    "price": 322.0,
+    "currency": "PLN",
+    "url": "https://www.morele.net/procesor-intel-core-i3-10100f-3-6-ghz-6-mb-box-bx8070110100f-5944564/",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Procesor Intel Core i3-10100F, 3.6 GHz, 6 MB, BOX (BX8070110100F)",
+    "image": "https://images.morele.net/i256/5944564_2_i256.jpg"
+   },
+   {
     "shop": "amazon.com",
     "price": 108.02,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B08LKJPR5X?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:15:51Z",
+    "lastSeen": "2026-12-20T06:09:41Z",
     "product": "Intel CPU BX8070110100F Core i3-10100F / 3.6GHz / 6MB LGA1200 4C / 8T : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-19T22:15:51Z"
+  "lastUpdated": "2026-12-20T06:09:41Z"
  },
  {
   "id": "intel-core-i5-11400f",
@@ -4635,16 +4655,6 @@
     "inStock": true,
     "lastSeen": "2026-12-19T13:09:46Z",
     "product": "CPU/Core i5-11400F 2,60 GHz LGA1200 Tray",
-    "image": null
-   },
-   {
-    "shop": "amazon.fr",
-    "price": 344.11,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B093Z4DCHQ?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-12-19T13:12:19Z",
-    "product": "Intel Core i5-11400F processeur 2,6 GHz 12 Mo Smart Cache",
     "image": null
    },
    {
@@ -4668,34 +4678,34 @@
     "image": null
    },
    {
+    "shop": "amazon.fr",
+    "price": 344.11,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B093Z4DCHQ?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-12-20T06:01:10Z",
+    "product": "Intel Core i5-11400F processeur 2,6 GHz 12 Mo Smart Cache",
+    "image": null
+   },
+   {
     "shop": "amazon.com",
     "price": 249.95,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B093Z4DCHQ?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:17:06Z",
+    "lastSeen": "2026-12-20T06:10:59Z",
     "product": "Intel CPU/Core i5-11400F 2.60GHZ LGA1200 Tray : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-19T22:17:06Z"
+  "lastUpdated": "2026-12-20T06:10:59Z"
  },
  {
   "id": "intel-core-i5-11600k",
   "name": "Core i5-11600K",
   "priceMin": 249.95,
   "prices": [
-   {
-    "shop": "amazon.it",
-    "price": 279.97,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B091CTD16T?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-12-19T13:09:44Z",
-    "product": "Intel Core i5 11600K 3.9Ghz 12MB LGA 1200 BOX",
-    "image": null
-   },
    {
     "shop": "amazon.co.uk",
     "price": 481.89,
@@ -4727,18 +4737,28 @@
     "image": null
    },
    {
+    "shop": "amazon.it",
+    "price": 279.97,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B091CTD16T?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:58:59Z",
+    "product": "Intel Core i5 11600K 3.9Ghz 12MB LGA 1200 BOX",
+    "image": null
+   },
+   {
     "shop": "amazon.com",
     "price": 269.95,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B091CTD16T?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:17:17Z",
+    "lastSeen": "2026-12-20T06:11:12Z",
     "product": "INTEL CORP. BX8070811600K Core i5-11600K Processor : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-19T22:17:17Z"
+  "lastUpdated": "2026-12-20T06:11:12Z"
  },
  {
   "id": "intel-core-i7-10700",
@@ -4781,23 +4801,23 @@
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0883NPRL9?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:14:43Z",
+    "lastSeen": "2026-12-20T06:09:22Z",
     "product": "Intel Core i7-10700 - Procesador (2,90 GHz; Casquillo LGA1200; Caja de 65 W)",
     "image": null
    },
    {
     "shop": "amazon.com",
-    "price": 349.99,
+    "price": 374.01,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0883NPRL9?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:17:32Z",
+    "lastSeen": "2026-12-20T06:11:28Z",
     "product": "Intel CORE I7-10700 Processor 2.9GHZ Cache 16MB 8 NUCLEOS 16 Threads 10th Generation LGA 1200 BX8070110700 : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-19T22:17:32Z"
+  "lastUpdated": "2026-12-20T06:11:28Z"
  },
  {
   "id": "intel-core-i9-10900k",
@@ -4840,7 +4860,7 @@
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0883NZC43?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:12:45Z",
+    "lastSeen": "2026-12-20T06:08:29Z",
     "product": "Intel Core i9-10900K (Punto de Base: 3,70 GHz; zócalo: LGA1200; 125 W) Box",
     "image": null
    },
@@ -4850,13 +4870,13 @@
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0883NZC43?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:16:16Z",
+    "lastSeen": "2026-12-20T06:10:03Z",
     "product": "Intel BX8070110900K Core i9-10900K (Basistakt: 3,70GHz; Sockel: LGA1200; 125Watt) Box : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-19T22:16:16Z"
+  "lastUpdated": "2026-12-20T06:10:03Z"
  },
  {
   "id": "intel-core-i9-13900ks",
@@ -4874,26 +4894,6 @@
     "image": null
    },
    {
-    "shop": "amazon.it",
-    "price": 649.97,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B0BVKX19C3?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-12-19T13:12:20Z",
-    "product": "CPU INTEL Raptor Lake i9-13900KS 3.2G (6.0G turbo) 24Core 36MB LGA1700",
-    "image": null
-   },
-   {
-    "shop": "amazon.es",
-    "price": 649.97,
-    "currency": "EUR",
-    "url": "https://www.amazon.es/dp/B0BVKX19C3?tag=fraym08-21",
-    "inStock": true,
-    "lastSeen": "2026-12-19T22:14:24Z",
-    "product": "Intel Core i9-13900KS 3,20 GHz (Raptor Lake) Sockel 1700 - Boxed",
-    "image": null
-   },
-   {
     "shop": "amazon.de",
     "price": 649.97,
     "currency": "EUR",
@@ -4904,18 +4904,38 @@
     "image": null
    },
    {
+    "shop": "amazon.it",
+    "price": 649.97,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B0BVKX19C3?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-12-20T06:01:03Z",
+    "product": "CPU INTEL Raptor Lake i9-13900KS 3.2G (6.0G turbo) 24Core 36MB LGA1700",
+    "image": null
+   },
+   {
+    "shop": "amazon.es",
+    "price": 649.97,
+    "currency": "EUR",
+    "url": "https://www.amazon.es/dp/B0BVKX19C3?tag=fraym08-21",
+    "inStock": true,
+    "lastSeen": "2026-12-20T06:09:16Z",
+    "product": "Intel Core i9-13900KS 3,20 GHz (Raptor Lake) Sockel 1700 - Boxed",
+    "image": null
+   },
+   {
     "shop": "amazon.com",
     "price": 568.0,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0BVKX19C3?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:18:56Z",
+    "lastSeen": "2026-12-20T06:13:00Z",
     "product": "Intel Core i9-13900KS 3.20 GHz (Raptor Lake) Sockel 1700 Boxed : Electronics",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-19T22:18:56Z"
+  "lastUpdated": "2026-12-20T06:13:00Z"
  },
  {
   "id": "r9_5900x",
@@ -4994,13 +5014,13 @@
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0BTRH9MNS?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:13:58Z",
+    "lastSeen": "2026-12-20T06:08:59Z",
     "product": "AMD Ryzen 9 7950X3D Procesador con tecnología 3D V-Cache (tarjeta gráfica Radeon integrada, 16 núcleos/32 threads, 120W TDP,Socket AM5,144MB Caché, Reloj de aumento máx. hasta 5.7GHz, sin ventilador)",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-19T22:13:58Z"
+  "lastUpdated": "2026-12-20T06:08:59Z"
  },
  {
   "id": "amd-ryzen-9-5950x",
@@ -5061,16 +5081,6 @@
   "priceMin": 326.95,
   "prices": [
    {
-    "shop": "materiel.net",
-    "price": 326.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202208310018.html",
-    "inStock": true,
-    "lastSeen": "2026-12-19T21:36:29Z",
-    "product": "Intel Core i5 13600K",
-    "image": "https://media.materiel.net/r900/products/MN0005983025.jpg"
-   },
-   {
     "shop": "ldlc.com",
     "price": 326.95,
     "currency": "EUR",
@@ -5081,18 +5091,28 @@
     "image": "https://media.ldlc.com/r1600/ld/products/00/05/98/21/LD0005982181.jpg"
    },
    {
+    "shop": "materiel.net",
+    "price": 326.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202208310018.html",
+    "inStock": true,
+    "lastSeen": "2026-12-20T05:28:45Z",
+    "product": "Intel Core i5 13600K",
+    "image": "https://media.materiel.net/r900/products/MN0005983025.jpg"
+   },
+   {
     "shop": "amazon.com",
     "price": 369.95,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0BS98MM6K?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-19T22:16:05Z",
+    "lastSeen": "2026-12-20T06:09:51Z",
     "product": "Intel Core i5-13600K 6C+8c/20T 3.50-5.10GHz Tray - CM8071504821005 : Electronics",
     "image": null
    }
   ],
   "image": "images/cpus-i5_13600k.jpg",
-  "lastUpdated": "2026-12-19T22:16:05Z"
+  "lastUpdated": "2026-12-20T06:09:51Z"
  },
  {
   "id": "i7_13700k",

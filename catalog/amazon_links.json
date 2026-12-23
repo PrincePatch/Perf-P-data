@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T15:20:55Z",
+ "generated": "2026-12-23T00:18:55Z",
  "markets": [
   "amazon.fr",
   "amazon.de",
@@ -9,8 +9,8 @@
   "amazon.com",
   "amazon.com.au"
  ],
- "nativeLinks": 2181,
- "onelinkLinks": 1284,
+ "nativeLinks": 2179,
+ "onelinkLinks": 1286,
  "note": "Liens d'affiliation Amazon pre-calcules vers la FICHE PRODUIT (/dp/<ASIN>), utilises par l'app quand aucune offre Amazon verifiee n'est disponible. ASIN valides sur la fiche Amazon elle-meme ; les marketplaces sans fiche recoivent le lien d'une marketplace voisine, OneLink redirigeant l'acheteur.",
  "items": {
   "gpus": {
@@ -5655,15 +5655,14 @@
     "asin": "B073SB2MXT",
     "product": "WD Blue 3D NAND Internal SSD M.2 SATA - 1 TB, Blue - High Performance",
     "native": [
-     "amazon.es",
      "amazon.it",
      "amazon.co.uk",
      "amazon.com"
     ],
     "links": {
-     "amazon.fr": "https://www.amazon.es/dp/B073SB2MXT?tag=fraym08-21",
+     "amazon.fr": "https://www.amazon.it/dp/B073SB2MXT?tag=fraym06-21",
      "amazon.de": "https://www.amazon.it/dp/B073SB2MXT?tag=fraym06-21",
-     "amazon.es": "https://www.amazon.es/dp/B073SB2MXT?tag=fraym08-21",
+     "amazon.es": "https://www.amazon.it/dp/B073SB2MXT?tag=fraym06-21",
      "amazon.it": "https://www.amazon.it/dp/B073SB2MXT?tag=fraym06-21",
      "amazon.co.uk": "https://www.amazon.co.uk/dp/B073SB2MXT?tag=fraym0a-21",
      "amazon.com": "https://www.amazon.com/dp/B073SB2MXT?tag=fraym-20",
@@ -7479,8 +7478,7 @@
      "amazon.de",
      "amazon.it",
      "amazon.co.uk",
-     "amazon.com",
-     "amazon.com.au"
+     "amazon.com"
     ],
     "links": {
      "amazon.fr": "https://www.amazon.de/dp/B0CK8NDN1Q?tag=fraym03-21",
@@ -7489,7 +7487,7 @@
      "amazon.it": "https://www.amazon.it/dp/B0CK8NDN1Q?tag=fraym06-21",
      "amazon.co.uk": "https://www.amazon.co.uk/dp/B0CJRXX5WT?tag=fraym0a-21",
      "amazon.com": "https://www.amazon.com/dp/B0CQMSTN94?tag=fraym-20",
-     "amazon.com.au": "https://www.amazon.com.au/dp/B0CK8NDN1Q?tag=fraym-22"
+     "amazon.com.au": "https://www.amazon.com/dp/B0CQMSTN94?tag=fraym-20"
     }
    },
    "be-quiet-pure-power-12-m-650w": {

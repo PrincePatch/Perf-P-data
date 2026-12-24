@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T15:09:09Z",
+ "generated": "2026-12-24T00:20:16Z",
  "markets": [
   "amazon.fr",
   "amazon.de",
@@ -9,8 +9,8 @@
   "amazon.com",
   "amazon.com.au"
  ],
- "nativeLinks": 2178,
- "onelinkLinks": 1287,
+ "nativeLinks": 2177,
+ "onelinkLinks": 1288,
  "note": "Liens d'affiliation Amazon pre-calcules vers la FICHE PRODUIT (/dp/<ASIN>), utilises par l'app quand aucune offre Amazon verifiee n'est disponible. ASIN valides sur la fiche Amazon elle-meme ; les marketplaces sans fiche recoivent le lien d'une marketplace voisine, OneLink redirigeant l'acheteur.",
  "items": {
   "gpus": {
@@ -5351,14 +5351,13 @@
     "asin": "B00CMWRV56",
     "product": "Ddr3 16gb Pc 2133 Cl10d G.skill Kit (2x8gb) 16gab Ares (f3-2133c10D-16gab)",
     "native": [
-     "amazon.de",
-     "amazon.it"
+     "amazon.de"
     ],
     "links": {
      "amazon.fr": "https://www.amazon.de/dp/B00CMWRV56?tag=fraym03-21",
      "amazon.de": "https://www.amazon.de/dp/B00CMWRV56?tag=fraym03-21",
-     "amazon.es": "https://www.amazon.it/dp/B00CMWRV56?tag=fraym06-21",
-     "amazon.it": "https://www.amazon.it/dp/B00CMWRV56?tag=fraym06-21",
+     "amazon.es": "https://www.amazon.de/dp/B00CMWRV56?tag=fraym03-21",
+     "amazon.it": "https://www.amazon.de/dp/B00CMWRV56?tag=fraym03-21",
      "amazon.co.uk": "https://www.amazon.de/dp/B00CMWRV56?tag=fraym03-21",
      "amazon.com": "https://www.amazon.de/dp/B00CMWRV56?tag=fraym03-21",
      "amazon.com.au": "https://www.amazon.de/dp/B00CMWRV56?tag=fraym03-21"

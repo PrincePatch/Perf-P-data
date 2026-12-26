@@ -5,26 +5,6 @@
   "priceMin": 61.26,
   "prices": [
    {
-    "shop": "amazon.de",
-    "price": 61.26,
-    "currency": "EUR",
-    "url": "https://www.amazon.de/dp/B0D2MK6NML?tag=fraym03-21",
-    "inStock": true,
-    "lastSeen": "2026-12-24T07:10:52Z",
-    "product": "NZXT H5 Flow - Kompaktes Mid-Tower ATX PC-Gehäuse - Schwarz | Kompakter Midi-Tower mit 2 x 120mm Lüftern, 360mm Front-Radiator und gehärtetem Glas. Ideal für den ersten Airflow-Build.",
-    "image": null
-   },
-   {
-    "shop": "amazon.com",
-    "price": 84.99,
-    "currency": "USD",
-    "url": "https://www.amazon.com/dp/B0D2MK6NML?tag=fraym-20",
-    "inStock": true,
-    "lastSeen": "2026-12-26T07:13:48Z",
-    "product": "NZXT H5 Flow - Compact ATX Mid-Tower PC Case - Black | Compact mid-tower with 2 included 120mm fans, 360mm front radiator support, and tempered glass. A great first airflow build. : Electronics",
-    "image": null
-   },
-   {
     "shop": "morele.net",
     "price": 312.51,
     "currency": "PLN",
@@ -75,46 +55,6 @@
     "image": "https://images.morele.net/i256/12278970_13_i256.jpg"
    },
    {
-    "shop": "materiel.net",
-    "price": 79.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202407080067.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "NZXT H5 Flow - Blanc (2024)",
-    "image": "https://media.materiel.net/r250/products/MN0006180500.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 99.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202407080070.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "NZXT H5 Flow RGB - Noir (2024)",
-    "image": "https://media.materiel.net/r250/products/MN0006180564.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 99.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202407080069.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "NZXT H5 Flow RGB - Blanc (2024)",
-    "image": "https://media.materiel.net/r250/products/MN0006180581.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 79.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202407080068.html",
-    "inStock": false,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "NZXT H5 Flow - Noir (2024)",
-    "image": "https://media.materiel.net/r250/products/MN0006180533.jpg"
-   },
-   {
     "shop": "ldlc.com",
     "price": 79.95,
     "currency": "EUR",
@@ -163,26 +103,66 @@
     "lastSeen": "2026-12-26T14:11:31Z",
     "product": "NZXT H5 Flow - Compact ATX Mid-Tower PC Case - Black | Compact mid-tower with 2 included 120mm fans, 360mm front radiator support, and tempered glass. A great first airflow build.",
     "image": null
+   },
+   {
+    "shop": "materiel.net",
+    "price": 79.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202407080067.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "NZXT H5 Flow - Blanc (2024)",
+    "image": "https://media.materiel.net/r250/products/MN0006180500.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 99.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202407080070.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "NZXT H5 Flow RGB - Noir (2024)",
+    "image": "https://media.materiel.net/r250/products/MN0006180564.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 99.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202407080069.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "NZXT H5 Flow RGB - Blanc (2024)",
+    "image": "https://media.materiel.net/r250/products/MN0006180581.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 79.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202407080068.html",
+    "inStock": false,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "NZXT H5 Flow - Noir (2024)",
+    "image": "https://media.materiel.net/r250/products/MN0006180533.jpg"
+   },
+   {
+    "shop": "amazon.de",
+    "price": 61.26,
+    "currency": "EUR",
+    "url": "https://www.amazon.de/dp/B0D2MK6NML?tag=fraym03-21",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:45:06Z",
+    "product": "NZXT H5 Flow - Kompaktes Mid-Tower ATX PC-Gehäuse - Schwarz | Kompakter Midi-Tower mit 2 x 120mm Lüftern, 360mm Front-Radiator und gehärtetem Glas. Ideal für den ersten Airflow-Build.",
+    "image": null
    }
   ],
   "image": "images/cases-nzxt-h5-flow.jpg",
-  "lastUpdated": "2026-12-26T14:11:31Z"
+  "lastUpdated": "2026-12-26T22:45:06Z"
  },
  {
   "id": "nzxt-h7-flow",
   "name": "NZXT H7 Flow",
   "priceMin": 71.34,
   "prices": [
-   {
-    "shop": "amazon.de",
-    "price": 71.34,
-    "currency": "EUR",
-    "url": "https://www.amazon.de/dp/B0CV4R1TWS?tag=fraym03-21",
-    "inStock": true,
-    "lastSeen": "2026-12-24T19:37:38Z",
-    "product": "NZXT H7 Flow - Mid-Tower ATX Airflow PC-Gehäuse - Schwarz | ATX-Midi-Tower mit Airflow-Fokus. Bodenlüfter für direkte GPU-Kühlung, 420mm Front-Radiator",
-    "image": null
-   },
    {
     "shop": "morele.net",
     "price": 369.0,
@@ -222,46 +202,6 @@
     "lastSeen": "2026-12-26T13:35:43Z",
     "product": "Obudowa Nzxt H7 Flow RGB czarna (CM-H72FB-R1)",
     "image": "https://images.morele.net/i256/13254489_0_i256.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 99.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202402200030.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "NZXT H7 Flow (2024) - Noir",
-    "image": "https://media.materiel.net/r250/products/MN0006148687.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 99.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202402200029.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "NZXT H7 Flow (2024) - Blanc",
-    "image": "https://media.materiel.net/r250/products/MN0006148626.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 119.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202402200031.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "NZXT H7 Flow RGB (2024) - Blanc",
-    "image": "https://media.materiel.net/r250/products/MN0006148626_0006148692.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 119.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202402200032.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "NZXT H7 Flow RGB (2024) - Noir",
-    "image": "https://media.materiel.net/r250/products/MN0006148687_0006148697.jpg"
    },
    {
     "shop": "ldlc.com",
@@ -304,54 +244,74 @@
     "image": "https://media.ldlc.com/r150/ld/products/00/06/19/64/LD0006196446.jpg"
    },
    {
+    "shop": "materiel.net",
+    "price": 99.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202402200029.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "NZXT H7 Flow (2024) - Blanc",
+    "image": "https://media.materiel.net/r250/products/MN0006148626.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 99.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202402200030.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "NZXT H7 Flow (2024) - Noir",
+    "image": "https://media.materiel.net/r250/products/MN0006148687.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 119.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202402200031.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "NZXT H7 Flow RGB (2024) - Blanc",
+    "image": "https://media.materiel.net/r250/products/MN0006148626_0006148692.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 119.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202402200032.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "NZXT H7 Flow RGB (2024) - Noir",
+    "image": "https://media.materiel.net/r250/products/MN0006148687_0006148697.jpg"
+   },
+   {
+    "shop": "amazon.de",
+    "price": 71.34,
+    "currency": "EUR",
+    "url": "https://www.amazon.de/dp/B0CV4R1TWS?tag=fraym03-21",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:48:25Z",
+    "product": "NZXT H7 Flow - Mid-Tower ATX Airflow PC-Gehäuse - Schwarz | ATX-Midi-Tower mit Airflow-Fokus. Bodenlüfter für direkte GPU-Kühlung, 420mm Front-Radiator",
+    "image": null
+   },
+   {
     "shop": "amazon.it",
     "price": 81.89,
     "currency": "EUR",
     "url": "https://www.amazon.it/dp/B0CV4R1TWS?tag=fraym06-21",
     "inStock": true,
-    "lastSeen": "2026-12-26T14:09:10Z",
+    "lastSeen": "2026-12-26T22:48:38Z",
     "product": "NZXT H7 Flow - Case PC Mid-Tower ATX Airflow - Nero | Mid-tower ATX orientato al flusso d'aria. Ventole inferiori raffreddano la GPU, radiatore frontale 420mm, cavi ordinati.",
     "image": null
    }
   ],
   "image": "images/cases-nzxt-h7-flow.jpg",
-  "lastUpdated": "2026-12-26T14:09:10Z"
+  "lastUpdated": "2026-12-26T22:48:38Z"
  },
  {
   "id": "nzxt-h9-flow",
   "name": "NZXT H9 Flow",
   "priceMin": 96.66,
   "prices": [
-   {
-    "shop": "amazon.it",
-    "price": 106.48,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B0DQPPKNSS?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-12-26T07:11:15Z",
-    "product": "NZXT H9 Flow - Case PC ATX a Doppia Camera - Nero | Flagship ATX a doppia camera con 4 ventole incluse, radiatore 420mm su top e fronte e vetro temperato avvolgente.",
-    "image": null
-   },
-   {
-    "shop": "amazon.com",
-    "price": 168.99,
-    "currency": "USD",
-    "url": "https://www.amazon.com/dp/B0DQPPKNSS?tag=fraym-20",
-    "inStock": true,
-    "lastSeen": "2026-12-26T07:12:06Z",
-    "product": "NZXT H9 Flow - Dual-Chamber ATX PC Case - Black | Dual-chamber ATX flagship with 4 included fans, 420mm top and front radiator support, and wraparound tempered glass. : Electronics",
-    "image": null
-   },
-   {
-    "shop": "amazon.es",
-    "price": 96.69,
-    "currency": "EUR",
-    "url": "https://www.amazon.es/dp/B0DQPPKNSS?tag=fraym08-21",
-    "inStock": true,
-    "lastSeen": "2026-12-26T07:14:07Z",
-    "product": "NZXT H9 Flow - Caja PC ATX Doble Cámara - Negro | Insignia ATX de doble cámara con 4 ventiladores, soporte de radiador de 420mm arriba y frontal, y vidrio templado envolvente.",
-    "image": null
-   },
    {
     "shop": "morele.net",
     "price": 538.0,
@@ -413,26 +373,6 @@
     "image": "https://images.morele.net/i256/15294647_2_i256.jpg"
    },
    {
-    "shop": "materiel.net",
-    "price": 139.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202504300033.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "NZXT H9 Flow Blanc - 2025",
-    "image": "https://media.materiel.net/r250/products/MN0006269302.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 197.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202504300034.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "NZXT H9 Flow RGB Noir - 2025",
-    "image": "https://media.materiel.net/r250/products/MN0006269289.jpg"
-   },
-   {
     "shop": "ldlc.com",
     "price": 139.95,
     "currency": "EUR",
@@ -461,36 +401,76 @@
     "lastSeen": "2026-12-26T14:09:45Z",
     "product": "NZXT H9 Flow - Boîtier PC Double Chambre ATX - Noir | Phare ATX double chambre, 4 ventilateurs inclus, support radiateur 420mm haut et avant, verre trempé enveloppant.",
     "image": null
+   },
+   {
+    "shop": "materiel.net",
+    "price": 139.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202504300033.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "NZXT H9 Flow Blanc - 2025",
+    "image": "https://media.materiel.net/r250/products/MN0006269302.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 197.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202504300034.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "NZXT H9 Flow RGB Noir - 2025",
+    "image": "https://media.materiel.net/r250/products/MN0006269289.jpg"
+   },
+   {
+    "shop": "amazon.it",
+    "price": 106.48,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B0DQPPKNSS?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:46:17Z",
+    "product": "NZXT H9 Flow - Case PC ATX a Doppia Camera - Nero | Flagship ATX a doppia camera con 4 ventole incluse, radiatore 420mm su top e fronte e vetro temperato avvolgente.",
+    "image": null
+   },
+   {
+    "shop": "amazon.es",
+    "price": 96.69,
+    "currency": "EUR",
+    "url": "https://www.amazon.es/dp/B0DQPPKNSS?tag=fraym08-21",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:46:48Z",
+    "product": "NZXT H9 Flow - Caja PC ATX Doble Cámara - Negro | Insignia ATX de doble cámara con 4 ventiladores, soporte de radiador de 420mm arriba y frontal, y vidrio templado envolvente.",
+    "image": null
+   },
+   {
+    "shop": "amazon.co.uk",
+    "price": 88.28,
+    "currency": "GBP",
+    "url": "https://www.amazon.co.uk/dp/B0DQPPKNSS?tag=fraym0a-21",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:51:40Z",
+    "product": "NZXT H9 Flow - Dual-Chamber ATX PC Case - Black | Dual-chamber ATX flagship with 4 included fans, 420mm top and front radiator support, and wraparound tempered glass.",
+    "image": null
+   },
+   {
+    "shop": "amazon.com",
+    "price": 168.99,
+    "currency": "USD",
+    "url": "https://www.amazon.com/dp/B0DQPPKNSS?tag=fraym-20",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:54:52Z",
+    "product": "NZXT H9 Flow - Dual-Chamber ATX PC Case - Black | Dual-chamber ATX flagship with 4 included fans, 420mm top and front radiator support, and wraparound tempered glass. : Electronics",
+    "image": null
    }
   ],
   "image": "images/cases-nzxt-h9-flow.jpg",
-  "lastUpdated": "2026-12-26T14:09:45Z"
+  "lastUpdated": "2026-12-26T22:54:52Z"
  },
  {
   "id": "fractal-north",
   "name": "Fractal North",
   "priceMin": 107.4,
   "prices": [
-   {
-    "shop": "amazon.com",
-    "price": 115.99,
-    "currency": "USD",
-    "url": "https://www.amazon.com/dp/B09V8HNWW9?tag=fraym-20",
-    "inStock": true,
-    "lastSeen": "2026-12-26T07:13:28Z",
-    "product": "Fractal Design North Charcoal Black Tempered Glass Dark - Genuine Walnut Wood Front - Glass Side Panel - Two 140mm Aspect PWM Fans Included - Type C USB - ATX Airflow Mid Tower PC Gaming Case : Electronics",
-    "image": null
-   },
-   {
-    "shop": "amazon.it",
-    "price": 127.54,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B09V8HNWW9?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-12-26T07:14:35Z",
-    "product": "Fractal Design North Charcoal Black Tempered Glass Dark - Frontale in noce - Pannello laterale in vetro - Due ventole PWM Aspect da 140 mm incluse - Design interno intuitivo",
-    "image": null
-   },
    {
     "shop": "morele.net",
     "price": 680.38,
@@ -540,76 +520,6 @@
     "lastSeen": "2026-12-26T13:35:43Z",
     "product": "Obudowa Fractal Design North (FD-C-NOR1C-04)",
     "image": "https://images.morele.net/i256/12445152_0_i256.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 132.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202306050004.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "Fractal Design North Mesh - Noir",
-    "image": "https://media.materiel.net/r250/products/MN0006006183.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 132.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202609210009.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "Fractal Design North TG - Noir",
-    "image": "https://media.materiel.net/r250/products/MN0006000460.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 139.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202209060121.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "Fractal Design North TG - Noir",
-    "image": "https://media.materiel.net/r250/products/MN0006000460.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 139.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202301020063.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "Fractal Design North Mesh - Noir",
-    "image": "https://media.materiel.net/r250/products/MN0006006183.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 139.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202209060122.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "Fractal Design North TG - Blanc",
-    "image": "https://media.materiel.net/r250/products/MN0006000516.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 139.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202301020065.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "Fractal Design North Mesh - Blanc",
-    "image": "https://media.materiel.net/r250/products/MN0006006188.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 199.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202512150067.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "Fractal Design North Momentum - Noir",
-    "image": "https://media.materiel.net/r250/products/MN0006317431.jpg"
    },
    {
     "shop": "ldlc.com",
@@ -682,16 +592,6 @@
     "image": "https://media.ldlc.com/r150/ld/products/00/06/31/75/LD0006317513.jpg"
    },
    {
-    "shop": "amazon.es",
-    "price": 123.93,
-    "currency": "EUR",
-    "url": "https://www.amazon.es/dp/B09V8HNWW9?tag=fraym08-21",
-    "inStock": true,
-    "lastSeen": "2026-12-26T14:17:19Z",
-    "product": "Fractal Design North Charcoal Black Tempered Glass Dark - Frente de Madera de Nogal - Panel Lateral de Vidrio - Incluye Dos Ventiladores Aspect PWM de 140 mm - Puerto USB Tipo C",
-    "image": null
-   },
-   {
     "shop": "amazon.fr",
     "price": 108.32,
     "currency": "EUR",
@@ -700,26 +600,116 @@
     "lastSeen": "2026-12-26T14:19:52Z",
     "product": "Fractal Design North Charcoal Black Tempered Glass Dark - Façade en Bois de Noyer – Panneau latéral en Verre – Deux Ventilateurs Aspect PWM de 140 mm Inclus – USB Type-C",
     "image": null
+   },
+   {
+    "shop": "materiel.net",
+    "price": 132.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202306050004.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "Fractal Design North Mesh - Noir",
+    "image": "https://media.materiel.net/r250/products/MN0006006183.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 132.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202609210009.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "Fractal Design North TG - Noir",
+    "image": "https://media.materiel.net/r250/products/MN0006000460.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 139.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202209060121.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "Fractal Design North TG - Noir",
+    "image": "https://media.materiel.net/r250/products/MN0006000460.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 139.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202301020063.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "Fractal Design North Mesh - Noir",
+    "image": "https://media.materiel.net/r250/products/MN0006006183.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 139.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202209060122.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "Fractal Design North TG - Blanc",
+    "image": "https://media.materiel.net/r250/products/MN0006000516.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 139.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202301020065.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "Fractal Design North Mesh - Blanc",
+    "image": "https://media.materiel.net/r250/products/MN0006006188.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 199.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202512150067.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "Fractal Design North Momentum - Noir",
+    "image": "https://media.materiel.net/r250/products/MN0006317431.jpg"
+   },
+   {
+    "shop": "amazon.it",
+    "price": 127.54,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B09V8HNWW9?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:47:11Z",
+    "product": "Fractal Design North Charcoal Black Tempered Glass Dark - Frontale in noce - Pannello laterale in vetro - Due ventole PWM Aspect da 140 mm incluse - Design interno intuitivo",
+    "image": null
+   },
+   {
+    "shop": "amazon.es",
+    "price": 123.93,
+    "currency": "EUR",
+    "url": "https://www.amazon.es/dp/B09V8HNWW9?tag=fraym08-21",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:54:37Z",
+    "product": "Fractal Design North Charcoal Black Tempered Glass Dark - Frente de Madera de Nogal - Panel Lateral de Vidrio - Incluye Dos Ventiladores Aspect PWM de 140 mm - Puerto USB Tipo C",
+    "image": null
+   },
+   {
+    "shop": "amazon.com",
+    "price": 115.99,
+    "currency": "USD",
+    "url": "https://www.amazon.com/dp/B09V8HNWW9?tag=fraym-20",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:56:24Z",
+    "product": "Fractal Design North Charcoal Black Tempered Glass Dark - Genuine Walnut Wood Front - Glass Side Panel - Two 140mm Aspect PWM Fans Included - Type C USB - ATX Airflow Mid Tower PC Gaming Case : Electronics",
+    "image": null
    }
   ],
   "image": "images/cases-fractal-north.jpg",
-  "lastUpdated": "2026-12-26T14:19:52Z"
+  "lastUpdated": "2026-12-26T22:56:24Z"
  },
  {
   "id": "fractal-pop-air",
   "name": "Fractal Pop Air",
   "priceMin": 66.29,
   "prices": [
-   {
-    "shop": "amazon.fr",
-    "price": 66.66,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B08SR7LPCD?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-12-26T07:14:33Z",
-    "product": "Fractal Design Pop Air Black - Boîtier PC Gaming ATX Mid Tower, Façade Mesh Hexagonale, Verre Trempé, 3 Ventilateurs Aspect 12 Inclus, Haute Ventilation",
-    "image": null
-   },
    {
     "shop": "morele.net",
     "price": 387.17,
@@ -791,26 +781,6 @@
     "image": "https://images.morele.net/i256/15788124_0_i256.jpg"
    },
    {
-    "shop": "materiel.net",
-    "price": 94.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202404170010.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "Fractal Design Pop Air TG - Noir",
-    "image": "https://media.materiel.net/r250/products/MN0005963903.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 129.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202502110087.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "Fractal Design Pop Air RGB TG - Noir",
-    "image": "https://media.materiel.net/r250/products/MN0005964006_0006268973.jpg"
-   },
-   {
     "shop": "ldlc.com",
     "price": 94.95,
     "currency": "EUR",
@@ -841,12 +811,42 @@
     "image": null
    },
    {
+    "shop": "materiel.net",
+    "price": 94.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202404170010.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "Fractal Design Pop Air TG - Noir",
+    "image": "https://media.materiel.net/r250/products/MN0005963903.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 129.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202502110087.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "Fractal Design Pop Air RGB TG - Noir",
+    "image": "https://media.materiel.net/r250/products/MN0005964006_0006268973.jpg"
+   },
+   {
+    "shop": "amazon.fr",
+    "price": 66.66,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B08SR7LPCD?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:47:28Z",
+    "product": "Fractal Design Pop Air Black - Boîtier PC Gaming ATX Mid Tower, Façade Mesh Hexagonale, Verre Trempé, 3 Ventilateurs Aspect 12 Inclus, Haute Ventilation",
+    "image": null
+   },
+   {
     "shop": "amazon.co.uk",
     "price": 66.66,
     "currency": "GBP",
     "url": "https://www.amazon.co.uk/dp/B08SR7LPCD?tag=fraym0a-21",
     "inStock": true,
-    "lastSeen": "2026-12-26T14:10:18Z",
+    "lastSeen": "2026-12-26T22:49:39Z",
     "product": "Fractal Design Pop Air Black - Tempered Glass Clear Tint - Honeycomb Mesh Front – TG side panel - Three 120 mm Aspect 12 fans included – ATX High Airflow Mid Tower PC Gaming Case",
     "image": null
    },
@@ -856,39 +856,29 @@
     "currency": "EUR",
     "url": "https://www.amazon.it/dp/B08SR7LPCD?tag=fraym06-21",
     "inStock": true,
-    "lastSeen": "2026-12-26T14:11:14Z",
+    "lastSeen": "2026-12-26T22:50:23Z",
     "product": "Fractal Design Pop Air Black - Tempered Glass Clear Tint - Honeycomb Mesh Front – TG side panel - Three 120 mm Aspect 12 fans included – ATX High Airflow Mid Tower PC Gaming Case",
+    "image": null
+   },
+   {
+    "shop": "amazon.com",
+    "price": 89.99,
+    "currency": "USD",
+    "url": "https://www.amazon.com/dp/B08SR7LPCD?tag=fraym-20",
+    "inStock": true,
+    "lastSeen": "2026-12-26T23:01:21Z",
+    "product": "Fractal Design Pop Air Black Tempered Glass Clear Tint : Electronics",
     "image": null
    }
   ],
   "image": "images/cases-fractal-pop-air.jpg",
-  "lastUpdated": "2026-12-26T14:11:14Z"
+  "lastUpdated": "2026-12-26T23:01:21Z"
  },
  {
   "id": "fractal-meshify-2",
   "name": "Fractal Meshify 2",
   "priceMin": 113.13,
   "prices": [
-   {
-    "shop": "amazon.fr",
-    "price": 150.83,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B0822Y6H34?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-12-26T07:13:36Z",
-    "product": "Fractal Design Meshify 2 Black ATX Flexible Mid Tower Computer Case",
-    "image": null
-   },
-   {
-    "shop": "amazon.com",
-    "price": 164.99,
-    "currency": "USD",
-    "url": "https://www.amazon.com/dp/B0822Y6H34?tag=fraym-20",
-    "inStock": true,
-    "lastSeen": "2026-12-26T07:19:01Z",
-    "product": "Fractal Design Meshify 2 Black ATX Flexible Mid Tower Computer Case : Electronics",
-    "image": null
-   },
    {
     "shop": "morele.net",
     "price": 486.45,
@@ -938,15 +928,35 @@
     "lastSeen": "2026-12-26T13:35:43Z",
     "product": "Obudowa Fractal Design Meshify 2 RGB TG Clear Tint (FD-C-MES2A-08)",
     "image": "https://images.morele.net/i256/10590501_24_i256.jpg"
+   },
+   {
+    "shop": "amazon.fr",
+    "price": 129.08,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B0822Y6H34?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:47:07Z",
+    "product": "Fractal Design Meshify 2 Black ATX Flexible Mid Tower Computer Case",
+    "image": null
+   },
+   {
+    "shop": "amazon.com",
+    "price": 164.99,
+    "currency": "USD",
+    "url": "https://www.amazon.com/dp/B0822Y6H34?tag=fraym-20",
+    "inStock": true,
+    "lastSeen": "2026-12-26T23:02:46Z",
+    "product": "Fractal Design Meshify 2 Black ATX Flexible Mid Tower Computer Case : Electronics",
+    "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-26T13:35:43Z"
+  "lastUpdated": "2026-12-26T23:02:46Z"
  },
  {
   "id": "fractal-torrent",
   "name": "Fractal Torrent",
-  "priceMin": 184.98,
+  "priceMin": 174.06,
   "prices": [
    {
     "shop": "morele.net",
@@ -1009,18 +1019,18 @@
     "image": "https://images.morele.net/i256/8882009_0_i256.jpg"
    },
    {
-    "shop": "amazon.fr",
-    "price": 188.75,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B08699NR75?tag=fraym-21",
+    "shop": "amazon.com",
+    "price": 187.99,
+    "currency": "USD",
+    "url": "https://www.amazon.com/dp/B08699NR75?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-26T14:09:07Z",
-    "product": "Fractal Design Torrent Boîtier Moyen E-ATX Haute Perf. RGB Verre Trempé Grand Flux d'air",
+    "lastSeen": "2026-12-26T22:55:18Z",
+    "product": "Fractal Design Torrent RGB Black - Light Tint Tempered Glass Panels - Open Grille for Maximum air Intake - Two 180mm RGB PWM and Three 140mm RGB Fans Included - ATX Airflow Mid Tower PC Gaming Case : Electronics",
     "image": null
    }
   ],
   "image": "images/cases-fractal-torrent.jpg",
-  "lastUpdated": "2026-12-26T14:09:07Z"
+  "lastUpdated": "2026-12-26T22:55:18Z"
  },
  {
   "id": "fractal-ridge-itx",
@@ -1302,76 +1312,6 @@
   "priceMin": 74.95,
   "prices": [
    {
-    "shop": "materiel.net",
-    "price": 74.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202105250026.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "Lian Li O11 Dynamic Mini - Snow Edition",
-    "image": "https://media.materiel.net/r250/products/MN0005852536_1.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 94.96,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202612180059.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "Lian Li O11 Dynamic Mini V2 - Noir",
-    "image": "https://media.materiel.net/r250/products/MN0006290738.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 99.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202506050051.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "Lian Li O11 Dynamic Mini V2 - Noir",
-    "image": "https://media.materiel.net/r250/products/MN0006290738.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 99.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202506050052.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "Lian Li O11 Dynamic Mini V2 - Blanc",
-    "image": "https://media.materiel.net/r250/products/MN0006290743.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 104.45,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202511050056.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "Lian Li O11 Dynamic Mini V2 Flow  - Noir",
-    "image": "https://media.materiel.net/r250/products/MN0006290647.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 109.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202506050054.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "Lian Li O11 Dynamic Mini V2 Flow  - Blanc",
-    "image": "https://media.materiel.net/r250/products/MN0006290628.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 109.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202506050053.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "Lian Li O11 Dynamic Mini V2 Flow  - Noir",
-    "image": "https://media.materiel.net/r250/products/MN0006290647.jpg"
-   },
-   {
     "shop": "morele.net",
     "price": 468.91,
     "currency": "PLN",
@@ -1510,10 +1450,80 @@
     "lastSeen": "2026-12-26T14:14:09Z",
     "product": "TORRE ATX LIAN LI PC-O11 DYNAMIC MINI SNOW EDITION",
     "image": null
+   },
+   {
+    "shop": "materiel.net",
+    "price": 74.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202105250026.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "Lian Li O11 Dynamic Mini - Snow Edition",
+    "image": "https://media.materiel.net/r250/products/MN0005852536_1.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 94.96,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202612180059.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "Lian Li O11 Dynamic Mini V2 - Noir",
+    "image": "https://media.materiel.net/r250/products/MN0006290738.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 99.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202506050051.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "Lian Li O11 Dynamic Mini V2 - Noir",
+    "image": "https://media.materiel.net/r250/products/MN0006290738.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 99.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202506050052.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "Lian Li O11 Dynamic Mini V2 - Blanc",
+    "image": "https://media.materiel.net/r250/products/MN0006290743.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 104.45,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202511050056.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "Lian Li O11 Dynamic Mini V2 Flow  - Noir",
+    "image": "https://media.materiel.net/r250/products/MN0006290647.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 109.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202506050053.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "Lian Li O11 Dynamic Mini V2 Flow  - Noir",
+    "image": "https://media.materiel.net/r250/products/MN0006290647.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 109.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202506050054.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "Lian Li O11 Dynamic Mini V2 Flow  - Blanc",
+    "image": "https://media.materiel.net/r250/products/MN0006290628.jpg"
    }
   ],
   "image": "images/cases-lian-li-o11-dynamic-mini.jpg",
-  "lastUpdated": "2026-12-26T14:14:09Z"
+  "lastUpdated": "2026-12-26T22:14:14Z"
  },
  {
   "id": "lian-li-lancool-216",
@@ -1542,7 +1552,7 @@
    }
   ],
   "image": "images/cases-lian-li-lancool-216.jpg",
-  "lastUpdated": "2026-12-26T13:35:43Z"
+  "lastUpdated": "2026-12-26T22:14:14Z"
  },
  {
   "id": "lian-li-lancool-iii",
@@ -1571,7 +1581,7 @@
    }
   ],
   "image": "images/cases-lian-li-lancool-iii.jpg",
-  "lastUpdated": "2026-12-26T13:35:43Z"
+  "lastUpdated": "2026-12-26T22:14:14Z"
  },
  {
   "id": "cooler-master-q300l",
@@ -1628,16 +1638,6 @@
   "priceMin": 191.1,
   "prices": [
    {
-    "shop": "materiel.net",
-    "price": 184.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202609080036.html",
-    "inStock": false,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "Cooler Master HAF II 500 Noir",
-    "image": "https://media.materiel.net/r900/products/MN0006379345.jpg"
-   },
-   {
     "shop": "morele.net",
     "price": 821.71,
     "currency": "PLN",
@@ -1656,36 +1656,36 @@
     "lastSeen": "2026-12-26T13:35:43Z",
     "product": "Cooler Master HAF II 500 Noir",
     "image": "https://media.ldlc.com/r1600/ld/products/00/06/37/92/LD0006379269.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 184.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202609080036.html",
+    "inStock": false,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "Cooler Master HAF II 500 Noir",
+    "image": "https://media.materiel.net/r900/products/MN0006379345.jpg"
+   },
+   {
+    "shop": "amazon.com",
+    "price": 399.0,
+    "currency": "USD",
+    "url": "https://www.amazon.com/dp/B09HCHC9WH?tag=fraym-20",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:56:54Z",
+    "product": "Cooler Master HAF 500 PC Case: Mid-Tower, 2 x 200mm Pre-Installed ARGB Fans for High-Volume Airflow, Rotatable 120mm GPU Fan, Versatile Cooling Options, Tempered Glass Side Panel, Removeable Top : Electronics",
+    "image": null
    }
   ],
   "image": "images/cases-cooler-master-haf-500.jpg",
-  "lastUpdated": "2026-12-26T13:35:43Z"
+  "lastUpdated": "2026-12-26T22:56:54Z"
  },
  {
   "id": "be-quiet-silent-base-802",
   "name": "be quiet! Silent Base 802",
-  "priceMin": 118.19,
+  "priceMin": 157.91,
   "prices": [
-   {
-    "shop": "amazon.com",
-    "price": 199.9,
-    "currency": "USD",
-    "url": "https://www.amazon.com/dp/B08NW5741Z?tag=fraym-20",
-    "inStock": true,
-    "lastSeen": "2026-12-26T07:19:25Z",
-    "product": "be quiet! Silent Base 802 Black ATX Midi Tower PC Case, 3 Installed Fans | Computer Case with I/O-Panel, Fan Controller, USB 3.2 Gen. 2 Type C, up to 420mm Water Coolings, Extra Thick Insulation Mats : Electronics",
-    "image": null
-   },
-   {
-    "shop": "materiel.net",
-    "price": 179.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202011100087.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "be quiet! Silent Base 802 - Noir",
-    "image": "https://media.materiel.net/r250/products/MN0005753745_1.jpg"
-   },
    {
     "shop": "morele.net",
     "price": 679.0,
@@ -1727,18 +1727,28 @@
     "image": null
    },
    {
-    "shop": "amazon.es",
-    "price": 118.19,
+    "shop": "materiel.net",
+    "price": 179.95,
     "currency": "EUR",
-    "url": "https://www.amazon.es/dp/B08NW5741Z?tag=fraym08-21",
+    "url": "https://www.materiel.net/produit/202011100087.html",
     "inStock": true,
-    "lastSeen": "2026-12-26T14:18:39Z",
-    "product": "be quiet! Silent Base 802 Black ATX Midi Tower Gaming Caja PC | 3 Ventiladores preinstalados, Panel I/O con Controlador de Ventiladores, USB 3.2 Gen. 2 Type-C, Radiadores de hasta 420mm",
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "be quiet! Silent Base 802 - Noir",
+    "image": "https://media.materiel.net/r250/products/MN0005753745_1.jpg"
+   },
+   {
+    "shop": "amazon.com",
+    "price": 199.9,
+    "currency": "USD",
+    "url": "https://www.amazon.com/dp/B08NW5741Z?tag=fraym-20",
+    "inStock": true,
+    "lastSeen": "2026-12-26T23:03:14Z",
+    "product": "be quiet! Silent Base 802 Black ATX Midi Tower PC Case, 3 Installed Fans | Computer Case with I/O-Panel, Fan Controller, USB 3.2 Gen. 2 Type C, up to 420mm Water Coolings, Extra Thick Insulation Mats : Electronics",
     "image": null
    }
   ],
   "image": "images/cases-be-quiet-silent-base-802.jpg",
-  "lastUpdated": "2026-12-26T14:18:39Z"
+  "lastUpdated": "2026-12-26T23:03:14Z"
  },
  {
   "id": "phanteks-evolv-x2",
@@ -2119,16 +2129,6 @@
   "priceMin": 74.34,
   "prices": [
    {
-    "shop": "amazon.fr",
-    "price": 83.25,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B0C89G9QDK?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-12-26T07:11:04Z",
-    "product": "NZXT H6 Flow - Boîtier PC Compact Double Chambre ATX - Blanc | Boîtier ATX compact double chambre, verre panoramique et 3 ventilateurs 120mm inclus. Optimisé flux d'air, builds propres.",
-    "image": null
-   },
-   {
     "shop": "morele.net",
     "price": 380.0,
     "currency": "PLN",
@@ -2229,18 +2229,28 @@
     "image": "https://media.ldlc.com/r150/ld/products/00/06/07/91/LD0006079156.jpg"
    },
    {
+    "shop": "amazon.fr",
+    "price": 79.16,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B0C89G9QDK?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:46:16Z",
+    "product": "NZXT H6 Flow - Boîtier PC Compact Double Chambre ATX - Blanc | Boîtier ATX compact double chambre, verre panoramique et 3 ventilateurs 120mm inclus. Optimisé flux d'air, builds propres.",
+    "image": null
+   },
+   {
     "shop": "amazon.es",
     "price": 74.34,
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0C89G9QDK?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-26T14:14:34Z",
+    "lastSeen": "2026-12-26T22:53:00Z",
     "product": "NZXT H6 Flow - Caja PC ATX Compacta Doble Cámara - Blanco | Caja ATX de doble cámara con vidrio panorámico y 3 ventiladores de 120mm. Optimizada para montajes limpios y frescos.",
     "image": null
    }
   ],
   "image": "images/cases-nzxt-h6-flow.jpg",
-  "lastUpdated": "2026-12-26T14:14:34Z"
+  "lastUpdated": "2026-12-26T22:53:00Z"
  },
  {
   "id": "nzxt-h7-elite",
@@ -2255,26 +2265,6 @@
   "name": "Fractal North XL",
   "priceMin": 133.32,
   "prices": [
-   {
-    "shop": "amazon.co.uk",
-    "price": 120.82,
-    "currency": "GBP",
-    "url": "https://www.amazon.co.uk/dp/B0CJCK95ZC?tag=fraym0a-21",
-    "inStock": true,
-    "lastSeen": "2026-12-24T07:04:53Z",
-    "product": "Fractal Design North XL Charcoal Black Mesh- three 140mm Aspect PWM fans included- Type C USB- EATX airflow full tower PC gaming case",
-    "image": null
-   },
-   {
-    "shop": "amazon.com",
-    "price": 194.99,
-    "currency": "USD",
-    "url": "https://www.amazon.com/dp/B0CJCK95ZC?tag=fraym-20",
-    "inStock": true,
-    "lastSeen": "2026-12-26T07:19:33Z",
-    "product": "Fractal Design North XL Charcoal Black : Electronics",
-    "image": null
-   },
    {
     "shop": "morele.net",
     "price": 791.27,
@@ -2426,16 +2416,6 @@
     "image": "https://media.ldlc.com/r150/ld/products/00/06/31/75/LD0006317528.jpg"
    },
    {
-    "shop": "amazon.it",
-    "price": 150.25,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B0CJCK95ZC?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-12-26T14:08:26Z",
-    "product": "Fractal Design North XL Charcoal Black Mesh- Tre ventole PWM Aspect da 140 mm incluse - USB di tipo C - Case EATX Full Tower con flusso d’aria per PC da gaming",
-    "image": null
-   },
-   {
     "shop": "amazon.fr",
     "price": 133.32,
     "currency": "EUR",
@@ -2446,18 +2426,48 @@
     "image": null
    },
    {
+    "shop": "amazon.co.uk",
+    "price": 120.82,
+    "currency": "GBP",
+    "url": "https://www.amazon.co.uk/dp/B0CJCK95ZC?tag=fraym0a-21",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:46:21Z",
+    "product": "Fractal Design North XL Charcoal Black Mesh- three 140mm Aspect PWM fans included- Type C USB- EATX airflow full tower PC gaming case",
+    "image": null
+   },
+   {
+    "shop": "amazon.it",
+    "price": 150.25,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B0CJCK95ZC?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:47:55Z",
+    "product": "Fractal Design North XL Charcoal Black Mesh- Tre ventole PWM Aspect da 140 mm incluse - USB di tipo C - Case EATX Full Tower con flusso d’aria per PC da gaming",
+    "image": null
+   },
+   {
     "shop": "amazon.es",
     "price": 145.45,
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0CJCK95ZC?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-26T14:14:39Z",
+    "lastSeen": "2026-12-26T22:53:03Z",
     "product": "Fractal Design North XL Charcoal Black Mesh- Incluye Tres Ventiladores Aspect PWM de 140 mm - Puerto USB Tipo C - Torre Completa EATX con Flujo de Aire para gabinete de PC para Juegos",
+    "image": null
+   },
+   {
+    "shop": "amazon.com",
+    "price": 194.99,
+    "currency": "USD",
+    "url": "https://www.amazon.com/dp/B0CJCK95ZC?tag=fraym-20",
+    "inStock": true,
+    "lastSeen": "2026-12-26T23:03:24Z",
+    "product": "Fractal Design North XL Charcoal Black : Electronics",
     "image": null
    }
   ],
   "image": "images/cases-fractal-north-xl.jpg",
-  "lastUpdated": "2026-12-26T14:14:39Z"
+  "lastUpdated": "2026-12-26T23:03:24Z"
  },
  {
   "id": "fractal-meshify-2-compact",
@@ -2500,13 +2510,13 @@
     "currency": "EUR",
     "url": "https://www.amazon.it/dp/B08X7B7LQ2?tag=fraym06-21",
     "inStock": true,
-    "lastSeen": "2026-12-26T14:13:36Z",
+    "lastSeen": "2026-12-26T22:52:16Z",
     "product": "Fractal Design Meshify 2 Compact Black TG Light Tint Midi Tower Case Gaming Case",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-26T14:13:36Z"
+  "lastUpdated": "2026-12-26T22:52:16Z"
  },
  {
   "id": "fractal-define-7",
@@ -2559,7 +2569,7 @@
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B08146JLXK?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-26T14:14:11Z",
+    "lastSeen": "2026-12-26T22:52:41Z",
     "product": "Fractal Design Define 7 Caja de Computadora Mid Tower Silenciosa y Modular E-ATX de Aluminio/Acero Negro",
     "image": null
    },
@@ -2569,29 +2579,19 @@
     "currency": "EUR",
     "url": "https://www.amazon.fr/dp/B08146JLXK?tag=fraym-21",
     "inStock": true,
-    "lastSeen": "2026-12-26T14:17:08Z",
+    "lastSeen": "2026-12-26T22:54:45Z",
     "product": "Fractal Design Define 7 Black Brushed Aluminum/Steel E-ATX Silent Modular Mid Tower Computer Case",
     "image": null
    }
   ],
   "image": "images/cases-fractal-define-7.jpg",
-  "lastUpdated": "2026-12-26T14:17:08Z"
+  "lastUpdated": "2026-12-26T22:54:45Z"
  },
  {
   "id": "fractal-pop-xl-air",
   "name": "Fractal Pop XL Air",
   "priceMin": 121.93,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 124.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202305170024.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "Fractal Design Pop XL Air RGB TG - Blanc",
-    "image": "https://media.materiel.net/r900/products/MN0006061835.jpg"
-   },
    {
     "shop": "morele.net",
     "price": 524.3,
@@ -2621,10 +2621,20 @@
     "lastSeen": "2026-12-26T13:35:43Z",
     "product": "Fractal Design Pop XL Air RGB TG (Blanc)",
     "image": "https://media.ldlc.com/r1600/ld/products/00/06/05/66/LD0006056651.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 124.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202305170024.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "Fractal Design Pop XL Air RGB TG - Blanc",
+    "image": "https://media.materiel.net/r900/products/MN0006061835.jpg"
    }
   ],
   "image": "images/cases-fractal-pop-xl-air.jpg",
-  "lastUpdated": "2026-12-26T13:35:43Z"
+  "lastUpdated": "2026-12-26T22:14:14Z"
  },
  {
   "id": "fractal-terra-itx",
@@ -2670,46 +2680,6 @@
   "name": "Lian Li O11 Vision",
   "priceMin": 71.63,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 74.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202602130018.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "Lian Li O11 Vision-M - Noir",
-    "image": "https://media.materiel.net/r250/products/MN0006352140.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 74.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202602130019.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "Lian Li O11 Vision-M - Blanc",
-    "image": "https://media.materiel.net/r250/products/MN0006352128.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 74.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202608310120.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "Lian Li écran LCD O11 Vision-M 9.2\" Blanc",
-    "image": "https://media.materiel.net/r250/products/MN0006377138.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 74.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202608310121.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "Lian Li écran LCD O11 Vision-M 9.2\" Noir",
-    "image": "https://media.materiel.net/r250/products/MN0006377131.jpg"
-   },
    {
     "shop": "morele.net",
     "price": 307.99,
@@ -2779,36 +2749,56 @@
     "lastSeen": "2026-12-26T13:35:43Z",
     "product": "Lian Li écran LCD O11 Vision-M 9.2\" (Noir)",
     "image": "https://media.ldlc.com/r150/ld/products/00/06/37/70/LD0006377030.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 74.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202602130018.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "Lian Li O11 Vision-M - Noir",
+    "image": "https://media.materiel.net/r250/products/MN0006352140.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 74.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202602130019.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "Lian Li O11 Vision-M - Blanc",
+    "image": "https://media.materiel.net/r250/products/MN0006352128.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 74.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202608310120.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "Lian Li écran LCD O11 Vision-M 9.2\" Blanc",
+    "image": "https://media.materiel.net/r250/products/MN0006377138.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 74.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202608310121.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "Lian Li écran LCD O11 Vision-M 9.2\" Noir",
+    "image": "https://media.materiel.net/r250/products/MN0006377131.jpg"
    }
   ],
   "image": "images/cases-lian-li-o11-vision.jpg",
-  "lastUpdated": "2026-12-26T13:35:43Z"
+  "lastUpdated": "2026-12-26T22:14:14Z"
  },
  {
   "id": "lian-li-o11-dynamic-evo",
   "name": "Lian Li O11 Dynamic EVO",
   "priceMin": 174.96,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 189.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202312140084.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "Lian Li O11 Dynamic EVO RGB - Blanc",
-    "image": "https://media.materiel.net/r250/products/MN0006108368.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 189.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202312140083.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "Lian Li O11 Dynamic EVO RGB - Noir",
-    "image": "https://media.materiel.net/r250/products/MN0006108289.jpg"
-   },
    {
     "shop": "morele.net",
     "price": 752.33,
@@ -2828,10 +2818,30 @@
     "lastSeen": "2026-12-26T13:35:43Z",
     "product": "Obudowa Lian Li O11 Dynamic EVO RGB (O11DERGBW)",
     "image": "https://images.morele.net/i256/13178992_0_i256.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 189.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202312140084.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "Lian Li O11 Dynamic EVO RGB - Blanc",
+    "image": "https://media.materiel.net/r250/products/MN0006108368.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 189.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202312140083.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "Lian Li O11 Dynamic EVO RGB - Noir",
+    "image": "https://media.materiel.net/r250/products/MN0006108289.jpg"
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-26T13:35:43Z"
+  "lastUpdated": "2026-12-26T22:14:14Z"
  },
  {
   "id": "lian-li-lancool-207",
@@ -2860,33 +2870,13 @@
    }
   ],
   "image": "images/cases-lian-li-lancool-207.jpg",
-  "lastUpdated": "2026-12-26T13:35:43Z"
+  "lastUpdated": "2026-12-26T22:14:14Z"
  },
  {
   "id": "corsair-3500x",
   "name": "Corsair 3500X ARGB",
   "priceMin": 92.79,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 139.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202510070035.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "Corsair 3500X RS-R ARGB - Noir",
-    "image": "https://media.materiel.net/r250/products/MN0006287904.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 189.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202407090023.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "Corsair 3500X iCUE LINK ARGB - Noir",
-    "image": "https://media.materiel.net/r250/products/MN0006157574.jpg"
-   },
    {
     "shop": "morele.net",
     "price": 399.0,
@@ -2946,10 +2936,30 @@
     "lastSeen": "2026-12-26T14:20:03Z",
     "product": "CORSAIR 3500X RS-R ARGB Boîtier PC Mi-Tour avec Vitre Panoramique – Blanc | 3 Ventilateurs RS120-R ARGB Préinstallés, Système de Fixation InfiniRail, Compatible une Carte mère à Connexion Inversée",
     "image": null
+   },
+   {
+    "shop": "materiel.net",
+    "price": 139.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202510070035.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "Corsair 3500X RS-R ARGB - Noir",
+    "image": "https://media.materiel.net/r250/products/MN0006287904.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 189.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202407090023.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "Corsair 3500X iCUE LINK ARGB - Noir",
+    "image": "https://media.materiel.net/r250/products/MN0006157574.jpg"
    }
   ],
   "image": "images/cases-corsair-3500x.jpg",
-  "lastUpdated": "2026-12-26T14:20:03Z"
+  "lastUpdated": "2026-12-26T22:14:14Z"
  },
  {
   "id": "corsair-2500x",
@@ -3026,36 +3036,6 @@
   "priceMin": 136.36,
   "prices": [
    {
-    "shop": "materiel.net",
-    "price": 185.21,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202610280002.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "be quiet! Shadow Base 800 FX - Blanc",
-    "image": "https://media.materiel.net/r250/products/MN0006062660.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 194.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202307120054.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "be quiet! Shadow Base 800 FX - Blanc",
-    "image": "https://media.materiel.net/r250/products/MN0006062660.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 199.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202307120053.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "be quiet! Shadow Base 800 FX - Noir",
-    "image": "https://media.materiel.net/r250/products/MN0006062648.jpg"
-   },
-   {
     "shop": "morele.net",
     "price": 586.34,
     "currency": "PLN",
@@ -3106,44 +3086,54 @@
     "image": "https://media.ldlc.com/r150/ld/products/00/06/06/29/LD0006062957.jpg"
    },
    {
+    "shop": "materiel.net",
+    "price": 185.21,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202610280002.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "be quiet! Shadow Base 800 FX - Blanc",
+    "image": "https://media.materiel.net/r250/products/MN0006062660.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 194.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202307120054.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "be quiet! Shadow Base 800 FX - Blanc",
+    "image": "https://media.materiel.net/r250/products/MN0006062660.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 199.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202307120053.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "be quiet! Shadow Base 800 FX - Noir",
+    "image": "https://media.materiel.net/r250/products/MN0006062648.jpg"
+   },
+   {
     "shop": "amazon.es",
     "price": 179.52,
     "currency": "EUR",
     "url": "https://www.amazon.es/dp/B0C597FL85?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-26T14:13:05Z",
+    "lastSeen": "2026-12-26T22:51:51Z",
     "product": "be quiet! Shadow Base 800 FX White - Caja de PC, iluminación y controlador ARGB, múltiples colores y modos, 4 ventiladores Light Wings 140 mm PWM, flujo de aire optimizado, hub PWM y ARGB",
     "image": null
    }
   ],
   "image": "images/cases-be-quiet-shadow-base-800-fx.jpg",
-  "lastUpdated": "2026-12-26T14:13:05Z"
+  "lastUpdated": "2026-12-26T22:51:51Z"
  },
  {
   "id": "be-quiet-light-base-600-lx",
   "name": "be quiet! Light Base 600 LX",
   "priceMin": 139.95,
   "prices": [
-   {
-    "shop": "amazon.com",
-    "price": 179.9,
-    "currency": "USD",
-    "url": "https://www.amazon.com/dp/B0D73R2CGN?tag=fraym-20",
-    "inStock": true,
-    "lastSeen": "2026-12-26T07:19:09Z",
-    "product": "be quiet! Light Base 600 LX Black PC Case, Fully Windowed Front and Side | Dual Chamber, ARGB LED Strip, Mid Tower, 4 Light Wings LX 120mm PWM Fans, Inverted and Horizontal Layout Customizable : Electronics",
-    "image": null
-   },
-   {
-    "shop": "materiel.net",
-    "price": 139.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202607170014.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "be quiet! Light Base 600 LX - Noir",
-    "image": "https://media.materiel.net/r900/products/MN0006366083.jpg"
-   },
    {
     "shop": "morele.net",
     "price": 799.0,
@@ -3183,10 +3173,40 @@
     "lastSeen": "2026-12-26T14:11:53Z",
     "product": "be quiet! Light Base 600 LX Black PC Case, 4 Light Wings LX PWM Ventole | Vista panoramica, Dual Chamber, vetrina, ARGB 1,3 m, utilizzabile in posizione capovolta o orizzontale, supporti rimovibili",
     "image": null
+   },
+   {
+    "shop": "materiel.net",
+    "price": 139.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202607170014.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "be quiet! Light Base 600 LX - Noir",
+    "image": "https://media.materiel.net/r900/products/MN0006366083.jpg"
+   },
+   {
+    "shop": "amazon.es",
+    "price": 154.86,
+    "currency": "EUR",
+    "url": "https://www.amazon.es/dp/B0D73R2CGN?tag=fraym08-21",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:45:25Z",
+    "product": "be quiet! Light Base 600 LX Black Caja PC, 4 Light Wings PWM Ventiladores | Vista Panorámica, Diseño Doble Cámara Showcase, 1,3 m de Iluminación ARGB, Uso Horizontal o Invertido, Soportes Desmontables",
+    "image": null
+   },
+   {
+    "shop": "amazon.com",
+    "price": 179.9,
+    "currency": "USD",
+    "url": "https://www.amazon.com/dp/B0D73R2CGN?tag=fraym-20",
+    "inStock": true,
+    "lastSeen": "2026-12-26T23:02:56Z",
+    "product": "be quiet! Light Base 600 LX Black PC Case, Fully Windowed Front and Side | Dual Chamber, ARGB LED Strip, Mid Tower, 4 Light Wings LX 120mm PWM Fans, Inverted and Horizontal Layout Customizable : Electronics",
+    "image": null
    }
   ],
   "image": "images/cases-be-quiet-light-base-600-lx.jpg",
-  "lastUpdated": "2026-12-26T14:11:53Z"
+  "lastUpdated": "2026-12-26T23:02:56Z"
  },
  {
   "id": "montech-king-95",
@@ -3239,7 +3259,7 @@
  {
   "id": "asus-prime-ap201",
   "name": "ASUS Prime AP201",
-  "priceMin": 46.19,
+  "priceMin": 54.12,
   "prices": [
    {
     "shop": "morele.net",
@@ -3292,16 +3312,6 @@
     "image": null
    },
    {
-    "shop": "amazon.es",
-    "price": 46.19,
-    "currency": "EUR",
-    "url": "https://www.amazon.es/dp/B0B7F8C35R?tag=fraym08-21",
-    "inStock": true,
-    "lastSeen": "2026-12-26T14:10:03Z",
-    "product": "ASUS Prime AP201 - Caja para PC Micro-ATX - Negra",
-    "image": null
-   },
-   {
     "shop": "amazon.fr",
     "price": 54.16,
     "currency": "EUR",
@@ -3317,99 +3327,19 @@
     "currency": "EUR",
     "url": "https://www.amazon.it/dp/B0B7F8C35R?tag=fraym06-21",
     "inStock": true,
-    "lastSeen": "2026-12-26T14:18:33Z",
+    "lastSeen": "2026-12-26T22:55:05Z",
     "product": "ASUS PRIME AP201 CASE MESH, Case MicroATX Nero, Pannelli Laterali Mesh | 33 Litri, Montaggio Tool-Free e Mesh quasi Filtrante, Supporto per Dissipatori fino a 360mm e Schede Grafiche fino a 338 mm",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-26T14:18:33Z"
+  "lastUpdated": "2026-12-26T22:55:05Z"
  },
  {
   "id": "hyte-y70",
   "name": "Hyte Y70",
   "priceMin": 177.9,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 189.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202610290058.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "Hyte Y70 - Bleu",
-    "image": "https://media.materiel.net/r250/products/MN0006245051.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 199.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202505140075.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "Hyte Y70 - Bleu",
-    "image": "https://media.materiel.net/r250/products/MN0006245051.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 199.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202505140074.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "Hyte Y70 - Violet",
-    "image": "https://media.materiel.net/r250/products/MN0006245189.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 199.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202402270102.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "Hyte Y70 - Blanc",
-    "image": "https://media.materiel.net/r250/products/MN0006150098.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 199.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202505140073.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "Hyte Y70 - Rose",
-    "image": "https://media.materiel.net/r250/products/MN0006245216.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 199.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202402270099.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "Hyte Y70 - Noir",
-    "image": "https://media.materiel.net/r250/products/MN0006150131.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 199.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202402270101.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "Hyte Y70 - Blanc / Noir",
-    "image": "https://media.materiel.net/r250/products/MN0006150056.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 199.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202402270100.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "Hyte Y70 - Rouge / Noir",
-    "image": "https://media.materiel.net/r250/products/MN0006150121.jpg"
-   },
    {
     "shop": "morele.net",
     "price": 764.99,
@@ -3569,10 +3499,90 @@
     "lastSeen": "2026-12-26T13:35:43Z",
     "product": "Hyte Y70 (Rose)",
     "image": "https://media.ldlc.com/r150/ld/products/00/06/24/48/LD0006244841.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 189.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202610290058.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "Hyte Y70 - Bleu",
+    "image": "https://media.materiel.net/r250/products/MN0006245051.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 199.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202505140075.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "Hyte Y70 - Bleu",
+    "image": "https://media.materiel.net/r250/products/MN0006245051.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 199.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202505140074.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "Hyte Y70 - Violet",
+    "image": "https://media.materiel.net/r250/products/MN0006245189.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 199.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202402270102.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "Hyte Y70 - Blanc",
+    "image": "https://media.materiel.net/r250/products/MN0006150098.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 199.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202505140073.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "Hyte Y70 - Rose",
+    "image": "https://media.materiel.net/r250/products/MN0006245216.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 199.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202402270099.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "Hyte Y70 - Noir",
+    "image": "https://media.materiel.net/r250/products/MN0006150131.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 199.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202402270101.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "Hyte Y70 - Blanc / Noir",
+    "image": "https://media.materiel.net/r250/products/MN0006150056.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 199.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202402270100.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "Hyte Y70 - Rouge / Noir",
+    "image": "https://media.materiel.net/r250/products/MN0006150121.jpg"
    }
   ],
   "image": "images/cases-hyte-y70.jpg",
-  "lastUpdated": "2026-12-26T13:35:43Z"
+  "lastUpdated": "2026-12-26T22:14:14Z"
  },
  {
   "id": "be-quiet-pure-base-500dx",
@@ -3677,26 +3687,26 @@
     "lastSeen": "2026-12-26T13:35:43Z",
     "product": "Phanteks Eclipse G400A (Blanc)",
     "image": "https://media.ldlc.com/r1600/ld/products/00/06/21/84/LD0006218447.jpg"
+   },
+   {
+    "shop": "amazon.com",
+    "price": 181.0,
+    "currency": "USD",
+    "url": "https://www.amazon.com/dp/B086YSG1RW?tag=fraym-20",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:55:02Z",
+    "product": "Phanteks Eclipse G400A DRGB White 4 Fans PH-EC400GA_DMW01 : Clothing, Shoes & Jewelry",
+    "image": null
    }
   ],
   "image": "images/cases-phanteks-g400a.jpg",
-  "lastUpdated": "2026-12-26T13:35:43Z"
+  "lastUpdated": "2026-12-26T22:55:02Z"
  },
  {
   "id": "cooler-master-td500-mesh",
   "name": "Cooler Master TD500 Mesh",
   "priceMin": 79.95,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 79.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202302020079.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "Cooler Master MasterBox TD500 Mesh V2 - Blanc",
-    "image": "https://media.materiel.net/r900/products/MN0006014032.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 79.95,
@@ -3706,26 +3716,26 @@
     "lastSeen": "2026-12-26T13:35:43Z",
     "product": "Cooler Master MasterBox TD500 Mesh Blanc V2",
     "image": "https://media.ldlc.com/r1600/ld/products/00/06/01/30/LD0006013031.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 79.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202302020079.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "Cooler Master MasterBox TD500 Mesh V2 - Blanc",
+    "image": "https://media.materiel.net/r900/products/MN0006014032.jpg"
    }
   ],
   "image": "images/cases-cooler-master-td500-mesh.jpg",
-  "lastUpdated": "2026-12-26T13:35:43Z"
+  "lastUpdated": "2026-12-26T22:14:14Z"
  },
  {
   "id": "be-quiet-pure-base-500-fx",
   "name": "be quiet! Pure Base 500 FX",
   "priceMin": 174.95,
   "prices": [
-   {
-    "shop": "materiel.net",
-    "price": 174.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202304030106.html",
-    "inStock": true,
-    "lastSeen": "2026-12-26T13:35:43Z",
-    "product": "be quiet! Pure Base 500 FX - Noir",
-    "image": "https://media.materiel.net/r900/products/MN0005988295_0006091976.jpg"
-   },
    {
     "shop": "ldlc.com",
     "price": 174.95,
@@ -3735,15 +3745,25 @@
     "lastSeen": "2026-12-26T13:35:43Z",
     "product": "be quiet! Pure Base 500 FX (Noir)",
     "image": "https://media.ldlc.com/r1600/ld/products/00/05/98/69/LD0005986935_0006091253.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 174.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202304030106.html",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:14:14Z",
+    "product": "be quiet! Pure Base 500 FX - Noir",
+    "image": "https://media.materiel.net/r900/products/MN0005988295_0006091976.jpg"
    }
   ],
   "image": "images/cases-be-quiet-pure-base-500-fx.jpg",
-  "lastUpdated": "2026-12-26T13:35:43Z"
+  "lastUpdated": "2026-12-26T22:14:14Z"
  },
  {
   "id": "lian-li-a4-h2o-itx",
   "name": "Lian Li A4-H2O (ITX)",
-  "priceMin": 162.09,
+  "priceMin": 152.73,
   "prices": [
    {
     "shop": "morele.net",
@@ -3774,10 +3794,20 @@
     "lastSeen": "2026-12-26T13:35:43Z",
     "product": "Obudowa Lian Li DAN Cases A4-H2O srebrna (G99.A4H2OA5.00)",
     "image": "https://images.morele.net/i256/600011050_2_i256.jpg"
+   },
+   {
+    "shop": "amazon.com",
+    "price": 164.95,
+    "currency": "USD",
+    "url": "https://www.amazon.com/dp/B09T73JG49?tag=fraym-20",
+    "inStock": true,
+    "lastSeen": "2026-12-26T22:57:33Z",
+    "product": "Lian Li A4-H2O Mini-ITX PC Case, Triple-Slot Mount GPU, Aluminum Exterior & SPCC Steel Interior, 240mm AIO, SFX Sandwich Layout, PCIe 4.0, Supports SFX/SFX-L PSU (A4-H2O A4 Black) : Electronics",
+    "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-26T13:35:43Z"
+  "lastUpdated": "2026-12-26T22:57:33Z"
  },
  {
   "id": "cooler-master-nr200p-itx",
@@ -3937,21 +3967,21 @@
  {
   "id": "corsair-6500d-airflow",
   "name": "Corsair 6500D Airflow",
-  "priceMin": 198.9,
+  "priceMin": 185.18,
   "prices": [
    {
     "shop": "amazon.com",
-    "price": 214.81,
+    "price": 199.99,
     "currency": "USD",
     "url": "https://www.amazon.com/dp/B0CQ5CHKRB?tag=fraym-20",
     "inStock": true,
-    "lastSeen": "2026-12-26T07:19:18Z",
+    "lastSeen": "2026-12-26T23:03:06Z",
     "product": "CORSAIR 6500D Airflow Mid-Tower ATX Dual Chamber PC Case – Tempered Glass – Reverse Connection Motherboard Compatible – No Fans Included – White : CDs & Vinyl",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-26T07:19:18Z"
+  "lastUpdated": "2026-12-26T23:03:06Z"
  },
  {
   "id": "antec-df700-flux",

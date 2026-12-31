@@ -103,12 +103,22 @@
     "image": "https://images.morele.net/i256/847329_10_i256.jpg"
    },
    {
+    "shop": "amazon.com",
+    "price": 38.31,
+    "currency": "USD",
+    "url": "https://www.amazon.com/dp/B0CGJ1J5KL?tag=fraym-20",
+    "inStock": true,
+    "lastSeen": "2026-12-31T07:57:20Z",
+    "product": "Cooler Master Hyper 212 Black CPU Air Cooler - Aluminium Finish, 4 Compact Continuous Direct Contact Heat Pipes, SickleFlow 120 Edge Fan, LGA1700 & AM5 Brackets - Black : Electronics",
+    "image": null
+   },
+   {
     "shop": "materiel.net",
     "price": 24.95,
     "currency": "EUR",
     "url": "https://www.materiel.net/produit/202510070042.html",
     "inStock": true,
-    "lastSeen": "2026-12-31T07:01:42Z",
+    "lastSeen": "2026-12-31T20:06:32Z",
     "product": "Cooler Master Hyper 212 Spectrum V3",
     "image": "https://media.materiel.net/r250/products/MN0006292445.jpg"
    },
@@ -118,7 +128,7 @@
     "currency": "EUR",
     "url": "https://www.materiel.net/produit/202310260102.html",
     "inStock": true,
-    "lastSeen": "2026-12-31T07:01:42Z",
+    "lastSeen": "2026-12-31T20:06:32Z",
     "product": "Cooler Master Hyper 212 Black",
     "image": "https://media.materiel.net/r250/products/MN0006110896.jpg"
    },
@@ -128,7 +138,7 @@
     "currency": "EUR",
     "url": "https://www.materiel.net/produit/202510110011.html",
     "inStock": true,
-    "lastSeen": "2026-12-31T07:01:42Z",
+    "lastSeen": "2026-12-31T20:06:32Z",
     "product": "Cooler Master Hyper 212 3DHP - Noir",
     "image": "https://media.materiel.net/r250/products/MN0006298518.jpg"
    },
@@ -138,23 +148,13 @@
     "currency": "EUR",
     "url": "https://www.materiel.net/produit/202510110010.html",
     "inStock": true,
-    "lastSeen": "2026-12-31T07:01:42Z",
+    "lastSeen": "2026-12-31T20:06:32Z",
     "product": "Cooler Master Hyper 212 3DHP ARGB - Noir",
     "image": "https://media.materiel.net/r250/products/MN0006298538.jpg"
-   },
-   {
-    "shop": "amazon.com",
-    "price": 38.31,
-    "currency": "USD",
-    "url": "https://www.amazon.com/dp/B0CGJ1J5KL?tag=fraym-20",
-    "inStock": true,
-    "lastSeen": "2026-12-31T07:57:20Z",
-    "product": "Cooler Master Hyper 212 Black CPU Air Cooler - Aluminium Finish, 4 Compact Continuous Direct Contact Heat Pipes, SickleFlow 120 Edge Fan, LGA1700 & AM5 Brackets - Black : Electronics",
-    "image": null
    }
   ],
   "image": "images/coolers-cooler-master-hyper-212.jpg",
-  "lastUpdated": "2026-12-31T07:57:20Z"
+  "lastUpdated": "2026-12-31T20:06:32Z"
  },
  {
   "id": "thermalright-assassin-x120-r",
@@ -251,16 +251,6 @@
     "image": "https://media.ldlc.com/r150/ld/products/00/06/32/77/LD0006327761.jpg"
    },
    {
-    "shop": "amazon.fr",
-    "price": 60.95,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B0B8WMKGWX?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-12-30T20:33:11Z",
-    "product": "Thermalright Peerless Assassin 120 Refroidisseur d'air CPU 6 caloducs Double ventilateur TL-C12 PWM 120 mm Couvercle de dissipateur thermique en aluminium Technologie AGHP pour AMD AM4/AM5 Intel LGA",
-    "image": null
-   },
-   {
     "shop": "morele.net",
     "price": 159.0,
     "currency": "PLN",
@@ -349,26 +339,26 @@
     "lastSeen": "2026-12-31T07:01:42Z",
     "product": "Thermalright Peerless Assassin 120 Vision ARGB - Noir",
     "image": "https://media.materiel.net/r250/products/MN0006329431.jpg"
+   },
+   {
+    "shop": "amazon.fr",
+    "price": 61.64,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B0B8WMKGWX?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-12-31T20:38:54Z",
+    "product": "Thermalright Peerless Assassin 120 Refroidisseur d'air CPU 6 caloducs Double ventilateur TL-C12 PWM 120 mm Couvercle de dissipateur thermique en aluminium Technologie AGHP pour AMD AM4/AM5 Intel LGA",
+    "image": null
    }
   ],
   "image": "images/coolers-thermalright-peerless-assassin-120.jpg",
-  "lastUpdated": "2026-12-31T07:01:42Z"
+  "lastUpdated": "2026-12-31T20:38:54Z"
  },
  {
   "id": "thermalright-phantom-spirit-120-se",
   "name": "Thermalright Phantom Spirit 120 SE",
   "priceMin": 35.18,
   "prices": [
-   {
-    "shop": "amazon.fr",
-    "price": 64.66,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B0D976HB8D?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-12-31T07:47:25Z",
-    "product": "Thermalright Phantom Spirit 120 SE Noir Refroidisseur d'air pour processeur, double ventilateur et double tour, 154 mm de haut pour AMD : AM4/AM5, Intel 1150/1151/1200/1851/1700 (PS120 SE noir)",
-    "image": null
-   },
    {
     "shop": "amazon.com",
     "price": 37.99,
@@ -378,10 +368,20 @@
     "lastSeen": "2026-12-31T07:53:13Z",
     "product": "Thermalright Phantom Spirit 120 SE Black CPU Air Cooler,Doubler CPU Fans and Double Towers,154mm High CPU Cooler,for AMD:AM4/AM5,Intel 1150/1151/1200/1851/1700(PS120 SE Black) : Electronics",
     "image": null
+   },
+   {
+    "shop": "amazon.fr",
+    "price": 64.66,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B0D976HB8D?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-12-31T20:43:30Z",
+    "product": "Thermalright Phantom Spirit 120 SE Noir Refroidisseur d'air pour processeur, double ventilateur et double tour, 154 mm de haut pour AMD : AM4/AM5, Intel 1150/1151/1200/1851/1700 (PS120 SE noir)",
+    "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-31T07:53:13Z"
+  "lastUpdated": "2026-12-31T20:43:30Z"
  },
  {
   "id": "arctic-freezer-36",
@@ -467,76 +467,6 @@
     "lastSeen": "2026-12-30T19:52:04Z",
     "product": "Arctic Freezer 36 A-RGB (Blanc)",
     "image": "https://media.ldlc.com/r150/ld/products/00/06/12/05/LD0006120579.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 29.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202604160078.html",
-    "inStock": true,
-    "lastSeen": "2026-12-31T07:01:42Z",
-    "product": "Arctic Freezer 36-S Argent/Noir",
-    "image": "https://media.materiel.net/r250/products/MN0006353679.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 34.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202402050028.html",
-    "inStock": true,
-    "lastSeen": "2026-12-31T07:01:42Z",
-    "product": "Arctic Freezer 36 - Noir",
-    "image": "https://media.materiel.net/r250/products/MN0006144397.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 39.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202402050026.html",
-    "inStock": true,
-    "lastSeen": "2026-12-31T07:01:42Z",
-    "product": "Arctic Freezer 36 - Argent",
-    "image": "https://media.materiel.net/r250/products/MN0006144391.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 39.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202604160081.html",
-    "inStock": true,
-    "lastSeen": "2026-12-31T07:01:42Z",
-    "product": "Arctic Freezer 36-S A-RGB - Blanc",
-    "image": "https://media.materiel.net/r250/products/MN0006353608.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 39.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202604160080.html",
-    "inStock": true,
-    "lastSeen": "2026-12-31T07:01:42Z",
-    "product": "Arctic Freezer 36-S A-RGB - Noir",
-    "image": "https://media.materiel.net/r250/products/MN0006353628.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 44.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202402050030.html",
-    "inStock": true,
-    "lastSeen": "2026-12-31T07:01:42Z",
-    "product": "Arctic Freezer 36 A-RGB - Blanc",
-    "image": "https://media.materiel.net/r250/products/MN0006144409.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 44.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202402050029.html",
-    "inStock": true,
-    "lastSeen": "2026-12-31T07:01:42Z",
-    "product": "Arctic Freezer 36 A-RGB - Noir",
-    "image": "https://media.materiel.net/r250/products/MN0006144403.jpg"
    },
    {
     "shop": "morele.net",
@@ -627,10 +557,80 @@
     "lastSeen": "2026-12-31T07:53:50Z",
     "product": "ARCTIC Freezer 36 - Single-Tower CPU Cooler with Push-Pull | Two Pressure-optimised 120 mm P-Fans, Fluid Dynamic Bearing, 200-1800 rpm, 4 Heatpipes, incl. MX-6 Thermal Compound - Black : Electronics",
     "image": null
+   },
+   {
+    "shop": "materiel.net",
+    "price": 29.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202604160078.html",
+    "inStock": true,
+    "lastSeen": "2026-12-31T20:06:32Z",
+    "product": "Arctic Freezer 36-S Argent/Noir",
+    "image": "https://media.materiel.net/r250/products/MN0006353679.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 34.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202402050028.html",
+    "inStock": true,
+    "lastSeen": "2026-12-31T20:06:32Z",
+    "product": "Arctic Freezer 36 - Noir",
+    "image": "https://media.materiel.net/r250/products/MN0006144397.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 39.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202402050026.html",
+    "inStock": true,
+    "lastSeen": "2026-12-31T20:06:32Z",
+    "product": "Arctic Freezer 36 - Argent",
+    "image": "https://media.materiel.net/r250/products/MN0006144391.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 39.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202604160081.html",
+    "inStock": true,
+    "lastSeen": "2026-12-31T20:06:32Z",
+    "product": "Arctic Freezer 36-S A-RGB - Blanc",
+    "image": "https://media.materiel.net/r250/products/MN0006353608.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 39.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202604160080.html",
+    "inStock": true,
+    "lastSeen": "2026-12-31T20:06:32Z",
+    "product": "Arctic Freezer 36-S A-RGB - Noir",
+    "image": "https://media.materiel.net/r250/products/MN0006353628.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 44.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202402050030.html",
+    "inStock": true,
+    "lastSeen": "2026-12-31T20:06:32Z",
+    "product": "Arctic Freezer 36 A-RGB - Blanc",
+    "image": "https://media.materiel.net/r250/products/MN0006144409.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 44.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202402050029.html",
+    "inStock": true,
+    "lastSeen": "2026-12-31T20:06:32Z",
+    "product": "Arctic Freezer 36 A-RGB - Noir",
+    "image": "https://media.materiel.net/r250/products/MN0006144403.jpg"
    }
   ],
   "image": "images/coolers-arctic-freezer-36.jpg",
-  "lastUpdated": "2026-12-31T07:53:50Z"
+  "lastUpdated": "2026-12-31T20:06:32Z"
  },
  {
   "id": "deepcool-ak400",
@@ -788,7 +788,7 @@
  {
   "id": "noctua-nh-u12s-redux",
   "name": "Noctua NH-U12S redux",
-  "priceMin": 55.51,
+  "priceMin": 48.87,
   "prices": [
    {
     "shop": "ldlc.com",
@@ -821,16 +821,6 @@
     "image": "https://media.materiel.net/r900/products/MN0005840616_1.jpg"
    },
    {
-    "shop": "amazon.co.uk",
-    "price": 65.99,
-    "currency": "GBP",
-    "url": "https://www.amazon.co.uk/dp/B08WPDD6GD?tag=fraym0a-21",
-    "inStock": true,
-    "lastSeen": "2026-12-31T07:42:28Z",
-    "product": "Noctua NH-U12S redux, Quiet High-Performance Single Tower CPU Cooler | 158mm Height, Low-Noise Cooling, 5 Heatpipes, For Intel & AMD, 120mm Fan, 100% RAM Compatibility",
-    "image": null
-   },
-   {
     "shop": "amazon.com",
     "price": 59.95,
     "currency": "USD",
@@ -839,15 +829,35 @@
     "lastSeen": "2026-12-31T07:55:04Z",
     "product": "Noctua NH-U12S Redux, Quiet High-Performance Single Tower CPU Cooler | 158mm Height, Low-Noise Cooling, 5 Heatpipes, for Intel & AMD, 120mm Fan, 100% RAM Compatibility : Electronics",
     "image": null
+   },
+   {
+    "shop": "amazon.co.uk",
+    "price": 65.99,
+    "currency": "GBP",
+    "url": "https://www.amazon.co.uk/dp/B08WPDD6GD?tag=fraym0a-21",
+    "inStock": true,
+    "lastSeen": "2026-12-31T20:40:00Z",
+    "product": "Noctua NH-U12S redux, Quiet High-Performance Single Tower CPU Cooler | 158mm Height, Low-Noise Cooling, 5 Heatpipes, For Intel & AMD, 120mm Fan, 100% RAM Compatibility",
+    "image": null
+   },
+   {
+    "shop": "amazon.fr",
+    "price": 48.87,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B08WPDD6GD?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-12-31T20:42:49Z",
+    "product": "Noctua NH-U12S redux, Ventirad CPU Simple Tour Silencieux et Performant | Ventirad 158mm, Faible Bruit, 5 Caloducs, pour Intel & AMD, Ventilateur 120mm, Compatibilité RAM Totale",
+    "image": null
    }
   ],
   "image": "images/coolers-noctua-nh-u12s-redux.jpg",
-  "lastUpdated": "2026-12-31T07:55:04Z"
+  "lastUpdated": "2026-12-31T20:42:49Z"
  },
  {
   "id": "noctua-nh-u12a",
   "name": "Noctua NH-U12A",
-  "priceMin": 101.81,
+  "priceMin": 99.09,
   "prices": [
    {
     "shop": "ldlc.com",
@@ -908,15 +918,35 @@
     "lastSeen": "2026-12-31T07:53:18Z",
     "product": "Noctua NH-U12A, Quiet High-Performance Single Tower CPU Cooler | 158mm Height, High-End Low-Noise Cooling, for Intel & AMD, Dual 120mm Fans, 100% RAM Compatibility, Rich Accessory Kit : Electronics",
     "image": null
+   },
+   {
+    "shop": "amazon.fr",
+    "price": 99.92,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B07PN4RDW3?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-12-31T20:42:07Z",
+    "product": "Noctua NH-U12A, Ventirad CPU Simple Tour Silencieux et Performant | Ventirad 158mm, Premium Faible Bruit, pour Intel & AMD, Double Ventilateur 120mm, 100% Compatible RAM, Kit Accessoire Complet",
+    "image": null
+   },
+   {
+    "shop": "amazon.es",
+    "price": 99.09,
+    "currency": "EUR",
+    "url": "https://www.amazon.es/dp/B07PN4RDW3?tag=fraym08-21",
+    "inStock": true,
+    "lastSeen": "2026-12-31T20:44:55Z",
+    "product": "Noctua NH-U12A, Disipador de CPU Silencioso, Alto Rendimiento, 1 Torre | 158mm Altura, Refrigeración Silenciosa, para Intel y AMD, Doble Ventilador 120mm, 100% Compatibilidad RAM",
+    "image": null
    }
   ],
   "image": "images/coolers-noctua-nh-u12a.jpg",
-  "lastUpdated": "2026-12-31T07:53:18Z"
+  "lastUpdated": "2026-12-31T20:44:55Z"
  },
  {
   "id": "noctua-nh-d15",
   "name": "Noctua NH-D15",
-  "priceMin": 101.81,
+  "priceMin": 90.08,
   "prices": [
    {
     "shop": "ldlc.com",
@@ -959,26 +989,6 @@
     "image": "https://media.materiel.net/r250/oproducts/AR201406170030_g1.jpg"
    },
    {
-    "shop": "amazon.it",
-    "price": 110.0,
-    "currency": "EUR",
-    "url": "https://www.amazon.it/dp/B00L7UZMAK?tag=fraym06-21",
-    "inStock": true,
-    "lastSeen": "2026-12-31T07:44:25Z",
-    "product": "Noctua NH-D15, Dissipatore Dual-Tower per CPU Silenzioso Alte Prestazioni | Altezza 168mm, Raffreddamento Silenzioso Enthusiast-Grade, 6 Heatpipe, per Intel e AMD, 2 Ventole da 140mm, Kit Accessori",
-    "image": null
-   },
-   {
-    "shop": "amazon.fr",
-    "price": 109.97,
-    "currency": "EUR",
-    "url": "https://www.amazon.fr/dp/B00L7UZMAK?tag=fraym-21",
-    "inStock": true,
-    "lastSeen": "2026-12-31T07:47:03Z",
-    "product": "Noctua NH-D15, Ventirad CPU Double Tour Silencieux Haute Performance | Ventirad Premium Silencieux Haut de 168mm, 6 Caloducs, pour Intel & AMD, Double Ventilateur 140mm, Kit Accessoire Complet",
-    "image": null
-   },
-   {
     "shop": "amazon.com",
     "price": 109.95,
     "currency": "USD",
@@ -987,15 +997,45 @@
     "lastSeen": "2026-12-31T07:54:28Z",
     "product": "Noctua NH-D15, Quiet High-Performance Dual Tower CPU Cooler | 168mm Height, Enthusiast-Grade Low-Noise Cooling, 6 Heatpipes, for Intel & AMD, Dual 140mm Fans, Rich Accessory Kit : Electronics",
     "image": null
+   },
+   {
+    "shop": "amazon.co.uk",
+    "price": 83.29,
+    "currency": "GBP",
+    "url": "https://www.amazon.co.uk/dp/B00L7UZMAK?tag=fraym0a-21",
+    "inStock": true,
+    "lastSeen": "2026-12-31T20:40:44Z",
+    "product": "Noctua NH-D15, Quiet High-Performance Dual Tower CPU Cooler | 168mm Height, Enthusiast-Grade Low-Noise Cooling, 6 Heatpipes, For Intel & AMD, Dual 140mm Fans, Rich Accessory Kit",
+    "image": null
+   },
+   {
+    "shop": "amazon.it",
+    "price": 90.08,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B00L7UZMAK?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-12-31T20:41:36Z",
+    "product": "Noctua NH-D15, Dissipatore Dual-Tower per CPU Silenzioso Alte Prestazioni | Altezza 168mm, Raffreddamento Silenzioso Enthusiast-Grade, 6 Heatpipe, per Intel e AMD, 2 Ventole da 140mm, Kit Accessori",
+    "image": null
+   },
+   {
+    "shop": "amazon.fr",
+    "price": 91.58,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B00L7UZMAK?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-12-31T20:43:12Z",
+    "product": "Noctua NH-D15, Ventirad CPU Double Tour Silencieux Haute Performance | Ventirad Premium Silencieux Haut de 168mm, 6 Caloducs, pour Intel & AMD, Double Ventilateur 140mm, Kit Accessoire Complet",
+    "image": null
    }
   ],
   "image": "images/coolers-noctua-nh-d15.jpg",
-  "lastUpdated": "2026-12-31T07:54:28Z"
+  "lastUpdated": "2026-12-31T20:43:12Z"
  },
  {
   "id": "noctua-nh-d15-g2",
   "name": "Noctua NH-D15 G2",
-  "priceMin": 148.1,
+  "priceMin": 122.87,
   "prices": [
    {
     "shop": "ldlc.com",
@@ -1118,18 +1158,48 @@
     "image": "https://media.materiel.net/r250/products/MN0006306159.jpg"
    },
    {
-    "shop": "amazon.com",
-    "price": 159.95,
-    "currency": "USD",
-    "url": "https://www.amazon.com/dp/B0D5B5B821?tag=fraym-20",
+    "shop": "amazon.co.uk",
+    "price": 106.62,
+    "currency": "GBP",
+    "url": "https://www.amazon.co.uk/dp/B0D5B5B821?tag=fraym0a-21",
     "inStock": true,
-    "lastSeen": "2026-12-31T07:48:54Z",
-    "product": "Noctua NH-D15 G2 LBC, Quiet High-Performance Dual Tower CPU Cooler | 168mm Height, Ultimate Low-Noise Cooling, 8 Heatpipes, AMD AM5/AM4 Specific Low Base Convexity, Dual 140mm Fans : Electronics",
+    "lastSeen": "2026-12-31T20:36:32Z",
+    "product": "Noctua NH-D15 G2 LBC, Quiet High-Performance Dual Tower CPU Cooler | 168mm Height, Ultimate Low-Noise Cooling, 8 Heatpipes, AMD AM5/AM4 Specific Low Base Convexity, Dual 140mm Fans",
+    "image": null
+   },
+   {
+    "shop": "amazon.es",
+    "price": 123.88,
+    "currency": "EUR",
+    "url": "https://www.amazon.es/dp/B0D5B5B821?tag=fraym08-21",
+    "inStock": true,
+    "lastSeen": "2026-12-31T20:38:29Z",
+    "product": "Noctua NH-D15 G2 LBC, Disipador Silencioso, Alto Rendimiento, Doble Torre | 168mm Altura, Supersilencioso, 8 Heatpipes, Base de Baja Convexidad Específica para AMD AM5/AM4, Doble Ventilador 140mm",
+    "image": null
+   },
+   {
+    "shop": "amazon.it",
+    "price": 122.87,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B0D5B5B821?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-12-31T20:41:03Z",
+    "product": "Noctua NH-D15 G2 LBC, Dissipatore Dual-Tower Silenzioso ad Alte Prestazioni | Altezza 168mm, Raffreddamento Massima Silenziosità, 8 Heatpipe, Bassa Convessità Specifica AM5/AM4 AMD, 2 Ventole da 140mm",
+    "image": null
+   },
+   {
+    "shop": "amazon.fr",
+    "price": 151.8,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B0D5B5B821?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-12-31T20:45:44Z",
+    "product": "Noctua NH-D15 G2 LBC, Ventirad CPU Double Tour Silencieux Haute Performance | Ventirad Ultime Discret Haut de 168mm, 8 Caloducs, Spécial Faible Convexité pour AMD AM5/AM4, Double Ventilateur 140mm",
     "image": null
    }
   ],
   "image": "images/coolers-noctua-nh-d15-g2.jpg",
-  "lastUpdated": "2026-12-31T07:48:54Z"
+  "lastUpdated": "2026-12-31T20:45:44Z"
  },
  {
   "id": "scythe-fuma-3",
@@ -1181,7 +1251,7 @@
     "currency": "EUR",
     "url": "https://www.materiel.net/produit/202612110035.html",
     "inStock": true,
-    "lastSeen": "2026-12-31T07:01:42Z",
+    "lastSeen": "2026-12-31T20:06:32Z",
     "product": "Arctic Liquid Freezer III 240 ARGB - Blanc",
     "image": "https://media.materiel.net/r250/products/MN0006117868.jpg"
    },
@@ -1191,13 +1261,13 @@
     "currency": "EUR",
     "url": "https://www.materiel.net/produit/202402050036.html",
     "inStock": true,
-    "lastSeen": "2026-12-31T07:01:42Z",
+    "lastSeen": "2026-12-31T20:06:32Z",
     "product": "Arctic Liquid Freezer III 240 ARGB - Blanc",
     "image": "https://media.materiel.net/r250/products/MN0006117868.jpg"
    }
   ],
   "image": "images/coolers-arctic-liquid-freezer-iii-240.jpg",
-  "lastUpdated": "2026-12-31T07:01:42Z"
+  "lastUpdated": "2026-12-31T20:06:32Z"
  },
  {
   "id": "arctic-liquid-freezer-iii-280",
@@ -1678,7 +1748,7 @@
  {
   "id": "be-quiet-pure-loop-2-fx-280",
   "name": "be quiet! Pure Loop 2 FX 280",
-  "priceMin": 152.79,
+  "priceMin": 74.3,
   "prices": [
    {
     "shop": "morele.net",
@@ -1689,10 +1759,40 @@
     "lastSeen": "2026-12-31T07:01:42Z",
     "product": "Chłodzenie wodne be quiet! Pure Loop 2 FX 280mm (BW014)",
     "image": "https://images.morele.net/i256/11055241_0_i256.jpg"
+   },
+   {
+    "shop": "amazon.it",
+    "price": 78.84,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B0B7NYH5RD?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-12-31T20:42:57Z",
+    "product": "be quiet! Pure Loop 2 FX 280mm AIO Raffreddamento a Liquido CPU, ARGB, 2x Light Wings 140mm PWM High-Speed, Pompa PWM Doppia Decoupled, Hub ARGB-PWM, Compatibile Intel LGA1851/1700, AMD AM5/AM4",
+    "image": null
+   },
+   {
+    "shop": "amazon.fr",
+    "price": 89.14,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B0B7NYH5RD?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-12-31T20:43:44Z",
+    "product": "be quiet! Pure Loop 2 FX 280mm watercooling, 2 ventilateurs Light Wings 140mm PWM high-speed, 20 LED ARGB, bloc de refroidissement éclairé, hub ARGB-PWM, BW014",
+    "image": null
+   },
+   {
+    "shop": "amazon.es",
+    "price": 74.3,
+    "currency": "EUR",
+    "url": "https://www.amazon.es/dp/B0B7NYH5RD?tag=fraym08-21",
+    "inStock": true,
+    "lastSeen": "2026-12-31T20:45:36Z",
+    "product": "be quiet! Pure Loop 2 FX 280mm, refrigeración por agua todo en uno, 2 ventiladores Light Wings 140mm PWM de alta velocidad, 20 LEDs ARGB, bloque de refrigeración iluminado, hub ARGB PWM",
+    "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-31T07:01:42Z"
+  "lastUpdated": "2026-12-31T20:45:36Z"
  },
  {
   "id": "noctua-nh-d15s",
@@ -1736,7 +1836,7 @@
  {
   "id": "noctua-nh-u14s",
   "name": "Noctua NH-U14S",
-  "priceMin": 83.29,
+  "priceMin": 73.69,
   "prices": [
    {
     "shop": "ldlc.com",
@@ -1837,10 +1937,40 @@
     "lastSeen": "2026-12-31T07:48:57Z",
     "product": "Noctua NH-U14S, Quiet High-Performance Tower CPU Cooler 140mm Brown | 165mm Height, HighEnd Low-Noise Cooling, 6 Heatpipes, for Intel & AMD, 140mm Fan, Good RAM Compatibility, Rich Accessory Kit : Electronics",
     "image": null
+   },
+   {
+    "shop": "amazon.fr",
+    "price": 78.3,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B00C9FLSLY?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-12-31T20:39:33Z",
+    "product": "Noctua NH-U14S, Ventirad Simple Tour Silencieux et Performant 140mm Brun | Ventirad 165mm Premium, Discret, 6 Caloducs, pour Intel & AMD, Ventilateur 140mm, Bonne Compatibilité RAM, Kit Complet",
+    "image": null
+   },
+   {
+    "shop": "amazon.co.uk",
+    "price": 66.62,
+    "currency": "GBP",
+    "url": "https://www.amazon.co.uk/dp/B00C9FLSLY?tag=fraym0a-21",
+    "inStock": true,
+    "lastSeen": "2026-12-31T20:41:12Z",
+    "product": "Noctua NH-U14S, Quiet High-Performance Tower CPU Cooler 140mm Brown | 165mm Height, HighEnd Low-Noise Cooling, 6 Heatpipes, For Intel & AMD, 140mm Fan, Good RAM Compatibility, Rich Accessory Kit",
+    "image": null
+   },
+   {
+    "shop": "amazon.it",
+    "price": 73.69,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B00C9FLSLY?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-12-31T20:42:00Z",
+    "product": "Noctua NH-U14S, Dissipatore Tower Silenzioso Alte Prestazioni 140mm Marrone | Alto 165mm, Raffreddamento Silenzioso High-End 6 Heatpipe, Intel e AMD, Ventola 140mm, Buona Compatibilità RAM, Kit Accessori : Noctua",
+    "image": null
    }
   ],
   "image": "images/coolers-noctua-nh-u14s.jpg",
-  "lastUpdated": "2026-12-31T07:48:57Z"
+  "lastUpdated": "2026-12-31T20:42:00Z"
  },
  {
   "id": "noctua-nh-l12s",
@@ -1878,16 +2008,6 @@
     "image": "https://media.materiel.net/r900/oproducts/AR201712040068_g1.jpg"
    },
    {
-    "shop": "amazon.co.uk",
-    "price": 72.05,
-    "currency": "GBP",
-    "url": "https://www.amazon.co.uk/dp/B075SF5QQ8?tag=fraym0a-21",
-    "inStock": true,
-    "lastSeen": "2026-12-31T07:43:19Z",
-    "product": "Noctua NH-L12S, Quiet High-Performance Low-Profile CPU Cooler | 70mm Height, ITX SFF Low-Noise Cooling, 4 Heatpipes, For Intel & AMD, 120mm Slim Fan, Rich Accessory Kit",
-    "image": null
-   },
-   {
     "shop": "amazon.com",
     "price": 74.95,
     "currency": "USD",
@@ -1896,10 +2016,20 @@
     "lastSeen": "2026-12-31T07:54:53Z",
     "product": "Noctua NH-L12S, Quiet High-Performance Low-Profile CPU Cooler | 70mm Height, ITX SFF Low-Noise Cooling, 4 Heatpipes, for Intel & AMD, 120mm Slim Fan, Rich Accessory Kit : Noctua: Electronics",
     "image": null
+   },
+   {
+    "shop": "amazon.co.uk",
+    "price": 72.05,
+    "currency": "GBP",
+    "url": "https://www.amazon.co.uk/dp/B075SF5QQ8?tag=fraym0a-21",
+    "inStock": true,
+    "lastSeen": "2026-12-31T20:40:43Z",
+    "product": "Noctua NH-L12S, Quiet High-Performance Low-Profile CPU Cooler | 70mm Height, ITX SFF Low-Noise Cooling, 4 Heatpipes, For Intel & AMD, 120mm Slim Fan, Rich Accessory Kit",
+    "image": null
    }
   ],
   "image": "images/coolers-noctua-nh-l12s.jpg",
-  "lastUpdated": "2026-12-31T07:54:53Z"
+  "lastUpdated": "2026-12-31T20:40:43Z"
  },
  {
   "id": "be-quiet-dark-rock-elite",
@@ -2197,12 +2327,22 @@
     "image": null
    },
    {
+    "shop": "amazon.com",
+    "price": 33.28,
+    "currency": "USD",
+    "url": "https://www.amazon.com/dp/B07NXZL1CL?tag=fraym-20",
+    "inStock": true,
+    "lastSeen": "2026-12-31T07:52:00Z",
+    "product": "Cooler Master Hyper 212 Halo CPU Sink - Black Aluminum Finish, 4 Heat Continuous Direct Contact Pipes with Fins, MF120 Halo2 ARGB Fan, ARGB Detects, LGA1700 and AM5 Support - Black : Sports & Outdoors",
+    "image": null
+   },
+   {
     "shop": "amazon.fr",
     "price": 47.36,
     "currency": "EUR",
     "url": "https://www.amazon.fr/dp/B07NXZL1CL?tag=fraym-21",
     "inStock": true,
-    "lastSeen": "2026-12-30T20:29:24Z",
+    "lastSeen": "2026-12-31T20:37:35Z",
     "product": "Cooler Master Hyper 212 Halo Refroidisseur Air CPU, Totalement Noir avec Finition Aluminium, 4 x Caloducs à Contact Direct Continu, Ventilateur MF120 Halo2 ARGB, Bracket LGA1700 & AM5 - Noir",
     "image": null
    },
@@ -2212,7 +2352,7 @@
     "currency": "GBP",
     "url": "https://www.amazon.co.uk/dp/B07NXZL1CL?tag=fraym0a-21",
     "inStock": true,
-    "lastSeen": "2026-12-31T07:41:03Z",
+    "lastSeen": "2026-12-31T20:38:37Z",
     "product": "Cooler Master Hyper 212 Halo CPU Air Cooler - Jet Black Aluminium Finish, 4 Continuous Direct Contact Heat Pipes with Fins, MF120 Halo2 ARGB Fan, ARGB Auto Detect, LGA1700 & AM5 Brackets - Black",
     "image": null
    },
@@ -2222,23 +2362,13 @@
     "currency": "EUR",
     "url": "https://www.amazon.it/dp/B07NXZL1CL?tag=fraym06-21",
     "inStock": true,
-    "lastSeen": "2026-12-31T07:50:53Z",
+    "lastSeen": "2026-12-31T20:45:04Z",
     "product": "Cooler Master Hyper 212 Halo CPU Air Cooler - Finitura in Alluminio Nero Corvino, 4 Tubi Calore a Contatto Diretto Continuo con Alette, Rilevamento ARGB, MF120 Halo2, Staffe LGA1700 e AM5 - Nero",
-    "image": null
-   },
-   {
-    "shop": "amazon.com",
-    "price": 33.28,
-    "currency": "USD",
-    "url": "https://www.amazon.com/dp/B07NXZL1CL?tag=fraym-20",
-    "inStock": true,
-    "lastSeen": "2026-12-31T07:52:00Z",
-    "product": "Cooler Master Hyper 212 Halo CPU Sink - Black Aluminum Finish, 4 Heat Continuous Direct Contact Pipes with Fins, MF120 Halo2 ARGB Fan, ARGB Detects, LGA1700 and AM5 Support - Black : Sports & Outdoors",
     "image": null
    }
   ],
   "image": "images/coolers-cooler-master-hyper-212-halo.jpg",
-  "lastUpdated": "2026-12-31T07:52:00Z"
+  "lastUpdated": "2026-12-31T20:45:04Z"
  },
  {
   "id": "arctic-freezer-36-co",
@@ -2254,16 +2384,6 @@
     "lastSeen": "2026-12-30T19:52:04Z",
     "product": "Arctic Freezer 36 CO",
     "image": "https://media.ldlc.com/r150/ld/products/00/06/12/03/LD0006120399.jpg"
-   },
-   {
-    "shop": "materiel.net",
-    "price": 44.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202402050027.html",
-    "inStock": true,
-    "lastSeen": "2026-12-31T07:01:42Z",
-    "product": "Arctic Freezer 36 CO",
-    "image": "https://media.materiel.net/r250/products/MN0006144415.jpg"
    },
    {
     "shop": "morele.net",
@@ -2294,10 +2414,20 @@
     "lastSeen": "2026-12-31T07:57:04Z",
     "product": "ARCTIC Freezer 36 CO- Single-Tower CPU Cooler with Push-Pull | Two Pressure-optimised 120 mm P-Fans, Dual Ball Bearing, 200-1800 rpm, 4 Heatpipes, incl. MX-6 Thermal Compound - Black : Health & Household",
     "image": null
+   },
+   {
+    "shop": "materiel.net",
+    "price": 44.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202402050027.html",
+    "inStock": true,
+    "lastSeen": "2026-12-31T20:06:32Z",
+    "product": "Arctic Freezer 36 CO",
+    "image": "https://media.materiel.net/r250/products/MN0006144415.jpg"
    }
   ],
   "image": "images/coolers-arctic-freezer-36-co.jpg",
-  "lastUpdated": "2026-12-31T07:57:04Z"
+  "lastUpdated": "2026-12-31T20:06:32Z"
  },
  {
   "id": "arctic-liquid-freezer-iii-420",
@@ -2320,68 +2450,58 @@
     "currency": "EUR",
     "url": "https://www.materiel.net/produit/202402050043.html",
     "inStock": true,
-    "lastSeen": "2026-12-31T07:01:42Z",
+    "lastSeen": "2026-12-31T20:06:32Z",
     "product": "Arctic Liquid Freezer III 420  ARGB - Blanc",
     "image": "https://media.materiel.net/r250/products/MN0006117923.jpg"
    }
   ],
   "image": "images/coolers-arctic-liquid-freezer-iii-420.jpg",
-  "lastUpdated": "2026-12-31T07:01:42Z"
+  "lastUpdated": "2026-12-31T20:06:32Z"
  },
  {
   "id": "nzxt-kraken-280",
   "name": "NZXT Kraken 280",
-  "priceMin": 141.46,
+  "priceMin": 44.34,
   "prices": [
    {
-    "shop": "amazon.co.uk",
-    "price": 156.47,
-    "currency": "GBP",
-    "url": "https://www.amazon.co.uk/dp/B0BNYQVLSP?tag=fraym0a-21",
+    "shop": "amazon.it",
+    "price": 44.34,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B0BNYQVLSP?tag=fraym06-21",
     "inStock": true,
-    "lastSeen": "2026-12-30T07:33:08Z",
-    "product": "NZXT Kraken 280-280mm AIO Liquid CPU Cooler, LCD - Black | 280mm AIO with a customizable 1.54-inch square LCD. Monitor temps or show custom art, all controlled through CAM.",
+    "lastSeen": "2026-12-31T20:35:26Z",
+    "product": "NZXT Kraken 280 - Dissipatore CPU AIO 280mm, LCD - Nero | AIO 280mm con LCD quadrato personalizzabile da 1.54 pollici. Monitora le temp o mostra arte, tutto gestito tramite CAM.",
     "image": null
    },
    {
-    "shop": "morele.net",
-    "price": 608.27,
-    "currency": "PLN",
-    "url": "https://www.morele.net/chlodzenie-wodne-nzxt-kraken-280-rl-kn280-b1-12854195/",
+    "shop": "amazon.es",
+    "price": 44.71,
+    "currency": "EUR",
+    "url": "https://www.amazon.es/dp/B0BNYQVLSP?tag=fraym08-21",
     "inStock": true,
-    "lastSeen": "2026-12-31T07:01:42Z",
-    "product": "Chłodzenie wodne Nzxt Kraken 280 (RL-KN280-B1)",
-    "image": "https://images.morele.net/i256/12854195_0_i256.jpg"
+    "lastSeen": "2026-12-31T20:37:13Z",
+    "product": "NZXT Kraken 280 - Refrigerador Líquido AIO 280mm, LCD - Negro | AIO de 280mm con LCD cuadrada personalizable de 1.54 in. Monitorea temperaturas o muestra arte, todo controlado con CAM.",
+    "image": null
    },
    {
-    "shop": "amazon.com",
-    "price": 199.99,
-    "currency": "USD",
-    "url": "https://www.amazon.com/dp/B0BNYQVLSP?tag=fraym-20",
+    "shop": "amazon.fr",
+    "price": 45.08,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B0BNYQVLSP?tag=fraym-21",
     "inStock": true,
-    "lastSeen": "2026-12-31T07:57:37Z",
-    "product": "NZXT Kraken 280 - RL-KN280-B1-280mm AIO CPU Liquid Cooler - Customizable 1.54\" Square LCD Display for Images, Performance Metrics and More - 2 x F140P Fans - Black : Electronics",
+    "lastSeen": "2026-12-31T20:46:30Z",
+    "product": "NZXT Kraken 280 - Refroidisseur CPU AIO Liquide 280mm, LCD - Noir | AIO 280mm avec LCD carré 1,54 po personnalisable. Suivez les temps ou affichez votre art, piloté via CAM.",
     "image": null
    }
   ],
   "image": "images/coolers-nzxt-kraken-280.jpg",
-  "lastUpdated": "2026-12-31T07:57:37Z"
+  "lastUpdated": "2026-12-31T20:46:30Z"
  },
  {
   "id": "nzxt-kraken-elite-420",
   "name": "NZXT Kraken Elite 420",
-  "priceMin": 213.16,
+  "priceMin": 174.41,
   "prices": [
-   {
-    "shop": "amazon.co.uk",
-    "price": 183.32,
-    "currency": "GBP",
-    "url": "https://www.amazon.co.uk/dp/B0DN4GS9FM?tag=fraym0a-21",
-    "inStock": true,
-    "lastSeen": "2026-12-30T07:30:30Z",
-    "product": "NZXT Kraken Elite 420 RGB - 420mm AIO CPU Cooler, LCD - White | Flagship 420mm RGB AIO with 2.36-inch LCD and F420 RGB Core fan. Our most powerful cooler, fully controlled via CAM.",
-    "image": null
-   },
    {
     "shop": "morele.net",
     "price": 1541.99,
@@ -2413,26 +2533,47 @@
     "image": null
    },
    {
-    "shop": "amazon.com",
-    "price": 299.99,
-    "currency": "USD",
-    "url": "https://www.amazon.com/dp/B0DN4GS9FM?tag=fraym-20",
+    "shop": "amazon.co.uk",
+    "price": 149.99,
+    "currency": "GBP",
+    "url": "https://www.amazon.co.uk/dp/B0DN4GS9FM?tag=fraym0a-21",
     "inStock": true,
-    "lastSeen": "2026-12-31T07:53:00Z",
-    "product": "NZXT Kraken Elite 420 RGB - 420mm AIO CPU Cooler, LCD - White | Flagship 420mm RGB AIO with 2.36-inch LCD and F420 RGB Core fan. Our most powerful cooler, fully controlled via CAM. : Industrial & Scientific",
+    "lastSeen": "2026-12-31T20:36:49Z",
+    "product": "NZXT Kraken Elite 420 RGB - 420mm AIO CPU Cooler, LCD - White | Flagship 420mm RGB AIO with 2.36-inch LCD and F420 RGB Core fan. Our most powerful cooler, fully controlled via CAM.",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-31T07:53:00Z"
+  "lastUpdated": "2026-12-31T20:36:49Z"
  },
  {
   "id": "corsair-icue-h115i-elite",
   "name": "Corsair iCUE H115i Elite",
-  "priceMin": null,
-  "prices": [],
+  "priceMin": 167.29,
+  "prices": [
+   {
+    "shop": "amazon.de",
+    "price": 167.29,
+    "currency": "EUR",
+    "url": "https://www.amazon.de/dp/B09YC262VM?tag=fraym03-21",
+    "inStock": true,
+    "lastSeen": "2026-12-31T20:35:23Z",
+    "product": "Corsair iCUE H115i RGB Elite CPU-Flüssigkeitskühler Schwarz",
+    "image": null
+   },
+   {
+    "shop": "amazon.es",
+    "price": 203.9,
+    "currency": "EUR",
+    "url": "https://www.amazon.es/dp/B09YC262VM?tag=fraym08-21",
+    "inStock": true,
+    "lastSeen": "2026-12-31T20:42:34Z",
+    "product": "Corsair iCUE H115i RGB ELITE Refrigeración líquida de CPU (16 LED RGB dinámicos, Ventiladores AF ELITE Series FDB de 140 mm, Radiador de 280 mm, Zócalos LGA 1700, 1200, 115X, 2066 y AM4) Negro",
+    "image": null
+   }
+  ],
   "image": null,
-  "lastUpdated": "2026-12-27T14:29:18Z"
+  "lastUpdated": "2026-12-31T20:42:34Z"
  },
  {
   "id": "corsair-icue-h170i-elite",
@@ -2445,7 +2586,7 @@
  {
   "id": "corsair-icue-link-titan-360",
   "name": "Corsair iCUE Link Titan 360 RX",
-  "priceMin": 181.98,
+  "priceMin": 170.29,
   "prices": [
    {
     "shop": "ldlc.com",
@@ -2626,10 +2767,20 @@
     "lastSeen": "2026-12-31T07:01:42Z",
     "product": "Corsair iCUE Link Titan 360 RX LCD - Noir",
     "image": "https://media.materiel.net/r250/products/MN0006235439.jpg"
+   },
+   {
+    "shop": "amazon.fr",
+    "price": 170.29,
+    "currency": "EUR",
+    "url": "https://www.amazon.fr/dp/B0D6BCSFNC?tag=fraym-21",
+    "inStock": true,
+    "lastSeen": "2026-12-31T20:43:28Z",
+    "product": "CORSAIR iCUE LINK TITAN 360 RX RGB Refroidisseur Liquide Pour CPU – Blanc | 360mm AIO, 3x RX120 Ventilateurs RGB Inclus, Convient à Intel LGA 1851/1700, AMD AM5/AM4, Hub du Système iCUE LINK Inclus",
+    "image": null
    }
   ],
   "image": "images/coolers-corsair-icue-link-titan-360.jpg",
-  "lastUpdated": "2026-12-31T07:01:42Z"
+  "lastUpdated": "2026-12-31T20:43:28Z"
  },
  {
   "id": "lian-li-galahad-ii-lcd-280",
@@ -2921,7 +3072,7 @@
  {
   "id": "msi-mag-coreliquid-e360",
   "name": "MSI MAG CoreLiquid E360",
-  "priceMin": 139.95,
+  "priceMin": 64.81,
   "prices": [
    {
     "shop": "ldlc.com",
@@ -2992,10 +3143,20 @@
     "lastSeen": "2026-12-31T07:43:03Z",
     "product": "MSI MAG CORELIQUID E360 Blanco - Enfriador líquido de CPU AIO RGB - Radiador de 360 mm - 3 ventiladores ARGB PWN de 120 mm.",
     "image": null
+   },
+   {
+    "shop": "amazon.com",
+    "price": 69.99,
+    "currency": "USD",
+    "url": "https://www.amazon.com/dp/B0CJX8729S?tag=fraym-20",
+    "inStock": true,
+    "lastSeen": "2026-12-31T20:52:42Z",
+    "product": "MSI MAG CoreLiquid E360 White - AIO ARGB CPU Liquid Cooler - Rotating Cap Design - 360mm Radiator - Triple 120mm ARGB PWM Fans - LGA 1700/1851 / AM5/AM4 Compatible : Electronics",
+    "image": null
    }
   ],
   "image": "images/coolers-msi-mag-coreliquid-e360.jpg",
-  "lastUpdated": "2026-12-31T07:43:03Z"
+  "lastUpdated": "2026-12-31T20:52:42Z"
  },
  {
   "id": "thermalright-frozen-notte-360",
@@ -3008,7 +3169,7 @@
  {
   "id": "be-quiet-silent-loop-3-360",
   "name": "be quiet! Silent Loop 3 360",
-  "priceMin": 149.95,
+  "priceMin": 106.55,
   "prices": [
    {
     "shop": "ldlc.com",
@@ -3021,16 +3182,6 @@
     "image": "https://media.ldlc.com/r150/ld/products/00/06/22/48/LD0006224808.jpg"
    },
    {
-    "shop": "materiel.net",
-    "price": 149.95,
-    "currency": "EUR",
-    "url": "https://www.materiel.net/produit/202502250041.html",
-    "inStock": true,
-    "lastSeen": "2026-12-31T07:01:42Z",
-    "product": "be quiet! Silent Loop 3 360 mm",
-    "image": "https://media.materiel.net/r250/products/MN0006218609.jpg"
-   },
-   {
     "shop": "morele.net",
     "price": 596.33,
     "currency": "PLN",
@@ -3039,26 +3190,36 @@
     "lastSeen": "2026-12-31T07:01:42Z",
     "product": "Chłodzenie wodne be quiet! Silent Loop 3 360mm (BW025)",
     "image": "https://images.morele.net/i256/14690498_2_i256.jpg"
+   },
+   {
+    "shop": "materiel.net",
+    "price": 149.95,
+    "currency": "EUR",
+    "url": "https://www.materiel.net/produit/202502250041.html",
+    "inStock": true,
+    "lastSeen": "2026-12-31T20:06:32Z",
+    "product": "be quiet! Silent Loop 3 360 mm",
+    "image": "https://media.materiel.net/r250/products/MN0006218609.jpg"
+   },
+   {
+    "shop": "amazon.it",
+    "price": 106.55,
+    "currency": "EUR",
+    "url": "https://www.amazon.it/dp/B0DWZJNH28?tag=fraym06-21",
+    "inStock": true,
+    "lastSeen": "2026-12-31T20:38:35Z",
+    "product": "be quiet! Silent Loop 3 360mm Raffreddamento a Liquido, AiO Watercooling | 3 ventole Silent Wings 4 120mm PWM high-speed, blocco di raffreddamento altamente sviluppato, pompa a 3 camere",
+    "image": null
    }
   ],
   "image": "images/coolers-be-quiet-silent-loop-3-360.jpg",
-  "lastUpdated": "2026-12-31T07:01:42Z"
+  "lastUpdated": "2026-12-31T20:38:35Z"
  },
  {
   "id": "cooler-master-hyper-620s",
   "name": "Cooler Master Hyper 620S",
   "priceMin": 59.25,
   "prices": [
-   {
-    "shop": "amazon.es",
-    "price": 92.14,
-    "currency": "EUR",
-    "url": "https://www.amazon.es/dp/B0C6YQ8DPQ?tag=fraym08-21",
-    "inStock": true,
-    "lastSeen": "2026-12-30T20:24:30Z",
-    "product": "Cooler Master Hyper 620S Dual Tower - Enfriador de aire para CPU ARGB-Sync, ventilador PWM de 120 mm, 6 tubos de calor de contacto directo de cobre, 154,9 mm de alto",
-    "image": null
-   },
    {
     "shop": "amazon.it",
     "price": 92.1,
@@ -3070,12 +3231,32 @@
     "image": null
    },
    {
+    "shop": "amazon.com",
+    "price": 63.99,
+    "currency": "USD",
+    "url": "https://www.amazon.com/dp/B0C6YQ8DPQ?tag=fraym-20",
+    "inStock": true,
+    "lastSeen": "2026-12-31T07:53:47Z",
+    "product": "Cooler Master Hyper 620S Dual Tower ARGB CPU Air Cooler, 120mm PWM Fan, 6 Heat Pipes, Silver Nickel-Plated Copper, 154.9mm Tall, AMD Ryzen AM5|AM4, Intel LGA 1851|1700|1200 Brackets : Industrial & Scientific",
+    "image": null
+   },
+   {
+    "shop": "amazon.es",
+    "price": 92.14,
+    "currency": "EUR",
+    "url": "https://www.amazon.es/dp/B0C6YQ8DPQ?tag=fraym08-21",
+    "inStock": true,
+    "lastSeen": "2026-12-31T20:35:14Z",
+    "product": "Cooler Master Hyper 620S Dual Tower - Enfriador de aire para CPU ARGB-Sync, ventilador PWM de 120 mm, 6 tubos de calor de contacto directo de cobre, 154,9 mm de alto",
+    "image": null
+   },
+   {
     "shop": "amazon.co.uk",
     "price": 63.1,
     "currency": "GBP",
     "url": "https://www.amazon.co.uk/dp/B0C6YQ8DPQ?tag=fraym0a-21",
     "inStock": true,
-    "lastSeen": "2026-12-31T07:44:14Z",
+    "lastSeen": "2026-12-31T20:41:27Z",
     "product": "Cooler Master Hyper 620S Dual Tower CPU Air Cooler, ARGB Sync, 120mm PWM Fan, 6 Copper Direct Contact Heat Pipes, 154.9mm Tall Silver",
     "image": null
    },
@@ -3085,22 +3266,12 @@
     "currency": "EUR",
     "url": "https://www.amazon.fr/dp/B0C6YQ8DPQ?tag=fraym-21",
     "inStock": true,
-    "lastSeen": "2026-12-31T07:44:31Z",
+    "lastSeen": "2026-12-31T20:41:38Z",
     "product": "Cooler Master Hyper 620S - Refroidisseur d'air double tour pour processeur - Synchronisation ARGB - Ventilateur PWM de 120 mm - 6 tubes chauffants en cuivre à contact direct - 154,9 mm de haut",
-    "image": null
-   },
-   {
-    "shop": "amazon.com",
-    "price": 63.99,
-    "currency": "USD",
-    "url": "https://www.amazon.com/dp/B0C6YQ8DPQ?tag=fraym-20",
-    "inStock": true,
-    "lastSeen": "2026-12-31T07:53:47Z",
-    "product": "Cooler Master Hyper 620S Dual Tower ARGB CPU Air Cooler, 120mm PWM Fan, 6 Heat Pipes, Silver Nickel-Plated Copper, 154.9mm Tall, AMD Ryzen AM5|AM4, Intel LGA 1851|1700|1200 Brackets : Industrial & Scientific",
     "image": null
    }
   ],
   "image": null,
-  "lastUpdated": "2026-12-31T07:53:47Z"
+  "lastUpdated": "2026-12-31T20:41:38Z"
  }
 ]
